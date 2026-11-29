@@ -1,0 +1,815 @@
+// BKM 14-mavzu: Nukleotidlar almashinuvi
+
+// ===== Vazifalari, hazmlanishi =====
+# Nukleotid tarkibiga kiruvchi qismlarni ko‘rsating.
++ Azotli asos
++ Pentoza
++ Fosfat qoldig‘i
+- Glitserol
+- Yog‘ kislota
+- Aminokislota
+= 1–3 fosfat qoldig‘i.
+
+# Purin asoslarini ko‘rsating.
++ Adenin
++ Guanin
+- Sitozin
+- Timin
+= Pirimidinlar — sitozin, uratsil, timin.
+
+# Pirimidin asoslarini ko‘rsating.
++ Sitozin
++ Uratsil
++ Timin
+- Adenin
+- Guanin
+- Gipoksantin
+= Bitta halqali.
+
+# Nukleotid va jarayon bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ UTF — glikogen sintezi
++ STF — fosfolipidlar sintezi
++ GTF — oqsil sintezi
+- UTF — fosfolipidlar sintezi
+- STF — glikogen sintezi
+- GTF — xolesterin sintezi
+= ATF — universal energiya tashuvchisi.
+
+# Nukleotid tutuvchi kofermentlarni ko‘rsating.
++ NAD⁺
++ FAD
++ Koenzim A
+- Biotin
+- Piridoksalfosfat
+- Tiaminpirofosfat (nukleotid sifatida)
+= NADP⁺ ham.
+
+# Ikkilamchi vositachi nukleotidlarni ko‘rsating.
++ cAMF
++ cGMF
+- UDF-glyukoza
+- FAFS
+= Gormonlar signalini uzatadi.
+
+# Nukleotid tutuvchi faollashgan oraliq birikmalarni ko‘rsating.
++ UDF-glyukoza
++ STF-xolin
++ S-adenozilmetionin
+- Glyukoza-6-fosfat
+- Atsetoatsetat
+- Laktat
+= FAFS ham.
+
+# Nuklein kislotalarni ichakda parchalovchi me’da osti bezi fermentlarini ko‘rsating.
++ DNKaza
++ RNKaza
+- Pepsin
+- Lipaza
+= Oligonukleotidlarga.
+
+# Nukleozidni azotli asos va pentoza(-fosfat)ga parchalovchi fermentlar qaysi?
++ Nukleozidazalar (fosforilazalar)
+- Nukleotidazalar
+- Fosfodiesterazalar (oligonukleotidlarni mononukleotidlarga)
+- DNKaza va RNKaza
+- Endonukleazalar
+= Oxirgi bosqich.
+
+# Nima uchun nukleotidlar ovqatning almashtirib bo‘lmaydigan omili emas?
++ Ular oddiy moddalardan sintezlanadi
+- Ular ovqatda bo‘lmaydi
+- Ular ichakda to‘liq so‘rilib, nuklein kislotalarga bevosita qo‘shiladi
+- Ular jigarda to‘planadi
+- Ular faqat bakteriyalarda bor
+= Ovqatdagi asoslar parchalanadi.
+
+// ===== Purin sintezi =====
+# Purin nukleotidlari de novo sintezi asosan qayerda boradi?
++ Jigar sitozolida
+- Buyrak mitoxondriyasida
+- Miya yadrosida
+- Mushak lizosomalarida
+- Eritrotsitlarda
+= FRPF asosida.
+
+# Purin sintezining boshlang‘ich substrati qaysi?
++ FRPF
+- Orot kislota
+- Karbamoilfosfat
+- Gipoksantin
+- Siydik kislota
+= Purin halqasi riboza-5-fosfat ustida yig‘iladi.
+
+# Purin halqasi atomlari manbalarini ko‘rsating.
++ Glitsin
++ Glutamin
++ Aspartat
++ N10-formil-TGF
+- Alanin
+- Serin (bevosita)
+- Leytsin
+- Karbamoilfosfat
+= CO₂ ham.
+
+# Purin halqasi atomlari va manbasi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ C4, C5, N7 — glitsin
++ N3, N9 — glutamin amid azoti
++ C2, C8 — N10-formil-TGF
+- C4, C5, N7 — aspartat
+- N3, N9 — CO₂
+- C2, C8 — glitsin
+= N1 — aspartat, C6 — CO₂.
+
+# Purin sintezining kalit fermenti qaysi?
++ Amidofosforiboziltransferaza
+- Karbamoilfosfatsintetaza II
+- Ksantinoksidaza
+- Timidilatsintaza
+- Aspartatkarbamoiltransferaza
+= FRPF + glutamin → 5-fosforibozilamin.
+
+@ p148_28
+# Rasmga ko‘ra purin de novo sintezida birinchi hosil bo‘ladigan purin nukleotidi qaysi?
++ IMF
+- AMF
+- GMF
+- UMF
+- STF
+= 9 reaksiyadan so‘ng.
+
+@ p148_28
+# Rasmga ko‘ra IMF dan AMF va GMF hosil bo‘lishi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ AMF — aspartat, GTF
++ GMF — glutamin, ATF
+- AMF — glutamin, ATF
+- GMF — aspartat, GTF
+= Reciprok boshqarish.
+
+@ p148_28
+# Rasmga ko‘ra riboza-5-fosfat qaysi yo‘l mahsuloti?
++ Pentozofosfat yo‘li
+- Glikoliz
+- Krebs sikli
+- β-oksidlanish
+- Ornitin sikli
+= FRPF-sintetaza ATF ishlatadi.
+
+# IMF sintezi uchun qancha ATF sarflanadi?
++ 6
+- 1
+- 2
+- 38
+- 0
+= 9 reaksiya.
+
+# Purin sintezini ingibirlovchi oxirgi mahsulotlarni ko‘rsating.
++ AMF
++ GMF
++ IMF
+- FRPF
+- Glutamin
+- Riboza-5-fosfat
+= Manfiy teskari aloqa.
+
+# Reciprok boshqarishning ahamiyati nima?
++ Adenil va guanil nukleotidlari muvozanatini saqlaydi
+- Pirimidinlar sintezini to‘xtatadi
+- Siydik kislotani ko‘paytiradi
+- Glikoliz va glyukoneogenez tezligini nukleotidlar orqali boshqaradi
+- Purin parchalanishini tezlashtiradi
+= AMF uchun GTF, GMF uchun ATF.
+
+// ===== Zahira yo‘li =====
+# Zahira yo‘lining ahamiyati nima?
++ Energiya tejaladi
+- Purinlar parchalanadi
+- Siydik kislota ko‘payadi
+- FRPF hosil bo‘ladi
+- Pirimidinlar sintezlanadi
+= Erkin asoslar qayta ishlatiladi.
+
+# Ferment va reaksiya bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ GGFRT — gipoksantin → IMF
++ AFRT — adenin → AMF
+- GGFRT — adenin → AMF
+- AFRT — guanin → GMF
+= FRPF bilan.
+
+# Zahira yo‘li ayniqsa qaysi to‘qimalarda muhim?
++ Bosh miya
++ Eritrotsitlar
+- Jigar
+- Ichak
+= Ularda de novo sintez kam.
+
+# Lesh–Nixan sindromi qaysi ferment yetishmovchiligi?
++ GGFRT
+- AFRT
+- Ksantinoksidaza
+- Adenozindezaminaza
+- UMF-sintaza
+= X-bog‘langan retsessiv.
+
+# Lesh–Nixan sindromi belgilarini ko‘rsating.
++ Og‘ir giperurikemiya
++ Xoreoatetoz
++ O‘z-o‘zini shikastlash
+- Megaloblast anemiya
+- Giperammoniyemiya
+- Albinizm
+= Lab va barmoqlarni tishlash.
+
+# Lesh–Nixan sindromida giperurikemiya mexanizmi nima?
++ FRPF to‘planib de novo sintez keskin kuchayadi
+- Ksantinoksidaza ishlamaydi
+- Buyrak kanalchalari uratni haddan tashqari ko‘p qayta so‘rib oladi
+- Urikaza faolligi oshadi
+- Pirimidinlar ko‘p parchalanadi
+= Purinlar ortiqcha parchalanadi.
+
+# Lesh–Nixan sindromida allopurinol qanday ta’sir qiladi?
++ Giperurikemiyani kamaytiradi, nevrologik belgilarni tuzatmaydi
+- Barcha belgilarni to‘liq tuzatadi
+- Faqat nevrologik belgilarni tuzatadi, siydik kislotaga ta’sir qilmaydi
+- Kasallikni og‘irlashtiradi
+- GGFRT ni faollashtiradi
+= Simptomatik.
+
+// ===== Parchalanish =====
+@ p149_29
+# Rasmga ko‘ra AMF parchalanishida qaysi oraliq mahsulotlar hosil bo‘ladi?
++ Adenozin
++ Inozin
++ Gipoksantin
+- Guanozin
+- Orot kislota
+- Allantoin
+= So‘ng ksantin.
+
+@ p149_29
+# Rasmga ko‘ra guanin ksantinga qaysi ferment ta’sirida aylanadi?
++ Guanaza
+- Ksantinoksidaza
+- Adenozindezaminaza
+- Urikaza
+- GGFRT
+= Dezaminlanish.
+
+@ p149_29
+# Rasmga ko‘ra ksantinoksidaza qaysi reaksiyalarni katalizlaydi?
++ Gipoksantin → ksantin
++ Ksantin → siydik kislota
+- Guanin → ksantin
+- Adenozin → inozin
+= Allopurinol ingibirlaydi.
+
+@ p149_29
+# Rasmga ko‘ra ksantinoksidaza ingibitorlarini ko‘rsating.
++ Allopurinol
++ Febuksostat
+- Probenetsid
+- Kolxitsin
+= Siydik kislota hosil bo‘lishi kamayadi.
+
+# Ksantinoksidaza tarkibidagi kofaktorlarni ko‘rsating.
++ Molibden
++ FAD
++ Fe
+- Mn²⁺
+- Zn²⁺
+- Biotin
+= Jigar va ichakda faol.
+
+# Odamda purinlar almashinuvining oxirgi mahsuloti qaysi?
++ Siydik kislota
+- Allantoin
+- Siydikchil
+- β-Alanin
+- Ksantin
+= Urikaza yo‘q.
+
+# Ko‘pchilik sutemizuvchilarda siydik kislota qaysi ferment ta’sirida allantoinga aylanadi?
++ Urikaza
+- Ksantinoksidaza
+- Guanaza
+- Arginaza
+- Ureaza
+= Odamda bu ferment yo‘q.
+
+# Siydik kislotaning xossalarini ko‘rsating.
++ Kuchsiz kislota
++ Suvda kam eriydi
++ Kuchli antioksidant
+- Kuchli asos
+- Suvda juda yaxshi eriydi
+- Kuchli zaharli
+= Fiziologik pH da natriy urat.
+
+# Siydik kislota qanday chiqariladi?
++ ≈ 2/3 buyrak, ≈ 1/3 ichak orqali
+- Faqat o‘pka orqali
+- Faqat teri orqali
+- ≈ 1/3 buyrak, ≈ 2/3 ichak orqali
+- Faqat o‘t bilan
+= Asosan siydik bilan.
+
+# Qon zardobida siydik kislota me’yori bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Erkaklar — 200–420 mkmol/l
++ Ayollar — 140–360 mkmol/l
++ Bolalar — 120–320 mkmol/l
+- Erkaklar — 2,5–8,3 mmol/l
+- Ayollar — 420–600 mkmol/l
+- Bolalar — 500–700 mkmol/l
+= Sutkalik siydikda 1,5–4,5 mmol.
+
+# Adenozindezaminaza yetishmovchiligi qanday kasallikka olib keladi?
++ Og‘ir kombinatsiyalangan immun tanqisligi
+- Podagra
+- Megaloblast anemiya
+- Lesh–Nixan sindromi
+- Orotatsiduriya
+= Birinchi gen terapiyasi.
+
+# Adenozindezaminaza yetishmovchiligida limfotsitlar nobud bo‘lish mexanizmi nima?
++ dATF to‘planib ribonukleotidreduktazani ingibirlaydi
+- Siydik kislota limfotsitlarda to‘planib, ularni kristallar bilan yemiradi
+- FRPF yetishmaydi
+- Ksantinoksidaza ortiqcha faollashadi
+- UMF-sintaza bloklanadi
+= DNK sintezi to‘xtaydi.
+
+// ===== Giperurikemiya va podagra =====
+# Giperurikemiya chegaralari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Erkaklar — > 420 mkmol/l
++ Ayollar — > 360 mkmol/l
+- Erkaklar — > 120 mkmol/l
+- Ayollar — > 600 mkmol/l
+= Me’yorning yuqori chegarasi.
+
+# Birlamchi giperurikemiyaning eng ko‘p sababi qaysi?
++ Buyrakda urat chiqarilishining irsiy pasayishi
+- FRPF-sintetaza faolligining irsiy oshishi va purinlar sintezining kuchayishi
+- GGFRT ning to‘liq yetishmovchiligi
+- Purinlarga boy ovqat
+- Kimyoterapiya
+= ≈ 90 % hollarda.
+
+# Hosil bo‘lishning ko‘payishi bilan bog‘liq ikkilamchi giperurikemiya sabablarini ko‘rsating.
++ Leykozlar va limfomalar
++ O‘sma lizisi sindromi
++ Gemolitik anemiya
+- Tiazid diuretiklar
+- Buyrak yetishmovchiligi
+- Laktatatsidoz
+= Psoriaz, purinlarga boy ovqat ham.
+
+# Chiqarilishning kamayishi bilan bog‘liq ikkilamchi giperurikemiya sabablarini ko‘rsating.
++ Buyrak yetishmovchiligi
++ Tiazid diuretiklar
++ Kichik dozadagi aspirin
+- Leykozlar
+- Psoriaz
+- Gemolitik anemiya
+= Alkogol, qo‘rg‘oshin ham.
+
+# Laktatatsidoz va ketoatsidozda giperurikemiya mexanizmi nima?
++ Laktat va keton tanachalari urat sekretsiyasi bilan raqobatlashadi
+- Jigarda purinlar de novo sintezi va siydik kislota hosil bo‘lishi keskin kuchayadi
+- Urikaza faollashadi
+- Ksantinoksidaza ingibirlanadi
+- Pirimidinlar parchalanadi
+= Chiqarilish kamayadi.
+
+# Purinlarga boy mahsulotlarni ko‘rsating.
++ Jigar
++ Buyrak
++ Pivo
+- Sut
+- Tuxum oqi
+- Guruch
+= Go‘sht, baliq ham.
+
+# Podagra nima?
++ Natriy monourat kristallarining bo‘g‘imlarda to‘planishi
+- Kalsiy oksalat toshlari
+- Sistin toshlari
+- Kalsiy pirofosfat kristallarining bo‘g‘im tog‘ayida to‘planishi
+- Xolesterin kristallari
+= Yallig‘lanish.
+
+# O‘tkir podagrik artrit ko‘pincha qaysi bo‘g‘imda boshlanadi?
++ Oyoq bosh barmog‘ining 1-kaft-falanga bo‘g‘imi
+- Tizza
+- Son-chanoq
+- Yelka
+- Umurtqalararo
+= Kuchli og‘riq, shish, qizarish.
+
+# Podagrada yallig‘lanish mexanizmi nima?
++ Kristallarni neytrofillar yutib mediatorlar ajratadi
+- Kristallar tog‘ayni faqat mexanik yemirib, yallig‘lanishsiz shikastlaydi
+- Bakterial infeksiya
+- Autoimmun antitanachalar
+- Allergik IgE reaksiyasi
+= Kolxitsin neytrofillar migratsiyasini kamaytiradi.
+
+# Surunkali podagra asoratlarini ko‘rsating.
++ Tofuslar
++ Urat toshlari
++ Urat nefropatiyasi
+- Okronoz
+- Ksantomalar
+- Albinizm
+= Teri osti urat to‘planishi.
+
+# Preparat va guruh bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Allopurinol — ksantinoksidaza ingibitori
++ Probenetsid — urikozurik vosita
++ Rasburikaza — urikaza preparati
+- Allopurinol — urikozurik vosita
+- Probenetsid — urikaza preparati
+- Rasburikaza — ksantinoksidaza ingibitori
+= Kolxitsin — o‘tkir xurujda.
+
+# Allopurinolning faol metaboliti qaysi?
++ Alloksantin
+- Allantoin
+- Gipoksantin
+- Ksantin
+- Inozin
+= Gipoksantin analogi.
+
+# Allopurinol berilganda siydik kislota o‘rniga qaysi moddalar chiqariladi?
++ Gipoksantin
++ Ksantin
+- Allantoin
+- Siydikchil
+= Ular yaxshiroq eriydi.
+
+# Urikozurik vositalarning ta’sir mexanizmi nima?
++ Kanalchalarda urat reabsorbsiyasini kamaytiradi
+- Ksantinoksidazani ingibirlaydi
+- Qonda siydik kislotani allantoin, CO₂ va H₂O₂ ga parchalaydi
+- Neytrofillar migratsiyasini kamaytiradi
+- Siydik kislota sintezini kuchaytiradi
+= Probenetsid, benzbromaron.
+
+# O‘tkir podagra xurujida ishlatiladigan preparatlarni ko‘rsating.
++ Kolxitsin
++ NYQV
++ Glyukokortikoidlar
+- Allopurinol (xuruj vaqtida boshlash)
+- Tiazid diuretiklar
+- Aspirin kichik dozada
+= Yallig‘lanishni kamaytiradi.
+
+# Podagrada parhez tavsiyalarini ko‘rsating.
++ Purinlarga boy ovqatni cheklash
++ Ko‘p suyuqlik ichish
++ Siydikni ishqoriylashtirish
+- Pivo ichish
+- Fruktozali ichimliklar
+- Go‘shtni ko‘paytirish
+= Urat eruvchanligi ortadi.
+
+// ===== Pirimidinlar =====
+# Pirimidin sintezining purin sintezidan asosiy farqi nima?
++ Halqa avval erkin yig‘ilib, so‘ng FRPF ga biriktiriladi
+- Halqa FRPF ustida yig‘iladi
+- Glitsin ishlatiladi
+- Formil-TGF ishlatiladi
+- Butun jarayon faqat mitoxondriya matriksida, FRPF ishtirokisiz boradi
+= Purinda halqa riboza-5-fosfat ustida yig‘iladi.
+
+# Pirimidin sintezining kalit fermenti qaysi?
++ Karbamoilfosfatsintetaza II
+- Karbamoilfosfatsintetaza I
+- Amidofosforiboziltransferaza
+- Ksantinoksidaza
+- Arginaza
+= UTF ingibirlaydi.
+
+# Karbamoilfosfatsintetazalar bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ KFS I — mitoxondriya, NH₃
++ KFS II — sitozol, glutamin
+- KFS I — sitozol, glutamin
+- KFS II — mitoxondriya, NH₃
+= KFS I — ornitin sikli, KFS II — pirimidinlar.
+
+# Karbamoilfosfatsintetaza II effektorlari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ UTF — ingibitor
++ FRPF va ATF — aktivator
+- UTF — aktivator
+- FRPF — ingibitor
+= Manfiy teskari aloqa.
+
+# Pirimidin sintezida qaysi ferment mitoxondriyada joylashgan?
++ Digidroorotatdegidrogenaza
+- Karbamoilfosfatsintetaza II
+- Aspartatkarbamoiltransferaza
+- UMF-sintaza
+- STF-sintetaza
+= Qolganlari sitozolda.
+
+# Pirimidin sintezi oraliq mahsulotlari ketma-ketligi qanday?
++ Karbamoilaspartat → digidroorotat → orotat → OMF → UMF
+- Orotat → karbamoilaspartat → digidroorotat → UMF → OMF → STF
+- UMF → orotat → digidroorotat
+- IMF → UMF → orotat
+- Karbamoilfosfat → IMF → UMF
+= UMF-sintaza ikki funksiyali.
+
+# UMF-sintaza qaysi faolliklarni birlashtiradi?
++ Orotatfosforiboziltransferaza
++ OMF-dekarboksilaza
+- Ksantinoksidaza
+- Ribonukleotidreduktaza
+= Ikki funksiyali ferment.
+
+# KAD ko‘p funksiyali oqsiliga kiruvchi fermentlarni ko‘rsating.
++ Karbamoilfosfatsintetaza II
++ Aspartatkarbamoiltransferaza
++ Digidroorotaza
+- UMF-sintaza
+- Digidroorotatdegidrogenaza
+- STF-sintetaza
+= Dastlabki uch ferment.
+
+# UTF dan STF hosil bo‘lishida amin guruh manbai qaysi?
++ Glutamin
+- Aspartat
+- Glitsin
+- NH₃ (erkin)
+- Alanin
+= STF-sintetaza.
+
+# Pirimidinlar parchalanish mahsulotlarini ko‘rsating.
++ β-Alanin
++ β-Aminoizomoy kislota
++ CO₂ va NH₃
+- Siydik kislota
+- Allantoin
+- Ksantin
+= Suvda yaxshi eriydi.
+
+# Pirimidin parchalanish mahsulotlari nima uchun podagraga o‘xshash kasallik chaqirmaydi?
++ Ular suvda yaxshi eriydi
+- Ular hosil bo‘lmaydi
+- Ular buyrakda to‘planadi
+- Ular faqat ichak orqali chiqadi
+- Ular urat bilan birikib cho‘kadi
+= β-alanin, β-aminoizomoy kislota.
+
+# Irsiy orotatsiduriya qaysi ferment yetishmovchiligi?
++ UMF-sintaza
+- Karbamoilfosfatsintetaza II
+- Ornitinkarbamoiltransferaza
+- Digidroorotatdegidrogenaza
+- GGFRT
+= Siydikda orot kislota kristallari.
+
+# Irsiy orotatsiduriya belgilarini ko‘rsating.
++ Siydikda orot kislota ko‘p
++ Megaloblast anemiya
++ O‘sishdan qolish
+- Giperammoniyemiya
+- Giperurikemiya
+- Albinizm
+= Folat va B₁₂ bilan tuzalmaydi.
+
+# Irsiy orotatsiduriyani davolashda uridin qanday ta’sir qiladi?
++ UMF ga aylanadi
++ UTF orqali KFS II ni ingibirlaydi
+- Orot kislotani parchalaydi
+- Ksantinoksidazani ingibirlaydi
+= Orot kislota hosil bo‘lishi kamayadi.
+
+# Orotatsiduriyaning irsiy shakli va OKT yetishmovchiligini farqlovchi belgilar bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Irsiy orotatsiduriya — megaloblast anemiya
++ OKT yetishmovchiligi — giperammoniyemiya
+- Irsiy orotatsiduriya — giperammoniyemiya
+- OKT yetishmovchiligi — megaloblast anemiya
+= Ikkalasida orot kislota oshadi.
+
+// ===== Dezoksiribonukleotidlar =====
+# Ribonukleotidreduktaza qanday reaksiyani katalizlaydi?
++ Ribonukleoziddifosfat → dezoksiribonukleoziddifosfat
+- dUMF → dTMF
+- IMF → AMF
+- Orotat → UMF
+- Gipoksantin → ksantin
+= Riboza 2’-holatda qaytariladi.
+
+# Ribonukleotidreduktaza uchun qaytaruvchi qaysi?
++ Tioredoksin
+- Glutation (yagona)
+- FADH₂
+- Askorbat
+- Ferredoksin
+= NADPH hisobiga tiklanadi.
+
+# Ribonukleotidreduktaza effektorlari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ dATF — umumiy ingibitor
++ ATF — aktivator
+- dATF — aktivator
+- ATF — ingibitor
+= dNTF muvozanatini saqlaydi.
+
+# Ribonukleotidreduktaza faolligi hujayra siklining qaysi fazasida eng yuqori?
++ S-faza
+- G₁-faza
+- G₂-faza
+- M-faza
+- G₀-faza
+= DNK replikatsiyasi.
+
+# Timidilatsintaza reaksiyasi qanday?
++ dUMF + metilen-TGF → dTMF + digidrofolat
+- UMF → STF
+- dTMF → dUMF
+- IMF → GMF
+- dUDF → UDF
+= Metil guruh qo‘shiladi.
+
+# Preparat va nishon ferment bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Metotreksat — digidrofolatreduktaza
++ 5-Ftoruratsil — timidilatsintaza
++ Gidroksimochevina — ribonukleotidreduktaza
++ Mikofenol kislota — IMF-degidrogenaza
+- Metotreksat — timidilatsintaza
+- 5-Ftoruratsil — ribonukleotidreduktaza
+- Gidroksimochevina — IMF-degidrogenaza
+- Mikofenol kislota — digidrofolatreduktaza
+= Leflunomid — digidroorotatdegidrogenaza.
+
+# Trimetoprim qaysi fermentni ingibirlaydi?
++ Bakterial digidrofolatreduktaza
+- Odam ksantinoksidazasi
+- Virus teskari transkriptazasi
+- Ribonukleotidreduktaza
+- Timidilatsintaza
+= Sulfametoksazol bilan birga.
+
+# Preparat va qo‘llanilishi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ 6-Merkaptopurin — leykozlar
++ Mikofenol kislota — transplantatsiyada immunosupressiya
++ Atsiklovir — gerpes
+- 6-Merkaptopurin — gerpes
+- Mikofenol kislota — leykozlar
+- Atsiklovir — transplantatsiyada immunosupressiya
+= Zidovudin — OIV.
+
+# Atsiklovir va zidovudin qanday ta’sir qiladi?
++ Zanjir terminatorlari
+- Ksantinoksidaza ingibitorlari
+- Urikozurik vositalar
+- Folat antagonistlari
+- Timidilatsintaza aktivatorlari
+= Virus polimerazalari.
+
+# Antimetabolitlar nima uchun ko‘proq tez bo‘linuvchi hujayralarga ta’sir qiladi?
++ Ular DNK sinteziga ko‘p nukleotid talab qiladi
+- Ularda ksantinoksidaza ko‘p
+- Ularda zahira yo‘li ishlamaydi
+- Ular dorini faol chiqaradi
+- Ular folat kislotani o‘zlari sintezlay olmaydi va tashqaridan oladi
+= Suyak ko‘migi, ichak epiteliysi, o‘smalar.
+
+# Antimetabolitlarning nojo‘ya ta’sirlarini ko‘rsating.
++ Anemiya
++ Leykopeniya
++ Mukozit
+- Giperglikemiya
+- Gipertoniya
+- Semirish
+= Tez bo‘linuvchi to‘qimalar zararlanadi.
+
+# Metotreksat toksikligidan himoya qilish uchun nima beriladi?
++ Folin kislota (leykovorin)
+- Allopurinol
+- Vitamin K
+- Uridin
+- Kolxitsin
+= TGF ni chetlab beradi.
+
+// ===== Yosh =====
+# Chaqaloqlarda siydik kislota infarkti nima?
++ Buyrak kanalchalarida urat kristallari to‘planishi
+- Miokard infarkti
+- Buyrak arteriyasi trombozi tufayli buyrak to‘qimasining nekrozi
+- Jigar nekrozi
+- Siydik pufagi yorilishi
+= Fiziologik holat, 1–2 haftada o‘tadi.
+
+# Chaqaloqlarda birinchi kunlarda siydik kislota nima uchun yuqori?
++ Eritrotsitlar ko‘p parchalanadi
+- Urikaza faolligi yuqori
+- Buyrak uratni chiqarmaydi umuman
+- Ona suti purinlarga juda boy
+- Ksantinoksidaza yo‘q
+= Siydik g‘isht-qizil rangda.
+
+# Menopauzadan keyin ayollarda giperurikemiya nima uchun ko‘payadi?
++ Estrogenlar urat chiqarilishini kuchaytirar edi
+- Estrogenlar siydik kislota sintezini kamaytirar edi
+- Progesteron ksantinoksidazani faollashtiradi
+- Urikaza sintezi to‘xtaydi
+- Ovqatlanish o‘zgaradi
+= Estrogen kamayadi.
+
+// ===== Laboratoriya =====
+# Urikaza usulida siydik kislota qaysi mahsulotlarga oksidlanadi?
++ Allantoin
++ CO₂
++ H₂O₂
+- Siydikchil
+- Ksantin
+- NH₃
+= Peroksidaza H₂O₂ ni ishlatadi.
+
+# Urikaza usulida H₂O₂ hisobiga rang hosil qilish reaksiyasi qanday nomlanadi?
++ Trinder reaksiyasi
+- Bertlo reaksiyasi
+- Uffelman reaksiyasi
+- Obermeyer reaksiyasi
+- Felling sinamasi
+= 520 nm.
+
+# Urikaza usulida natijani soxta kamaytiruvchi modda qaysi?
++ Askorbin kislota
+- Glyukoza
+- Natriy xlorid
+- Siydikchil
+- Kreatinin
+= H₂O₂ ni sarflaydi.
+
+# Mureksid sinamasida qanday reaktivlar ishlatiladi?
++ Konsentrlangan nitrat kislota
++ Ammiak eritmasi
+- FeCl₃
+- Ningidrin
+= Binafsha-qizil rang.
+
+# Mureksid sinamasida ammiak qo‘shilganda qanday rang hosil bo‘ladi?
++ Binafsha-qizil
+- Ko‘k
+- Yashil
+- Sariq
+- Rangsiz
+= Purpur kislotaning ammoniy tuzi.
+
+# Mureksid sinamasi amaliyotda nima uchun ishlatiladi?
++ Buyrak toshlari tarkibini aniqlash
+- Qonda glyukozani aniqlash
+- Me’da shirasida erkin va bog‘langan HCl ni aniqlash
+- Siydikda oqsilni aniqlash
+- Bilirubinni aniqlash
+= Purinlar va siydik kislotaga xos.
+
+# Kislotali siydikda siydik kislota kristallari qanday ko‘rinadi?
++ Sariq-qo‘ng‘ir romb, bochka yoki rozetka
+- Rangsiz oltiburchak plastinkalar (sistin kristallariga o‘xshash)
+- Konvert shaklidagi rangsiz kristallar
+- Tobut qopqog‘i shaklidagi
+- Ninasimon ko‘k kristallar
+= Amorf uratlar — g‘isht-qizil cho‘kma.
+
+# Giperurikemiyada sutkalik siydikda siydik kislota ko‘p chiqsa nima haqida o‘ylash kerak?
++ Sintez kuchaygan
+- Chiqarilish buzilgan
+- Buyrak yetishmovchiligi
+- Tiazid diuretiklar ta’siri
+- Me’yor
+= O‘smalar, ferment nuqsoni.
+
+# Nukleozid va nukleotid farqi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Nukleozid — azotli asos va pentoza
++ Nukleotid — nukleozid va fosfat qoldig‘i
+- Nukleozid — azotli asos, pentoza va fosfat
+- Nukleotid — faqat azotli asos va fosfat
+= Adenozin — nukleozid, AMF — nukleotid.
+
+# Purin nukleotidlari parchalanishida ishtirok etuvchi fermentlarni ko‘rsating.
++ Adenozindezaminaza
++ Purinnukleozidfosforilaza
++ Ksantinoksidaza
+- Timidilatsintaza
+- Karbamoilfosfatsintetaza II
+- Ribonukleotidreduktaza
+= Guanaza ham.
+
+# Fruktoza ortiqchasi qanday holatni chaqirishi mumkin?
++ Giperurikemiya
+- Gipourikemiya
+- Orotatsiduriya
+- Giperammoniyemiya
+- Fenilketonuriya
+= ATF sarflanib AMF parchalanadi.
+
+# I tip glikogenozda qanday purin almashinuvi buzilishi kuzatiladi?
++ Giperurikemiya
+- Gipourikemiya
+- Orotatsiduriya
+- Alkaptonuriya
+- Ksantinuriya
+= Laktat urat sekretsiyasiga raqobatchi.

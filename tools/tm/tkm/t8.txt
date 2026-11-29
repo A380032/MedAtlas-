@@ -1,0 +1,752 @@
+// TKM 8-mavzu: Dispers sistemalar
+
+// ===== Ta’rif va tasnif =====
+# Dispers sistema nima?
++ Bir modda mayda zarrachalar holida boshqa modda ichida taqsimlangan geterogen sistema
+- Ikki suyuqlikning har qanday nisbatda aralashgan gomogen eritmasi
+- Faqat qattiq moddalardan tashkil topgan, ichida hech qanday chegara bo‘lmagan kristall panjarali sistema
+- Bir komponentli toza modda
+- Faqat gazlar aralashmasi
+= Dispers faza va dispers muhitdan iborat.
+
+# Dispersligi qanday ifodalanadi?
++ D = 1 / a
+- D = a²
+- D = a · m
+- D = m / V
+- D = 1 / m
+= a — zarracha o‘lchami.
+
+# Sistemalar va zarracha o‘lchamini moslang: qaysilari to‘g‘ri?
++ Haqiqiy eritmalar — 1 nm dan kichik
++ Kolloid eritmalar — 1–100 nm
++ Dag‘al dispers sistemalar — 100 nm dan katta
+- Kolloid eritmalar — 1 nm dan kichik
+- Haqiqiy eritmalar — 1–100 nm
+- Dag‘al dispers sistemalar — 1–100 nm
+= Zarracha o‘lchami xossalarni belgilaydi.
+
+# Kolloid eritmalarning xossalarini ko‘rsating.
++ Tindal effekti
++ Filtrdan o‘tadi
++ Membranadan o‘tmaydi
+- Membranadan erkin o‘tadi
+- Tez cho‘kadi
+- Optik jihatdan to‘liq bir jinsli
+= Mikrogeterogen sistemalar.
+
+# Dag‘al dispers sistemalarga xos xossalarni ko‘rsating.
++ Loyqa
++ Beqaror (cho‘kadi yoki qatlamlarga ajraladi)
++ Filtrdan o‘tmaydi
+- Tiniq va gomogen
+- Membranadan erkin o‘tadi
+- Termodinamik barqaror
+= Suspenziya, emulsiya, ko‘pik.
+
+# Kolloid eritmalarga misollarni ko‘rsating.
++ Oqsil eritmalari
++ Kumush zoli
++ Qon plazmasi
+- NaCl eritmasi
+- Glyukoza eritmasi
+- BaSO₄ suspenziyasi
+= 1–100 nm.
+
+# Dispers muhit va faza bo‘yicha sistemalarni moslang: qaysilari to‘g‘ri?
++ Gazda suyuqlik — aerozol (tuman)
++ Suyuqlikda gaz — ko‘pik
++ Suyuqlikda suyuqlik — emulsiya
++ Qattiqda suyuqlik — gel
+- Suyuqlikda gaz — emulsiya
+- Gazda suyuqlik — gel
+- Suyuqlikda suyuqlik — ko‘pik
+- Qattiqda suyuqlik — aerozol
+= Suyuqlikda qattiq — suspenziya, zol.
+
+# Sut qanday dispers sistema?
++ Emulsiya
+- Suspenziya
+- Ko‘pik
+- Gel
+- Aerozol
+= Suyuqlikda suyuqlik.
+
+# Simetikon qaysi dispers sistemani parchalaydi?
++ Ichak ko‘pigini
+- Yog‘ emulsiyasini
+- Qon gelini
+- Kumush zolini
+- Tamaki tutunini
+= Suyuqlikda gaz.
+
+# Liofil sistemalarning xususiyatlarini ko‘rsating.
++ Zarracha erituvchi bilan kuchli ta’sirlashadi
++ O‘z-o‘zidan hosil bo‘ladi
++ Barqaror
+- Barqarorlashtiruvchi kerak
+- Faqat metall zollari
+- Kam elektrolitda koagulyatsiyalanadi
+= Oqsillar, kraxmal eritmalari.
+
+# Liofob sistemalarga misollarni ko‘rsating.
++ Metall zollari
++ AgI zoli
+- Oqsil eritmalari
+- Kraxmal eritmasi
+= Ta’sirlashuv kuchsiz, barqarorlashtiruvchi kerak.
+
+// ===== Olish va tozalash =====
+# Dispersiyalash usullarini ko‘rsating.
++ Mexanik (kolloid tegirmon)
++ Ultratovush
++ Elektr yoyi (Bredig usuli)
++ Peptizatsiya
+- Erituvchini almashtirish
+- Gidroliz reaksiyasi
+- Qaytarilish reaksiyasi
+- Almashinish reaksiyasi
+= Yirik zarrachalar maydalanadi.
+
+# Kondensatsiya usullarini ko‘rsating.
++ Erituvchini almashtirish
++ Gidroliz reaksiyasi
++ Qaytarilish reaksiyasi
+- Kolloid tegirmon
+- Ultratovush
+- Peptizatsiya
+= Molekula va ionlar birlashadi.
+
+# Peptizatsiya nima?
++ Cho‘kmani elektrolit yoki SFM ta’sirida kolloid holatga o‘tkazish
+- Kolloid zarrachalarning elektrolit ta’sirida bir-biriga yopishib, yiriklashib cho‘kishi
+- Zolni membrana orqali tozalash
+- Gelning suyuqlik ajratishi
+- Ionlarning kristallanib cho‘kishi
+= Dispersiyalash usuli.
+
+# Fe(OH)₃ zoli qanday olinadi?
++ FeCl₃ ning qaynoq suvda gidrolizi bilan
+- FeCl₃ ni sovuq suvda eritib
+- Temirni ultratovushda maydalab
+- Fe(OH)₃ cho‘kmasini qizdirib
+- Temirni elektr yoyida bug‘latib
+= Kimyoviy kondensatsiya.
+
+# Kolloid eritmalarni tozalash usullarini ko‘rsating.
++ Dializ
++ Elektrodializ
++ Ultrafiltratsiya
+- Koagulyatsiya
+- Peptizatsiya
+- Sedimentatsiya
+= Past molekulyar aralashmalar chiqariladi.
+
+# Gemodializda qonda nimalar qoladi?
++ Oqsillar
++ Qon hujayralari
+- Mochevina
+- Kreatinin
+= Kichik molekulalar dializ eritmasiga o‘tadi.
+
+# Qaysi tuzilma tabiiy ultrafiltr hisoblanadi?
++ Buyrak koptokchalari
+- Jigar hujayralari
+- O‘pka alveolalari
+- Ichak vorsinkalari
+- Me’da shilliq qavati
+= Bosim ostida filtrlash.
+
+// ===== Mitsella tuzilishi =====
+# AgNO₃ ga mo‘l KI qo‘shilganda AgI yadrosi qaysi ionlarni adsorbsiyalaydi?
++ I⁻
+- Ag⁺
+- K⁺
+- NO₃⁻
+- H⁺
+= Panet–Fayans qoidasi.
+
+@ t08_mitsella
+# Rasmdagi mitsellada potensial hosil qiluvchi ionlar qaysi?
++ I⁻
+- K⁺
+- Ag⁺
+- NO₃⁻
+- OH⁻
+= Yadro sirtiga adsorbsiyalangan.
+
+@ t08_mitsella
+# Rasmdagi mitsellada qarshi ionlar qaysi qavatlarda joylashgan?
++ Adsorbsion qavatda
++ Diffuz qavatda
+- Faqat yadro ichida
+- Faqat potensial hosil qiluvchi ionlar orasida, yadroda
+= Qarshi ionlar — K⁺.
+
+@ t08_mitsella
+# Rasmdagi granula zaryadi qanday?
++ Manfiy
+- Musbat
+- Neytral
+- O‘zgaruvchan, pH ga bog‘liq emas
+- Zaryadi yo‘q, chunki qarshi ionlar to‘liq qoplagan
+= {…}^x−.
+
+@ t08_mitsella
+# Rasmda sirpanish chegarasida qaysi potensial aniqlanadi?
++ Elektrokinetik (ζ) potensial
+- Termodinamik (φ) potensial
+- Standart elektrod potensiali
+- Membrana potensiali
+- Diffuziya potensiali
+= Granula va diffuz qavat orasida.
+
+# Mitsella qismlarini moslang: qaysilari to‘g‘ri?
++ [mAgI] — agregat (yadro)
++ nI⁻ — potensial hosil qiluvchi ionlar
++ xK⁺ — diffuz qavat qarshi ionlari
+- [mAgI] — diffuz qavat
+- nI⁻ — qarshi ionlar
+- xK⁺ — potensial hosil qiluvchi ionlar
+= (n − x)K⁺ — adsorbsion qavat.
+
+# ζ-potensial va zol barqarorligi qanday bog‘langan?
++ ζ-potensial katta bo‘lsa, zol barqarorroq
+- ζ-potensial katta bo‘lsa, zol beqarorroq
+- Bog‘liq emas
+- ζ-potensial nolga teng bo‘lsa, zol eng barqaror
+- Faqat termodinamik potensial ahamiyatli
+= Zarrachalar kuchliroq itariladi.
+
+# AgNO₃ mo‘l bo‘lsa, AgI granulasi qanday zaryadlanadi?
++ Musbat
+- Manfiy
+- Neytral
+- Zaryadsiz va darhol cho‘kadi
+- Zaryad ishorasi pH ga bog‘liq
+= Potensial hosil qiluvchi ion — Ag⁺.
+
+// ===== Elektrokinetik hodisalar =====
+# Elektrokinetik hodisalarni moslang: qaysilari to‘g‘ri?
++ Elektroforez — zarrachalarning elektr maydonida harakati
++ Elektroosmos — dispers muhitning g‘ovakli to‘siq orqali harakati
++ Oqim potensiali — suyuqlik bosim bilan haydalganda potensial hosil bo‘lishi
++ Sedimentatsiya potensiali — zarrachalar cho‘kayotganda potensial hosil bo‘lishi
+- Elektroforez — suyuqlikning kapillyar orqali harakati
+- Elektroosmos — zarrachalar cho‘kayotganda potensial hosil bo‘lishi
+- Sedimentatsiya potensiali — zarrachalarning elektr maydonida harakati
+- Oqim potensiali — dispers fazaning elektrodga cho‘kishi
+= Dorn effekti — sedimentatsiya potensiali.
+
+# Elektroforez tezligi qaysi kattalikka proporsional?
++ ζ-potensialga
+- Termodinamik potensialga teskari
+- Zarracha massasiga
+- Eritma haroratiga teskari
+- Zarrachalar soniga
+= Gelmgols–Smoluxovskiy tenglamasi.
+
+# pH izoelektrik nuqtadan yuqori bo‘lsa, oqsil qanday zaryadlanadi?
++ Manfiy
+- Musbat
+- Neytral
+- Zaryadi pH ga bog‘liq emas
+- Ikki marta musbat
+= Past pH da musbat.
+
+# Zardob oqsillari fraksiyalari va ulushini moslang: qaysilari to‘g‘ri?
++ Albumin — 55–65 %
++ γ-globulinlar — 12–20 %
++ α₁-globulinlar — 2–4 %
+- Albumin — 12–20 %
+- γ-globulinlar — 55–65 %
+- α₁-globulinlar — 30–40 %
+= α₂ — 7–10 %, β — 8–12 %.
+
+# Fraksiyalar va ularning asosiy oqsillarini moslang: qaysilari to‘g‘ri?
++ α₁-globulinlar — α₁-antitripsin
++ α₂-globulinlar — gaptoglobin, seruloplazmin
++ β-globulinlar — transferrin
++ γ-globulinlar — immunoglobulinlar
+- γ-globulinlar — transferrin
+- β-globulinlar — immunoglobulinlar
+- α₁-globulinlar — seruloplazmin
+- α₂-globulinlar — albumin
+= Elektroforez bilan ajratiladi.
+
+# Mieloma kasalligida elektroforegrammada nima kuzatiladi?
++ γ-sohada tor "M-gradient"
+- Albuminning keskin ortishi
+- α₁-globulinlarning yo‘qolishi
+- β-globulinlarning keng ortishi
+- Barcha fraksiyalarning bir tekis kamayishi
+= Monoklonal immunoglobulin.
+
+# Nefrotik sindromda elektroforegrammada nima kuzatiladi?
++ Albumin kamayadi
++ α₂-globulinlar ortadi
+- Albumin ortadi
+- γ-sohada M-gradient paydo bo‘ladi
+= Oqsil siydik bilan yo‘qotiladi.
+
+# Jigar sirrozida elektroforegramma qanday o‘zgaradi?
++ Albumin kamayib, γ-globulinlar keng ortadi
+- Albumin ortib, γ-globulinlar yo‘qoladi
+- Faqat α₁-globulinlar ortadi
+- O‘zgarmaydi
+- γ-sohada tor M-gradient paydo bo‘ladi
+= Albumin sintezi kamayadi.
+
+# O‘tkir yallig‘lanishda qaysi fraksiyalar ortadi?
++ α₁-globulinlar
++ α₂-globulinlar
+- Albumin
+- γ-globulinlar faqat
+= O‘tkir faza oqsillari.
+
+// ===== Molekulyar-kinetik va optik xossalar =====
+# Broun harakati nima?
++ Kolloid zarrachalarning muhit molekulalari zarbalari ta’sirida tartibsiz harakati
+- Zarrachalarning tashqi elektr maydonida qarama-qarshi zaryadli elektrod tomon bir yo‘nalishda harakati
+- Zarrachalarning og‘irlik kuchi ta’sirida cho‘kishi
+- Suyuqlikning g‘ovakli to‘siq orqali harakati
+- Zarrachalarning yorug‘likni sochishi
+= Kinetik barqarorlikni ta’minlaydi.
+
+# Kolloid eritmalarning osmotik bosimi nima uchun juda kichik?
++ Zarrachalar soni kam
+- Zarrachalar juda kichik va ko‘p
+- Kolloidlar membranadan o‘tadi
+- Kolloidlar zaryadsiz
+- Kolloidlar faqat gaz muhitda bo‘ladi
+= Plazmaning onkotik bosimi ≈ 3,5–4 kPa.
+
+# Ultrasentrifuga nima uchun ishlatiladi?
++ Sedimentatsiyani tezlashtirib, oqsillarning molekulyar massasini aniqlash uchun
+- Kolloid eritmani dializ qilish uchun
+- Metall zollarini elektr yoyi bilan olish va ularni ultratovush bilan maydalash uchun
+- Tindal effektini kuzatish uchun
+- Gelni suyultirish uchun
+= Og‘irlik kuchi kuchaytiriladi.
+
+# Tindal effekti nima?
++ Kolloid eritmadan yon tomondan o‘tgan yorug‘lik dastasining yorug‘ konus ko‘rinishi
+- Haqiqiy eritmaning ko‘rinadigan yorug‘likni to‘liq yutib, qorong‘i konus hosil qilishi va qizishi
+- Zarrachalarning elektr maydonida harakati
+- Eritmaning qizdirilganda rang o‘zgartirishi
+- Zarrachalarning tartibsiz harakati
+= Haqiqiy eritmada kuzatilmaydi.
+
+# Reley qonuniga ko‘ra sochilish to‘lqin uzunligiga qanday bog‘liq?
++ To‘lqin uzunligining 4-darajasiga teskari proporsional
+- To‘lqin uzunligiga to‘g‘ri proporsional
+- To‘lqin uzunligining kvadratiga to‘g‘ri proporsional
+- To‘lqin uzunligiga bog‘liq emas
+- To‘lqin uzunligining kubiga to‘g‘ri proporsional
+= Ko‘k nur kuchliroq sochiladi.
+
+# Kolloid zarrachalarni qanday asboblar bilan ko‘rish mumkin?
++ Ultramikroskop
++ Elektron mikroskop
+- Oddiy lupa
+- Ko‘z bilan bevosita
+= Oddiy yorug‘lik mikroskopida ko‘rinmaydi.
+
+# EChT yallig‘lanishda nima uchun ortadi?
++ Fibrinogen va globulinlar ko‘payib, eritrotsitlar "tanga ustunlari" bo‘lib yopishadi
+- Eritrotsitlar soni keskin ko‘payib, qon quyuqlashadi
+- Albumin ko‘payib, eritrotsitlarni bir-biridan itaradi va ularning manfiy zaryadini oshirib yuboradi
+- Eritrotsitlarning manfiy zaryadi keskin ortadi
+- Qon plazmasining zichligi kamayadi
+= Sedimentatsiya xossasi.
+
+# EChT me’yorlarini ko‘rsating.
++ Erkaklarda 2–10 mm/soat
++ Ayollarda 2–15 mm/soat
+- Erkaklarda 20–40 mm/soat
+- Ayollarda 50–70 mm/soat
+= Yallig‘lanishda ortadi.
+
+# Nanozarrachalarning tibbiyotdagi afzalliklarini ko‘rsating.
++ To‘qima va hujayralarga kira oladi
++ Sirtiga dori yoki antitelo biriktirish mumkin
++ O‘smada ko‘proq to‘planadi
+- Har qanday membranadan o‘tmaydi
+- Faqat oshqozonda eriydi
+- Doimo zaharsiz
+= 1–100 nm.
+
+# Nanozarrachalar va ularning qo‘llanishini moslang: qaysilari to‘g‘ri?
++ Liposomalar — liposomal doksorubitsin
++ Lipid nanozarrachalar — mRNK vaksinalari
++ Temir oksidi nanozarrachalari — MRT kontrasti
++ Kumush nanozarrachalari — antibakterial bog‘lamlar
+- Liposomalar — MRT kontrasti
+- Kumush nanozarrachalari — mRNK vaksinalari
+- Temir oksidi — paklitakselni erituvchisiz yuborish
+- Lipid nanozarrachalar — antibakterial qoplamalar
+= Albuminli nanozarrachalar — paklitaksel.
+
+# Liposomalar qanday tuzilishga ega?
++ Fosfolipid qo‘sh qavatli pufakchalar
+- Metall kumush zoli
+- Superparamagnit temir oksidi yadrosi
+- Albumin bilan bog‘langan dori
+- Polisaxarid toladan iborat to‘r
+= Dori zaharliligini kamaytiradi.
+
+// ===== Barqarorlik va koagulyatsiya =====
+# Agregativ barqarorlik omillarini ko‘rsating.
++ Zarrachalarning bir xil zaryadi (ζ-potensial)
++ Solvat (gidrat) qobiq
++ Himoya kolloidlari
+- Zarrachalarning har xil zaryadi
+- Elektrolitlarning ko‘pligi
+- Yuqori harorat
+= Zarrachalar yopishmaydi.
+
+# Kinetik barqarorlik nima bilan ta’minlanadi?
++ Broun harakati
+- Gidrat qobiq
+- Zarrachalarning yopishishi
+- Elektrolit qo‘shish
+- Koagulyatsiya
+= Zarrachalar cho‘kmaydi.
+
+# Koagulyatsiyani chaqiruvchi omillarni ko‘rsating.
++ Harorat
++ Aralashtirish
++ Qarama-qarshi zaryadli zol qo‘shish
++ Elektrolitlar
+- Himoya kolloidlari
+- Gidrat qobiqning qalinlashishi
+- ζ-potensialning ortishi
+- Peptizatsiya
+= Zarrachalar yopishib cho‘kadi.
+
+# Koagulyatsiya bo‘sag‘asi nima?
++ Koagulyatsiyani boshlash uchun zarur elektrolitning eng kam konsentratsiyasi
+- Koagulyatsiya to‘liq tugagan vaqt
+- Zolning maksimal konsentratsiyasi
+- Zarrachaning eng katta o‘lchami
+- Koagulyatsiyani butunlay to‘xtatish uchun zarur bo‘lgan himoya kolloidining eng kam miqdori
+= mmol/l da ifodalanadi.
+
+# Shulse–Gardi qoidasiga ko‘ra koagulyatsiyani qaysi ion chaqiradi?
++ Granula zaryadiga qarama-qarshi zaryadli ion
+- Granula zaryadi bilan bir xil zaryadli ion
+- Faqat neytral molekulalar
+- Faqat bir zaryadli ionlar
+- Faqat H⁺ ionlari
+= Koagullovchi ion.
+
+# Bir, ikki va uch zaryadli ionlar uchun koagulyatsiya bo‘sag‘alari nisbati qanday?
++ ≈ 730 : 11 : 1
+- ≈ 1 : 2 : 3
+- ≈ 1 : 11 : 730
+- ≈ 3 : 2 : 1
+- ≈ 1 : 1 : 1
+= Zaryadning 6-darajasiga proporsional.
+
+# Manfiy zaryadli zol uchun qaysi ion eng kuchli koagullovchi?
++ Al³⁺
+- Na⁺
+- Ca²⁺
+- Cl⁻
+- SO₄²⁻
+= Qarama-qarshi zaryadli va eng ko‘p zaryadli.
+
+# Musbat zaryadli zol uchun qaysi ion eng kuchli koagullovchi?
++ PO₄³⁻
+- Cl⁻
+- SO₄²⁻
+- Al³⁺
+- Na⁺
+= Uch zaryadli anion.
+
+# Himoya kolloidlarini ko‘rsating.
++ Oqsillar
++ Jelatina
+- Natriy xlorid
+- Alyuminiy sulfat
+= Liofob zollarni koagulyatsiyadan saqlaydi.
+
+# Oqsil bilan himoyalangan kumush zollarini ko‘rsating.
++ Protargol
++ Kollargol
+- Bariy sulfat suspenziyasi
+- Simetikon
+= Antiseptik preparatlar.
+
+# Qon oqsillarining himoya xossasi susaysa, nima osonlashadi?
++ Tosh hosil bo‘lishi
+- Qon ivishining to‘xtashi
+- Gemoliz
+- Gemoglobin sintezi
+- Kislorod tashilishi
+= Kalsiy fosfat, xolesterin zarrachalari kolloid holda ushlanadi.
+
+// ===== Qon dispers sistema sifatida =====
+# Qon dispers sistemasida dispers muhit va dispers faza qaysi?
++ Muhit — plazma, faza — shaklli elementlar
+- Muhit — eritrotsitlar, faza — plazma
+- Muhit — fibrinogen, faza — albumin
+- Muhit — suv, faza — faqat tuzlar
+- Muhit — trombotsitlar, faza — leykotsitlar
+= Asosan eritrotsitlar.
+
+# Eritrotsitlar sirti nima hisobiga manfiy zaryadlangan?
++ Sial kislotalar
+- Gemoglobin
+- Fosfat ionlari
+- Xolesterin
+- Glyukoza
+= ζ ≈ −15 mV.
+
+# Gemoliz turlari va sabablarini moslang: qaysilari to‘g‘ri?
++ Osmotik — gipotonik eritma quyish
++ Kimyoviy — saponinlar, o‘t kislotalari
++ Biologik — ilon zahari
++ Immun — mos kelmagan qon quyish
+- Osmotik — ilon zahari
+- Kimyoviy — mos kelmagan qon quyish
+- Immun — distillangan suv
+- Biologik — muzlatish-eritish
+= Fizik — muzlatish-eritish, chayqatish.
+
+# Me’yorda gemoliz qaysi NaCl konsentratsiyasida boshlanadi?
++ 0,46–0,48 %
+- 0,9 %
+- 0,32–0,34 %
+- 0,1 %
+- 1,5 %
+= To‘liq gemoliz 0,32–0,34 % da.
+
+# Osmotik rezistentlikning kamayishi qaysi kasallikka xos?
++ Irsiy sferotsitoz
+- Temir tanqisligi anemiyasi
+- Talassemiya
+- Politsitemiya
+- Gemoxromatoz
+= Sharsimon eritrotsitlar kam suv qabul qilib yoriladi.
+
+# Agglyutinatsiya nima?
++ Zarrachalarning antitelolar ta’sirida yopishishi
+- Eritrotsitlarning gipotonik muhitda yorilishi
+- Fibrinogenning fibringa aylanishi
+- Gelning suyuqlik ajratishi
+- Oqsillarning tuzlanishi
+= Koagulyatsiyaning o‘ziga xos turi.
+
+# Qon guruhini aniqlashda qaysi zardoblar ishlatiladi?
++ Anti-A
++ Anti-B
++ Anti-D
+- Anti-C3
+- Anti-albumin
+- Anti-gemoglobin
+= Agglyutinatsiya reaksiyasi.
+
+# Qon ivishini dispers sistemalar nuqtai nazaridan qanday tavsiflash mumkin?
++ Sol holatidagi plazmaning gelga aylanishi
+- Gelning solga aylanishi
+- Emulsiyaning ko‘pikka aylanishi
+- Suspenziyaning eritmaga aylanishi
+- Aerozolning kondensatsiyasi
+= Fibrin uch o‘lchamli to‘r hosil qiladi.
+
+# Qon laxtasining qisqarib zardob ajratishi qanday hodisa?
++ Sinerezis
+- Tiksotropiya
+- Peptizatsiya
+- Bo‘kish
+- Solyubilizatsiya
+= Retraksiya.
+
+// ===== Dag‘al dispers sistemalar =====
+# Emulsiya turlarini moslang: qaysilari to‘g‘ri?
++ To‘g‘ri emulsiya — moy suvda (sut)
++ Teskari emulsiya — suv moyda (sariyog‘)
+- To‘g‘ri emulsiya — suv moyda
+- Teskari emulsiya — moy suvda
+= Emulgatorlar barqarorlashtiradi.
+
+# Mitsella hosil bo‘lishining kritik konsentratsiyasi (MHKK) nima?
++ SFM molekulalari mitsellalarga birlasha boshlaydigan konsentratsiya
+- Kolloid zarrachalar koagulyatsiyalanadigan konsentratsiya
+- Eritrotsitlar gemolizlanadigan konsentratsiya
+- Gel suyuladigan konsentratsiya
+- Oqsil tuzlanadigan konsentratsiya
+= Undan yuqorida mitsellalar hosil bo‘ladi.
+
+# Suvdagi SFM mitsellasida molekulalar qanday joylashadi?
++ Gidrofob dumlar ichkarida, gidrofil boshlar tashqarida
+- Gidrofil boshlar ichkarida, gidrofob dumlar tashqarida
+- Tartibsiz holda
+- Barcha qismlar bir tekisda
+- Faqat zanjir shaklida
+= Ichida yog‘lar "eriydi".
+
+# Solyubilizatsiya nima?
++ Suvda erimaydigan moddalarning mitsella ichida "erishi"
+- Gelning suyuqlik ajratishi
+- Kolloid zarrachalarning cho‘kishi
+- Oqsilning izoelektrik nuqtada zaryadsiz bo‘lib, gidrat qobig‘ini yo‘qotib cho‘kishi
+- Emulsiyaning qatlamlarga ajralishi
+= Yog‘lar, xolesterin.
+
+# O‘t kislotalari tuzlarining ichakdagi vazifalarini ko‘rsating.
++ Yog‘larni mayda tomchilarga emulsiyalaydi
++ Yog‘ hazm mahsulotlarini aralash mitsellalarda so‘rilish joyiga yetkazadi
+- Yog‘larni to‘g‘ridan-to‘g‘ri gidrolizlaydi
+- Oqsillarni denaturatsiyalaydi
+= Lipaza ta’sir yuzasi ortadi.
+
+# O‘t yetishmasa qanday holat rivojlanadi?
++ Steatoreya
+- Gemoliz
+- Gipernatriyemiya
+- Giperkaliyemiya
+- Metabolik alkaloz
+= Yog‘ va yog‘da eruvchi vitaminlar so‘rilmaydi.
+
+# Emulsiyaning qatlamlarga ajralish bosqichlarini ko‘rsating.
++ Qaymoqlanish
++ Koalessensiya
+- Peptizatsiya
+- Bo‘kish
+= Tomchilar qalqib chiqadi va qo‘shiladi.
+
+# Ingalyatsiyada qaysi o‘lchamdagi zarrachalar davolash uchun eng qulay?
++ 1–5 mkm
+- 10 mkm dan katta
+- 5–10 mkm
+- 1 mkm dan kichik
+- 50–100 mkm
+= Mayda bronxlar va bronxiolalarga yetadi.
+
+# 10 mkm dan katta zarrachalar asosan qayerda o‘tiradi?
++ Burun-halqum va og‘iz bo‘shlig‘ida
+- Alveolalarda
+- Bronxiolalarda
+- Kekirdakda faqat
+- Plevra bo‘shlig‘ida va o‘pka to‘qimasining chuqur qismlarida
+= Speyser ularni ushlab qoladi.
+
+# Speyser (oraliq kamera) qanday foyda beradi?
++ Bronxlarga yetadigan dori ulushi ortadi
++ Og‘iz kandidozi kamayadi
+- Aerozol tezligi oshadi
+- Yirik zarrachalar ko‘proq og‘izga tushadi
+= Bolalar va keksalarga tavsiya etiladi.
+
+// ===== YuMB eritmalari va gellar =====
+# YuMB eritmalarining liofob zollardan farqini ko‘rsating.
++ O‘z-o‘zidan eriydi
++ Termodinamik barqaror
++ Yuqori qovushqoqlikka ega
+- Kam miqdordagi elektrolitda koagulyatsiyalanadi
+- Barqarorlashtiruvchisiz hosil bo‘lmaydi
+- Cho‘kishi doimo qaytmas
+= Biopolimerlar eritmasi.
+
+# YuMB eritmalari qaysi kolloid xossalarga ega?
++ Sekin diffuziya
++ Membranadan o‘tmaslik
++ Tindal effekti
+- Tez diffuziya
+- Membranadan erkin o‘tish
+- Katta osmotik bosim
+= Molekulalar o‘lchami kolloid zarrachalarga yaqin.
+
+# Bo‘kish nima?
++ YuMB ning erituvchini yutib, hajmi ortishi
+- Gelning siqilib suyuqlik chiqarishi
+- Oqsilning tuz ta’sirida cho‘kishi
+- Kolloid zarrachalarning yopishishi
+- Suyuqlikning kapillyarda ko‘tarilishi
+= Cheklangan va cheklanmagan.
+
+# Jelatina sovuq suvda qanday o‘zgaradi?
++ Cheklangan bo‘kish — faqat bo‘kadi
+- Cheklanmagan bo‘kish — to‘liq eriydi
+- Koagulyatsiyalanadi
+- Tuzlanadi
+- O‘zgarmaydi
+= Issiq suvda to‘liq eriydi.
+
+# Bo‘kish qaysi pH da eng kam?
++ Izoelektrik nuqtada
+- pH 1 da
+- pH 14 da
+- pH 7 da har doim
+- Bo‘kish pH ga bog‘liq emas
+= Oqsil zaryadsiz.
+
+# Tuzlanish (isolash) nima?
++ Ko‘p neytral tuz oqsil gidrat qobig‘ini tortib olib, uni cho‘ktirishi
+- Kam elektrolit ta’sirida oqsilning qaytmas denaturatsiyasi
+- Oqsilning izoelektrik nuqtada erishi
+- Oqsilning issiqda koagulyatsiyasi
+- Oqsilning kislota bilan gidrolizi
+= Faollik saqlanadi; (NH₄)₂SO₄.
+
+# Gelga misollarni ko‘rsating.
++ Jelatina
++ Agar
++ Qon laxtasi
++ Ko‘zning shishasimon tanasi
+- Sut
+- Tuman
+- Ko‘pik
+- Kumush zoli
+= Erituvchini ushlab turgan uch o‘lchamli to‘r.
+
+# Tiksotropiya nima?
++ Gelning chayqatilganda suyulib, tinch turganda qayta qotishi
+- Gelning vaqt o‘tishi bilan siqilib suyuqlik chiqarishi
+- YuMB ning erituvchini yutishi
+- Zolning elektrolit ta’sirida cho‘kishi
+- Emulsiyaning qatlamlarga ajralishi
+= Sinerezisdan farqli.
+
+# Donnan muvozanati nimaga sabab bo‘ladi?
++ Kichik ionlarning membrana ikki tomonida notekis taqsimlanishiga
+- Oqsillarning membranadan erkin o‘tib, kichik ionlarni bir tekis taqsimlashiga
+- Barcha ionlarning teng taqsimlanishiga
+- Gelning suyulishiga
+- Eritrotsitlarning agglyutinatsiyasiga
+= Membranadan o‘tmaydigan oqsil ionlari tufayli.
+
+# Puazeyl qonuniga ko‘ra hajmiy oqim qanday bog‘liq?
++ Radiusning 4-darajasiga to‘g‘ri, qovushqoqlikka teskari proporsional
+- Radiusga to‘g‘ri, qovushqoqlikka ham to‘g‘ri proporsional, uzunlikka bog‘liq emas
+- Radiusning kvadratiga teskari proporsional
+- Faqat bosimga bog‘liq, radiusga bog‘liq emas
+- Qovushqoqlikning 4-darajasiga proporsional
+= Q = π·r⁴·ΔP / (8·η·l).
+
+# Qonning qovushqoqligi asosan nimalarga bog‘liq?
++ Gematokrit
++ Fibrinogen miqdori
+- Qondagi glyukoza
+- Plazmadagi natriy
+= Suvnikidan 4–5 marta katta.
+
+# Politsitemiyada qanday xavflar ortadi?
++ Tromboz
++ Insult
++ Miokard infarkti
+- Qon ketish
+- Gemoliz
+- Gipotenziya
+= Gematokrit 60–65 %, qovushqoqlik ortadi.
+
+// ===== Ko‘nikma =====
+# Osmotik rezistentlikda minimal rezistentlik qanday aniqlanadi?
++ Ustki qism och pushti rangga kirgan eng yuqori konsentratsiya bo‘yicha
+- Cho‘kma butunlay yo‘qolgan, eritma tiniq qizil bo‘lgan probirka bo‘yicha
+- Eng past konsentratsiyali probirka bo‘yicha
+- Rang o‘zgarmagan probirka bo‘yicha
+- Eritma qaynagan probirka bo‘yicha
+= Gemoliz boshlanishi.

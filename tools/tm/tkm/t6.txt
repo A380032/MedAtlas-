@@ -1,0 +1,772 @@
+// TKM 6-mavzu: Elektrokimyo asoslari. Elektr o‘tkazuvchanlik. Konduktometriya. Elektrod jarayonlari. Potensiometriya
+
+// ===== Elektr o‘tkazuvchanlik =====
+# Ikkinchi tur o‘tkazgichlarda tokni nima tashiydi?
++ Ionlar
+- Elektronlar
+- Protonlar va neytronlar birgalikda
+- Faqat erkin elektronlar, metallardagi kabi
+- Fotonlar
+= Elektrolit eritmalari va suyuqlanmalari.
+
+# Birinchi tur o‘tkazgichlarni ko‘rsating.
++ Metallar
++ Grafit
+- Elektrolit eritmalari
+- Qon plazmasi
+= Tokni elektronlar tashiydi.
+
+# Organizm to‘qimalari qaysi tur o‘tkazgichga kiradi?
++ Ikkinchi tur
+- Birinchi tur
+- Yarim o‘tkazgichlar
+- Izolyatorlar
+- O‘ta o‘tkazgichlar
+= Tokni ionlar tashiydi.
+
+# Solishtirma elektr o‘tkazuvchanlik qaysi birlikda o‘lchanadi?
++ S/m
+- S·m²/mol
+- V
+- Kl/mol
+- Om
+= Simens/metr.
+
+# Molyar elektr o‘tkazuvchanlik qanday ifodalanadi?
++ Solishtirma o‘tkazuvchanlikni konsentratsiyaga bo‘lib
+- Solishtirma o‘tkazuvchanlikni konsentratsiyaga ko‘paytirib
+- Konsentratsiyani solishtirma o‘tkazuvchanlikka bo‘lib
+- Dissotsilanish darajasini konsentratsiyaga bo‘lib
+- Solishtirma o‘tkazuvchanlikka konsentratsiyani qo‘shib
+= S·m²/mol.
+
+# Eritma suyultirilganda molyar elektr o‘tkazuvchanlik qanday o‘zgaradi?
++ Ortadi
+- Kamayadi
+- O‘zgarmaydi
+- Nolga tushadi
+- Avval ortib, keyin keskin nolga tushadi
+= Cheksiz suyultirilganda maksimal (λ∞).
+
+# Kolraush qonuni nimani ifodalaydi?
++ Cheksiz suyultirilgan eritmada λ kation va anion harakatchanliklari yig‘indisiga teng
+- Elektrodda ajralgan modda massasi tok miqdoriga proporsional
+- Elektrod potensiali ion konsentratsiyasining logarifmiga bog‘liq
+- Kuchsiz elektrolitning dissotsilanish darajasi uning konsentratsiyasiga to‘g‘ri proporsional
+- EYuK katod va anod potensiallari yig‘indisiga teng
+= λ∞ = λ₊ + λ₋.
+
+# Kuchsiz elektrolitning dissotsilanish darajasi o‘tkazuvchanlik orqali qanday topiladi?
++ Molyar o‘tkazuvchanlikni λ∞ ga bo‘lib
+- λ∞ ni molyar o‘tkazuvchanlikka bo‘lib
+- Molyar o‘tkazuvchanlikni λ∞ ga ko‘paytirib
+- Solishtirma o‘tkazuvchanlikni konsentratsiyaga ko‘paytirib
+- Molyar o‘tkazuvchanlikdan λ∞ ni ayirib
+= Ostvald qonuni bilan birga ishlatiladi.
+
+# H⁺ va OH⁻ ionlari nima uchun boshqa ionlardan harakatchan?
++ Ular proton "sakrashi" (estafeta mexanizmi) orqali harakatlanadi
+- Ularning massasi eng katta bo‘lgani uchun
+- Ular umuman gidratlanmagani va zaryadi boshqa ionlarnikidan katta bo‘lgani uchun
+- Ular faqat metall sirtida harakatlanadi
+- Ular elektronlarni o‘zi bilan tashiydi
+= Suv molekulalari zanjiri bo‘ylab.
+
+# Qaysi to‘qimalar elektr tokini yaxshi o‘tkazadi?
++ Qon
++ Orqa miya suyuqligi
++ Mushak
+- Yog‘ to‘qimasi
+- Suyak
+- Quruq teri
+= Suv va elektrolitlar ko‘p.
+
+# To‘qimalar o‘tkazuvchanligiga asoslangan usullarni ko‘rsating.
++ Bioimpedans tahlili
++ Reografiya
++ Elektroforez (dori kiritish)
+- Rentgenografiya
+- Kalorimetriya
+- Kriometriya
+= Tana tarkibi, qon bilan to‘lish, dori ionlarini kiritish.
+
+// ===== Konduktometriya =====
+# Konduktometriya nimaga asoslangan?
++ Eritmaning elektr o‘tkazuvchanligini o‘lchashga
+- Elektrod potensialini o‘lchashga
+- Eritma rangining jadalligini o‘lchashga
+- Elektrodda ajralgan modda massasini analitik tarozida tortishga
+- Eritmaning muzlash haroratini o‘lchashga
+= Suv tozaligi, tuz miqdori aniqlanadi.
+
+# Konduktometrik titrlashning afzalligi nimada?
++ Rangli va loyqa eritmalarda qulay
+- Faqat rangsiz eritmalarda ishlaydi
+- Indikatorning rangi bo‘yicha aniqlanadi
+- Faqat gazlar uchun ishlatiladi
+- Hech qanday asbob talab qilmaydi
+= Ekvivalent nuqta grafikning sinish nuqtasi bo‘yicha topiladi.
+
+# HCl ni NaOH bilan konduktometrik titrlashda ekvivalent nuqtagacha o‘tkazuvchanlik nima uchun kamayadi?
++ Harakatchan H⁺ kam harakatchan Na⁺ bilan almashadi
+- Eritmadagi barcha ionlar neytral molekulalarga aylanib, butunlay yo‘qoladi
+- OH⁻ ionlari ko‘payadi
+- Cl⁻ ionlari cho‘kmaga tushadi
+- Eritma isib, qarshilik ortadi
+= Ekvivalent nuqtada minimal bo‘ladi.
+
+@ t06_kondukt
+# Rasmga ko‘ra HCl ni titrlashda ekvivalent nuqtadan keyin o‘tkazuvchanlik nima uchun ortadi?
++ Ortiqcha harakatchan OH⁻ ionlari hisobiga
+- H⁺ ionlari qayta hosil bo‘lgani uchun
+- Na⁺ ionlari yo‘qolgani uchun
+- Eritma soviganligi uchun
+- Cl⁻ ionlari cho‘kkani uchun
+= Grafik V shaklida.
+
+@ t06_kondukt
+# Rasmga ko‘ra ekvivalent nuqta qayerda joylashgan?
++ Chiziqlarning kesishgan (sinish) joyida
+- Grafik boshlanadigan nuqtada
+- Grafikning eng yuqori nuqtasida
+- Grafik tugaydigan nuqtada
+- Chiziq gorizontal bo‘lib, o‘zgarmay qolgan joyda
+= Qo‘shilgan NaOH 2 ml.
+
+@ t06_kondukt
+# Rasmda kuchsiz kislota (CH₃COOH) egri chizig‘ining boshlang‘ich qismi qanday?
++ O‘tkazuvchanlik past va asta ortib boradi
+- O‘tkazuvchanlik eng yuqori va keskin kamayadi
+- O‘tkazuvchanlik o‘zgarmaydi
+- O‘tkazuvchanlik nolga teng bo‘lib qoladi
+- Grafik HCl bilan ustma-ust tushadi
+= Kuchsiz kislota kam dissotsilangan.
+
+// ===== Elektrod potensiali =====
+# Metall o‘z tuzi eritmasiga tushirilganda chegarada nima hosil bo‘ladi?
++ Qo‘sh elektr qavat
+- Kristall cho‘kma qavati
+- Gaz pufakchalari qatlami
+- Bir tomonlama membrana
+- Kompleks birikma
+= Elektrod potensiali yuzaga keladi.
+
+# Rux o‘z tuzi eritmasida qanday zaryadlanadi?
++ Manfiy
+- Musbat
+- Zaryadlanmaydi
+- Zaryadi eritma rangiga bog‘liq
+- Faqat qizdirilganda musbat
+= Ion holida eritmaga o‘tadi.
+
+# Elektrod potensiali nimaga nisbatan o‘lchanadi?
++ Standart vodorod elektrodiga
+- Kumush elektrodga
+- Mis elektrodga
+- Rux elektrodga
+- Platina simga, vodorodsiz
+= Absolyut qiymatni o‘lchab bo‘lmaydi.
+
+# Standart vodorod elektrodiga xos shartlarni ko‘rsating.
++ E° = 0
++ p(H₂) = 101,3 kPa
++ a(H⁺) = 1 mol/l
+- Harorat 0 K
+- Eritma pH 7
+- Elektrod mis plastinkadan iborat
+= Standart sharoitda.
+
+# Nernst tenglamasida F nima?
++ Faradey soni, 96 485 Kl/mol
+- Gaz doimiysi, 8,314 J/(mol·K)
+- Avogadro soni
+- Elektronlar soni
+- Mutlaq harorat
+= n — elektronlar soni.
+
+# 25 °C da Nernst tenglamasidagi koeffitsient nechaga teng?
++ 0,059 / n
+- 0,59 / n
+- 61 / n
+- 8,314 / n
+- 1 / n
+= E = E° + (0,059 / n)·lg[Meⁿ⁺].
+
+# Standart elektrod potensiallarini moslang: qaysilari to‘g‘ri?
++ Zn²⁺/Zn — −0,76 V
++ Cu²⁺/Cu — +0,34 V
++ Ag⁺/Ag — +0,80 V
++ 2H⁺/H₂ — 0,00 V
+- Zn²⁺/Zn — +0,34 V
+- Cu²⁺/Cu — −0,44 V
+- Ag⁺/Ag — −3,04 V
+- Li⁺/Li — +1,50 V
+= Li — −3,04 V, Au — +1,50 V.
+
+# Kuchlanishlar qatori qanday tuziladi?
++ Metallar standart potensiallari ortib borish tartibida joylashtiriladi
+- Metallar nisbiy atom massasi ortib borish tartibida ketma-ket joylashtiriladi
+- Metallar tartib raqami bo‘yicha joylashtiriladi
+- Metallar zichligi bo‘yicha joylashtiriladi
+- Metallar rangi bo‘yicha joylashtiriladi
+= Faol metallar boshida.
+
+# Qaysi metall eng faol (eng manfiy potensialli)?
++ Litiy
+- Rux
+- Temir
+- Mis
+- Oltin
+= E° = −3,04 V.
+
+// ===== Redoks, diffuziya va membrana potensiallari =====
+# Redoks potensiali qanday elektrodda hosil bo‘ladi?
++ Inert (platina) elektrodda
+- Faol rux elektrodda
+- Kalomel elektrodda faqat
+- Shisha elektrodda
+- Mis elektrodda faqat
+= Oksidlangan va qaytarilgan shakllar eritmasida.
+
+# Nernst–Peters tenglamasi qaysi nisbatni o‘z ichiga oladi?
++ [Ox] / [Red]
+- [H⁺] / [OH⁻]
+- [tuz] / [kislota]
+- λ / λ∞
+- [K⁺]ichki / [Na⁺]tashqi
+= E = E° + (0,059 / n)·lg([Ox] / [Red]).
+
+# Fe³⁺/Fe²⁺ juftining standart potensiali qancha?
++ +0,77 V
+- −0,44 V
+- +0,34 V
+- −0,76 V
+- +1,50 V
+= Redoks jufti.
+
+# Redoks reaksiyasining Gibbs energiyasi qanday hisoblanadi?
++ Elektronlar soni, Faradey soni va ΔE ko‘paytmasi manfiy ishora bilan
+- Elektronlar soni va Faradey soni ko‘paytmasini ΔE ga bo‘lib
+- ΔE ni Faradey soniga bo‘lib, ishorasiz
+- Gaz doimiysi, harorat va ΔE ko‘paytmasi
+- ΔE ni R·T ga bo‘lib, manfiy ishora bilan
+= ΔE musbat bo‘lsa, reaksiya o‘z-o‘zidan boradi.
+
+# Redoks reaksiya qaysi yo‘nalishda o‘z-o‘zidan boradi?
++ Potensiali past juftdan potensiali yuqori juftga
+- Potensiali yuqori juftdan potensiali past juftga
+- Potensiallar teng bo‘lganda
+- Yo‘nalishi potensialga bog‘liq emas
+- Faqat tashqi tok berilganda
+= Elektronlar yuqori potensialli juftga o‘tadi.
+
+# Diffuziya potensiali nima sababdan hosil bo‘ladi?
++ Ionlar harakatchanligi har xil bo‘lgani uchun
+- Membrana ionlarni faol tashigani uchun
+- Metall eritmaga ion berib zaryadlangani uchun
+- Tashqi tok manbai ulangani uchun
+- Eritma qizdirilgani uchun
+= Masalan, H⁺ Cl⁻ dan oldinga o‘tadi.
+
+# Organizmda shikastlanish potensiali qaysi tabiatga ega?
++ Diffuziya potensiali
+- Redoks potensiali
+- Galvanik element EYuK i
+- Standart vodorod potensiali
+- Termoelektr potensiali
+= Shikastlangan va sog‘lom to‘qima orasida.
+
+# Membrana potensiali nima tufayli yuzaga keladi?
++ Tanlab o‘tkazuvchi membrana ikki tomonidagi ionlar konsentratsiyasi farqi
+- Membrananing ikki tomonidagi harorat farqi
+- Membranadagi metall ionlarining oksidlanishi va elektronlarning tashqariga chiqishi
+- Tashqi elektr maydon ta’siri
+- Membrananing mexanik cho‘zilishi
+= Bitta ion uchun Nernst tenglamasi bilan hisoblanadi.
+
+# 37 °C da kaliyning muvozanat potensiali ([K⁺] tashqarida 4, ichkarida 140 mmol/l) taxminan qancha?
++ ≈ −94 mV
+- ≈ +60 mV
+- ≈ −70 mV
+- ≈ 0 mV
+- ≈ −30 mV
+= 61·lg(4 / 140).
+
+# Hujayraning haqiqiy dam olish potensiali taxminan qancha?
++ ≈ −70 mV
+- ≈ −94 mV
+- ≈ +30 mV
+- ≈ 0 mV
+- ≈ −200 mV
+= Bir necha ion hissasidan va Na⁺/K⁺-ATFaza ishidan.
+
+# Giperkaliyemiyada hujayra membranasida nima sodir bo‘ladi?
++ Depolyarizatsiya
++ Natriy kanallarining faolsizlanishi
++ Yurak o‘tkazuvchanligining buzilishi
+- Giperpolyarizatsiya
+- Ta’sir potensiali amplitudasining ortishi
+- Kaliy muvozanat potensialining manfiyroq bo‘lishi
+= E(K) kamroq manfiy bo‘ladi.
+
+# Biopotensiallarni yozishga asoslangan usullarni ko‘rsating.
++ EKG
++ EEG
++ EMG
+- Rentgenografiya
+- Ultratovush tekshiruvi
+- Spirometriya
+= To‘qimalar biopotensiallari.
+
+# Biologik redoks juftlarni E°′ bo‘yicha moslang: qaysilari to‘g‘ri?
++ NAD⁺/NADH — −0,32 V
++ Fumarat/suksinat — +0,03 V
++ Sitoxrom c — +0,25 V
++ ½O₂/H₂O — +0,82 V
+- NAD⁺/NADH — +0,82 V
+- ½O₂/H₂O — −0,32 V
+- Sitoxrom c — −0,19 V
+- Fumarat/suksinat — +0,25 V
+= Piruvat/laktat — −0,19 V.
+
+# Kislorodning faol shakllarini ko‘rsating.
++ Superoksid anion-radikal
++ Vodorod peroksid
++ Gidroksil radikal
+- Suv
+- Molekulyar azot
+- Karbonat angidrid
+= Kislorod to‘liq qaytarilmaganda hosil bo‘ladi.
+
+# Kislorodning eng xavfli faol shakli qaysi?
++ Gidroksil radikal (·OH)
+- Superoksid anion-radikal
+- Vodorod peroksid
+- Molekulyar kislorod
+- Suv molekulasi
+= Lipid, oqsil va DNK ni shikastlaydi.
+
+# Oksidlovchi stress qaysi jarayonlar rivojida ishtirok etadi?
++ Ateroskleroz
++ Qandli diabet asoratlari
++ Qarish
++ O‘smalar
+- Faqat bakterial infeksiyalar
+- Faqat suyak sinishi
+- Faqat tug‘ma yurak nuqsonlari
+- Faqat vitamin C ortiqchaligi
+= Lipidlarning peroksid oksidlanishi.
+
+# Antioksidant himoya vositalari va ularning ta’sirini moslang: qaysilari to‘g‘ri?
++ Superoksiddismutaza — superoksidni H₂O₂ ga aylantiradi
++ Katalaza — H₂O₂ ni suv va kislorodga parchalaydi
++ Glutationperoksidaza — glutation bilan H₂O₂ ni qaytaradi
++ Vitamin E — membranadagi lipid radikallarini zararsizlantiradi
+- Katalaza — superoksidni H₂O₂ ga aylantiradi
+- Vitamin E — suvli muhitdagi radikallarni bog‘laydi
+- Superoksiddismutaza — glutationni oksidlaydi
+- Glutationperoksidaza — vitamin E ni tiklaydi
+= Vitamin C vitamin E ni tiklaydi.
+
+# Antioksidant fermentlar va ularning metallarini moslang: qaysilari to‘g‘ri?
++ Superoksiddismutaza — Cu, Zn, Mn
++ Katalaza — Fe
++ Glutationperoksidaza — Se
+- Katalaza — Se
+- Glutationperoksidaza — Fe
+- Superoksiddismutaza — Co
+= Metall kofaktorlar.
+
+# Vitamin C ning antioksidant vazifasi nima?
++ Suvli muhitdagi radikallarni bog‘laydi va vitamin E ni tiklaydi
+- Membranadagi lipid radikallarini to‘g‘ridan-to‘g‘ri zararsizlantiradi
+- H₂O₂ ni suv va kislorodga parchalaydi
+- Superoksidni vodorod peroksidga aylantiradi
+- Glutationni oksidlaydi
+= Askorbat.
+
+// ===== Ta’sir potensiali =====
+# Dam olish holatida membrana asosan qaysi ion uchun o‘tkazuvchan?
++ K⁺
+- Na⁺
+- Ca²⁺
+- Cl⁻ faqat
+- Mg²⁺
+= Dam olish potensiali kaliy potensialiga yaqin.
+
+# Goldman–Xojkin–Kats tenglamasi nimani hisobga oladi?
++ Bir necha ion hissasi va membrananing ularga o‘tkazuvchanligini
+- Faqat kaliy ionlarining hujayra ichi va tashqarisidagi konsentratsiyasini
+- Faqat haroratni
+- Elektrodda ajralgan modda massasini
+- Reaksiya tezligini
+= O‘tkazuvchanlik katta ionning potensialiga yaqinlashadi.
+
+# Ta’sir potensiali fazalari va ion harakatini moslang: qaysilari to‘g‘ri?
++ Depolyarizatsiya — Na⁺ hujayraga kiradi
++ Repolyarizatsiya — K⁺ hujayradan chiqadi
++ Giperpolyarizatsiya — K⁺ kanallari kechroq yopiladi
+- Depolyarizatsiya — K⁺ hujayradan chiqadi
+- Repolyarizatsiya — Na⁺ hujayraga kiradi
+- Giperpolyarizatsiya — Na⁺ kanallari ochiladi
+= Dam olishda K⁺ kanallari qisman ochiq.
+
+# Depolyarizatsiya vaqtida membrana potensiali qanday qiymatgacha yetadi?
++ +30…+40 mV
+- −94 mV
+- −70 mV
+- 0 mV dan oshmaydi
+- +200 mV
+= E(Na) ≈ +60 mV ga yaqinlashadi.
+
+# Ta’sir potensiali qaysi qonunga bo‘ysunadi?
++ Barcha-yoki-hech narsa (bo‘sag‘aviy) qonuniga
+- Vant-Goff qoidasiga
+- Gess qonuniga
+- Faradey qonuniga
+- Raul qonuniga
+= Bo‘sag‘aga yetsa, to‘liq javob paydo bo‘ladi.
+
+# Na⁺/K⁺-ATFazaning bir siklida nima sodir bo‘ladi?
++ 3 Na⁺ chiqadi, 2 K⁺ kiradi, 1 ATF sarflanadi
+- 2 Na⁺ chiqadi, 3 K⁺ kiradi, 2 ATF sarflanadi
+- 1 Na⁺ chiqadi, 1 K⁺ kiradi, ATF sarflanmaydi
+- 3 K⁺ chiqadi, 2 Na⁺ kiradi, 1 ATF hosil bo‘ladi
+- Faqat Ca²⁺ tashiladi
+= Gradiyentlarni tiklaydi.
+
+# Mahalliy anestetiklar qanday ta’sir qiladi?
++ Na⁺ kanallarini ichki tomondan to‘sadi
+- K⁺ kanallarini ochib, giperpolyarizatsiya chaqiradi
+- Ca²⁺ kanallarini faollashtiradi
+- Na⁺/K⁺-ATFazani tezlashtiradi
+- Asetilxolin ajralishini kuchaytiradi
+= Lidokain, novokain.
+
+# Mahalliy anestetiklarning kislotali yallig‘langan to‘qimada ta’siri nima uchun susayadi?
++ Ular kuchsiz asos bo‘lib, kislotali muhitda ionlanib membranadan yomon o‘tadi
+- Kislotali muhitda ular to‘liq parchalanadi
+- Yallig‘langan to‘qimada natriy kanallari umuman bo‘lmaydi va impuls boshqa yo‘l bilan o‘tadi
+- Kislota ularni kuchli asosga aylantiradi
+- Abssessda qon oqimi juda tez
+= Ionlanmagan shakl membranadan o‘tadi.
+
+# Gipokalsiyemiya qo‘zg‘aluvchanlikka qanday ta’sir qiladi?
++ Oshiradi (tetaniya)
+- Kamaytiradi (mushak holsizligi)
+- Ta’sir qilmaydi
+- Faqat yurakda kamaytiradi
+- Faqat silliq mushakda kamaytiradi
+= Na⁺ kanallarining ochilish bo‘sag‘asi pasayadi.
+
+# Giperkalsiyemiyaga xos belgilarni ko‘rsating.
++ Mushak holsizligi
++ Qabziyat
+- Tetaniya
+- Akusher qo‘li
+= Qo‘zg‘aluvchanlik pasayadi.
+
+// ===== Galvanik elementlar va potensiometriya =====
+# Galvanik element qanday energiya o‘zgarishini amalga oshiradi?
++ Kimyoviy energiyani elektr energiyasiga
+- Elektr energiyasini kimyoviy energiyaga
+- Issiqlikni yorug‘likka
+- Mexanik energiyani kimyoviy energiyaga
+- Yorug‘likni issiqlikka
+= Elektrolizda teskari jarayon.
+
+# Daniel–Yakobi elementida anod va katod qaysi?
++ Anod — Zn, katod — Cu
+- Anod — Cu, katod — Zn
+- Ikkalasi ham Zn
+- Anod — Ag, katod — Au
+- Anod — Pt, katod — vodorod elektrodi
+= Anodda oksidlanish, katodda qaytarilish.
+
+# Daniel–Yakobi elementining EYuK i nechaga teng?
++ 1,10 V
+- 0,42 V
+- 0,34 V
+- 0,76 V
+- 2,20 V
+= 0,34 − (−0,76).
+
+# Galvanik elementda anodda qanday jarayon boradi?
++ Oksidlanish
+- Qaytarilish
+- Neytrallanish
+- Cho‘kma hosil bo‘lishi
+- Gidroliz
+= Zn − 2e⁻ → Zn²⁺.
+
+# Taqqoslash elektrodlarini ko‘rsating.
++ Kumush xlorid elektrod
++ Kalomel elektrod
+- Shisha elektrod
+- Ion-selektiv elektrod
+= Potensiali barqaror.
+
+# Kumush xlorid elektrodning potensiali taxminan qancha?
++ ≈ +0,22 V
+- ≈ +0,80 V
+- ≈ −0,76 V
+- ≈ 0,00 V
+- ≈ +1,10 V
+= pH-metr va ionometrlarda.
+
+# Indikator elektrodlarni ko‘rsating.
++ Shisha elektrod
++ Ion-selektiv elektrodlar
++ Platina elektrod
+- Kumush xlorid elektrod
+- Kalomel elektrod
+- Standart vodorod elektrodi faqat taqqoslash uchun
+= Potensiali aniqlanadigan ionga bog‘liq.
+
+# Shisha elektrod qaysi ionga sezgir?
++ H⁺
+- K⁺
+- Cl⁻
+- Ca²⁺
+- Na⁺
+= Qon, me’da shirasi, siydik pH i.
+
+# To‘g‘ridan-to‘g‘ri potensiometriyada pH qanday hisoblanadi?
++ Potensiallar farqini 0,059 ga bo‘lib
+- 0,059 ni potensiallar farqiga bo‘lib
+- Potensiallarni 0,059 ga ko‘paytirib
+- Potensiallar yig‘indisini 14 ga ko‘paytirib
+- Standart potensialni o‘lchangan potensialga bo‘lib
+= pH-metriya.
+
+# Potensiometrik titrlashda ekvivalent nuqta qanday aniqlanadi?
++ Potensialning keskin sakrashi bo‘yicha
+- Indikator rangining o‘zgarishi bo‘yicha
+- Cho‘kma paydo bo‘lishi bo‘yicha
+- O‘tkazuvchanlik minimumi bo‘yicha
+- Gaz ajralishi bo‘yicha
+= Konduktometriyada — sinish nuqtasi.
+
+# Qon gazlari analizatori qaysi ko‘rsatkichlarni o‘lchaydi?
++ pH
++ pO₂ va pCO₂
++ Na⁺, K⁺, Ca²⁺
+- Qon guruhi
+- Eritrotsitlar soni
+- Xolesterin
+= Bir tomchi qonda bir necha daqiqada.
+
+# Glyukometrlar qaysi usulga asoslangan?
++ Amperometriya
+- Konduktometriya
+- Kriometriya
+- Kalorimetriya
+- Gravimetriya
+= Glyukozaoksidaza reaksiyasi toki o‘lchanadi.
+
+// ===== Elektroliz va korroziya =====
+# Elektrolizda katodda qanday jarayon boradi?
++ Qaytarilish
+- Oksidlanish
+- Neytrallanish
+- Dissotsilanish
+- Cho‘kish
+= Anodda oksidlanish.
+
+# NaCl eritmasi elektrolizida qaysi mahsulotlar hosil bo‘ladi?
++ H₂ va OH⁻ (katodda)
++ Cl₂ (anodda)
+- Metall natriy (katodda)
+- O₂ (katodda)
+= Cl₂ ishqor bilan NaOCl beradi.
+
+# NaCl elektrolizida hosil bo‘ladigan qaysi modda dezinfeksiyalovchi sifatida ishlatiladi?
++ Natriy gipoxlorit
+- Natriy gidrokarbonat
+- Natriy xlorat
+- Vodorod
+- Natriy sulfat
+= NaOCl.
+
+# Faradey qonuni formulasi qanday?
++ m = M·I·t / (n·F)
+- m = n·F / (M·I·t)
+- m = I·t / M
+- m = F·M / I
+- m = n·I / t
+= F = 96 485 Kl/mol.
+
+# Korroziya nima?
++ Metallning atrof muhit bilan ta’sirlashib yemirilishi
+- Metallning suyuqlanishi
+- Metallning qizdirilganda kristall panjarasining o‘zgarishi va qayta tiklanishi
+- Metall sirtida himoya parda hosil bo‘lishi
+- Metallning magnitlanishi
+= Elektrokimyoviy yoki kimyoviy.
+
+# Galvanik juftda qaysi metall eriydi?
++ Faolroq metall (anod)
+- Kam faol metall (katod)
+- Ikkalasi bir xil tezlikda eriydi
+- Ikkala metall ham erimaydi
+- Faqat oltin
+= Elektrolit orqali tutashganda.
+
+# Og‘iz bo‘shlig‘i galvanizmining oldini olish uchun nima qilinadi?
++ Bir xil yoki inert qotishmalardan foydalaniladi
+- Turli metall protezlar ataylab birga qo‘yiladi
+- So‘lak ajralishi kamaytiriladi
+- Protezlar tez-tez qizdiriladi
+- Protezlar tuz eritmasida saqlanadi
+= Turli metallar so‘lak orqali galvanik element hosil qiladi.
+
+# Implant metallarini ko‘rsating.
++ Titan
++ Zanglamaydigan po‘lat
+- Rux
+- Mis
+= Sirtida himoya oksid parda (passivlanish).
+
+# Titanning implant sifatida afzalliklarini ko‘rsating.
++ Sirtida zich TiO₂ parda hosil bo‘ladi
++ Suyak to‘qimasiga yaxshi birikadi
+- Organizmda tez eriydi
+- Elektr tokini yaxshi o‘tkazib, nervni qo‘zg‘atadi
+= Osteointegratsiya.
+
+// ===== Tibbiy elektrokimyoviy usullar =====
+# Elektrokimyoviy usullar va qo‘llanishini moslang: qaysilari to‘g‘ri?
++ pH-metriya — qon va siydik pH i
++ Ionometriya — qon elektrolitlari
++ Elektroforez — qon oqsillari fraksiyalari
++ Amperometriya — glyukometr
+- Elektroforez — qon pH i
+- Amperometriya — ter tahlili
+- Ionometriya — oqsil fraksiyalari
+- pH-metriya — gemoglobin turlari
+= Konduktometriya — ter tahlili.
+
+# Mukovissidoz diagnostikasida terda nima aniqlanadi?
++ Cl⁻
+- Glyukoza
+- K⁺
+- Mochevina
+- Kreatinin
+= Konduktometriya bilan.
+
+# Elektroforez qaysi hodisaga asoslangan?
++ Zaryadli zarrachalarning elektr maydonida harakatiga
+- Eritmaning muzlash haroratiga
+- Moddaning rangiga
+- Gazning eruvchanligiga
+- Moddaning massasiga
+= Qon oqsillari va gemoglobin turlari ajratiladi.
+
+// ===== Biologik oksidlanish =====
+@ t06_nafas
+# Rasmga ko‘ra nafas zanjirida elektronlar qaysi yo‘nalishda oqadi?
++ NAD⁺/NADH dan O₂/H₂O ga tomon
+- O₂/H₂O dan NAD⁺/NADH ga tomon
+- KoQ dan NADH ga tomon
+- Sitoxrom c dan FMN ga tomon
+- Tasodifiy yo‘nalishda
+= Potensial past juftdan yuqoriga.
+
+@ t06_nafas
+# Rasmga ko‘ra nafas zanjirining boshlang‘ich va oxirgi juftlari orasidagi ΔE°′ qancha?
++ 1,14 V
+- 0,82 V
+- 0,32 V
+- 0,50 V
+- 2,28 V
+= 0,82 − (−0,32).
+
+@ t06_nafas
+# Rasmga ko‘ra potensiali eng yuqori bo‘lgan juft qaysi?
++ O₂/H₂O
+- NAD⁺/NADH
+- KoQ
+- Sitoxrom c
+- FMN
+= +0,82 V.
+
+# NADH dan O₂ ga 1 juft elektron o‘tganda ΔG°′ taxminan qancha?
++ ≈ −220 kJ/mol
+- ≈ −30,5 kJ/mol
+- ≈ −2802 kJ/mol
+- ≈ −57 kJ/mol
+- ≈ −1,14 kJ/mol
+= −2·96 485·1,14.
+
+# Amalda NADH dan O₂ ga 1 juft elektron o‘tganda nechta ATF sintezlanadi?
++ ≈ 2,5 ATF
+- ≈ 7 ATF
+- ≈ 1 ATF
+- ≈ 38 ATF
+- ≈ 10 ATF
+= Nazariy jihatdan ko‘proq bo‘lishi mumkin.
+
+# Mitchellning xemiosmotik nazariyasiga ko‘ra elektron ko‘chish energiyasi nimaga sarflanadi?
++ Protonlarni ichki membranadan membranalararo bo‘shliqqa haydashga
+- Elektronlarni to‘g‘ridan-to‘g‘ri ADF va fosfatga o‘tkazib, ATF ni birikmasiga
+- Kislorodni mitoxondriyadan chiqarishga
+- Glyukozani sitozolga tashishga
+- Natriyni hujayradan chiqarishga
+= Proton gradiyenti hosil bo‘ladi.
+
+# Proton gradiyenti qanday tarkibiy qismlardan iborat?
++ pH farqi (≈ 0,5–1)
++ Membrana potensiali (≈ 150–180 mV)
+- Harorat farqi
+- Bosim farqi
+= Protonlar ATF-sintaza orqali qaytadi.
+
+# Nafas zanjiri ingibitorlari va ta’sir joyini moslang: qaysilari to‘g‘ri?
++ Rotenon — I kompleks
++ Sianid — IV kompleks
++ Oligomitsin — ATF-sintaza
+- Sianid — I kompleks
+- Rotenon — ATF-sintaza
+- Oligomitsin — IV kompleks
+= Barbituratlar — I kompleks, CO va H₂S — IV kompleks.
+
+# Ajratuvchilar (2,4-dinitrofenol, termogenin) qanday ta’sir qiladi?
++ Nafas davom etadi, ATF hosil bo‘lmaydi, energiya issiqlikka aylanadi
+- Nafas to‘xtaydi, ATF sintezi esa kuchayadi
+- Kislorod umuman ishlatilmay, to‘qimalarda gistotoksik gipoksiya rivojlanadi
+- NADH dan elektron ko‘chishi to‘xtaydi
+- ATF-sintaza kanali butunlay yopiladi
+= Protonni membranadan o‘tkazadi.
+
+# 2,4-dinitrofenolning xavfi nimada?
++ Nazoratsiz gipertermiya chaqiradi
+- Gipotermiya va bradikardiya chaqiradi
+- Faqat terida dog‘ qoldiradi
+- Qon ivishini kuchaytiradi
+- Xavfsiz ozdiruvchi vosita
+= O‘limga olib keluvchi zaharlanishlar qayd etilgan.
+
+// ===== Ko‘nikmalar =====
+# Galvanik elementda qaysi elektrod anod bo‘ladi?
++ Potensiali pastroq elektrod
+- Potensiali yuqoriroq elektrod
+- Har doim mis elektrod
+- Har doim vodorod elektrodi
+- Massasi kattaroq elektrod
+= Anod (−), katod (+).
+
+# 37 °C da ikki zaryadli ion uchun Nernst koeffitsienti qancha?
++ 30,5 mV
+- 61 mV
+- 122 mV
+- 59 mV
+- 15 mV
+= Bir zaryadli ion uchun 61 mV.
+
+# Redoks reaksiyada oksidlovchi qaysi juft?
++ Potensiali yuqori juft
+- Potensiali past juft
+- Potensiali nolga teng juft
+- Elektron beradigan juft
+- Har doim NAD⁺/NADH
+= Elektron qabul qiladi.

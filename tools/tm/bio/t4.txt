@@ -1,0 +1,631 @@
+// BIO 4-mavzu: Monoduragay chatishtirish. Allel genlarning o‘zaro ta’siri, ko‘p allellik. Di- va poliduragay chatishtirish. Allel bo‘lmagan genlarning o‘zaro ta’siri
+
+// ===== Genetika va asosiy tushunchalar =====
+# Genetika fanining asoschisi kim va u irsiylanish qonunlarini qachon e’lon qilgan?
++ G. Mendel, 1865-yil
+- T. Morgan, 1910-yil
+- U. Betson, 1906-yil
+- G. de Friz, 1900-yil
+- Ch. Darvin, 1859-yil (no‘xat ustidagi tajribalar asosida)
+= Mendel qonunlari 1900-yilda de Friz, Korrens va Chermak tomonidan qayta kashf etilgan.
+
+# Mendel qonunlarini 1900-yilda qayta kashf etgan olimlarni ko‘rsating.
++ G. de Friz
++ K. Korrens
++ E. Chermak
+- U. Betson
+- T. Morgan
+- F. Krik
+= "Genetika" atamasini 1906-yilda U. Betson kiritgan.
+
+# Atama va uning ta’rifi juftlaridan qaysilari to‘g‘ri?
++ Lokus — genning xromosomadagi joyi
++ Genotip — organizm genlarining yig‘indisi
++ Fenotip — genotip va muhit ta’sirida shakllangan belgilar yig‘indisi
+- Lokus — bitta belgining turli holatlarini belgilovchi allel genlar jufti
+- Genotip — organizmning tashqi va ichki belgilari majmui
+- Fenotip — xromosomalar sonining doimiyligi
+= Allel genlar gomologik xromosomalarning bir xil lokuslarida joylashadi.
+
+# Allel genlar deb qanday genlarga aytiladi?
++ Gomologik xromosomalarning bir xil lokuslarida joylashgan, bitta belgining turli holatlarini belgilovchi genlar
+- Bitta xromosomada yonma-yon joylashgan, turli belgilarni belgilovchi va birga irsiylanuvchi genlar to‘plami
+- Nogomologik xromosomalarda joylashgan, bir belgiga ta’sir qiluvchi genlar
+- Faqat X xromosomada joylashgan genlar
+- Mitoxondrial DNK dagi genlar
+= Masalan, A va a.
+
+# Gomozigota va geterozigota haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Gomozigota bir xil allellarga ega va bir xil gametalar hosil qiladi
++ Geterozigota (Aa) ikki xil gameta hosil qiladi
+- Geterozigota faqat bir xil gametalar hosil qiladi, chunki allellar gametada aralashadi
+- Retsessiv belgi geterozigotada yuzaga chiqadi
+= Retsessiv belgi faqat gomozigotada (aa) namoyon bo‘ladi.
+
+# Genetik belgilash qoidalaridan qaysilari to‘g‘ri?
++ P — ota-onalar, G — gametalar
++ F₁, F₂ — birinchi va ikkinchi avlod duragaylari
++ Yozuvda urg‘ochi organizm birinchi yoziladi
+- Yozuvda erkak organizm doim birinchi yoziladi
+- Dominant belgi kichik harf bilan belgilanadi
+- × belgisi faqat o‘simliklarni chatishtirishda ishlatiladi
+= Odam genetikasida nikoh ham "×" bilan belgilanadi.
+
+# Mendel qo‘llagan duragaylash (gibridologik) usulining shartlarini ko‘rsating.
++ Toza liniyalar (gomozigot) tanlangan
++ Aniq farq qiluvchi muqobil belgilar kuzatilgan
++ Har bir avlod alohida va miqdoriy (statistik) tahlil qilingan
+- Faqat bitta avlod kuzatilgan
+- Faqat geterozigot o‘simliklar tanlangan
+- Belgilar sifat jihatidan, sanalmasdan baholangan
+= Mendel no‘xat bilan ishlagan.
+
+// ===== Monoduragay chatishtirish =====
+@ t04_monoduragay
+# Rasmda sariq (AA) va yashil (aa) no‘xat chatishtirilganda F₁ da nima kuzatiladi?
++ Barcha o‘simliklar sariq donli (Aa)
+- Barcha o‘simliklar yashil donli (aa)
+- Sariq va yashil donlilar 3 : 1 nisbatda
+- Sariq va yashil donlilar 1 : 1 nisbatda
+- Barcha o‘simliklar oraliq — sarg‘ish-yashil donli
+= Bu Mendelning I qonuni — birinchi avlod duragaylarining bir xilligi.
+
+@ t04_monoduragay
+# Rasmda F₁ duragaylari o‘zaro chatishtirilganda F₂ da fenotip va genotip nisbati qanday?
++ Fenotip 3 : 1, genotip 1 : 2 : 1
+- Fenotip 1 : 2 : 1, genotip 3 : 1
+- Fenotip va genotip 1 : 1
+- Fenotip 9 : 3 : 3 : 1, genotip 1 : 2 : 1
+- Fenotip 3 : 1, genotip 3 : 1
+= Bu Mendelning II qonuni — ajralish qonuni.
+
+# Mendel tajribasidagi no‘xat belgisi va uning dominant holati juftlaridan qaysilari to‘g‘ri?
++ Urug‘ rangi — sariq
++ Urug‘ shakli — silliq
++ Poya bo‘yi — baland
+- Dukkak rangi — sariq
+- Gul rangi — oq
+- Gul joylashuvi — poya uchida
+= Dukkak rangida yashil, gul rangida qizil (binafsha), gul joylashuvida qo‘ltiqda joylashish dominant.
+
+# Mendelning I qonuni qanday ataladi?
++ Birinchi avlod duragaylarining bir xilligi qonuni
+- Ajralish qonuni
+- Belgilarning mustaqil irsiylanish qonuni
+- Genlarning birikkan holda irsiylanish qonuni (Morgan qonuni)
+- Gomologik qatorlar qonuni
+= Ikki gomozigot organizm chatishtirilganda F₁ bir xil bo‘ladi.
+
+# Gametalar sofligi gipotezasining mohiyati va sitologik asosi qaysi?
++ Har bir gametaga juftdan faqat bitta allel o‘tadi; asosi — anafaza I da gomologlarning tarqalishi
+- Allel genlar duragayda aralashib, oraliq belgi beradi; asosi — profaza I dagi krossingover hodisasi
+- Gametaga ikkala allel birga o‘tadi; asosi — mitoz
+- Gametada genlar bo‘lmaydi; asosi — interkinez
+- Faqat dominant allel gametaga o‘tadi; asosi — metafaza II
+= Duragay organizmda allel genlar aralashmaydi.
+
+# Tahliliy chatishtirish nima uchun o‘tkaziladi va qanday amalga oshiriladi?
++ Dominant fenotipli organizm genotipini aniqlash uchun; retsessiv gomozigota (aa) bilan chatishtiriladi
+- Retsessiv fenotipli organizm genotipini aniqlash uchun; dominant gomozigota (AA) bilan chatishtiriladi
+- F₂ dagi ajralishni kuzatish uchun; F₁ duragaylari o‘zaro chatishtiriladi
+- Genlar birikishini aniqlash uchun; ikki geterozigota chatishtiriladi
+- Mutatsiyani aniqlash uchun; organizm o‘zi bilan chatishtiriladi
+= Barcha avlod dominant bo‘lsa — AA, 1 : 1 ajralsa — Aa.
+
+# Tahliliy chatishtirishda avlodda 1 : 1 nisbatda ajralish kuzatildi. Tekshirilayotgan organizm genotipi qanday?
++ Geterozigota (Aa)
+- Dominant gomozigota (AA)
+- Retsessiv gomozigota (aa)
+- Diterozigota (AaBb)
+- Gomozigota — dominant yoki retsessiv
+= AA bo‘lsa barcha avlod dominant belgili bo‘lardi.
+
+# Genetik masalalar yechish algoritmi qaysi qatorda to‘g‘ri ketma-ketlikda berilgan?
++ Belgilash → ota-ona genotipi → gametalar → Pennet katakchasi → nisbat yoki ehtimol
+- Pennet katakchasi → belgilash → gametalar → ota-ona genotipi → nisbat
+- Gametalar → belgilash → nisbat → ota-ona genotipi → Pennet katakchasi
+- Ota-ona genotipi → nisbat → belgilash → gametalar → Pennet katakchasi
+- Belgilash → gametalar → nisbat → Pennet katakchasi → ota-ona genotipi
+= Har bir gametada har bir gendan bitta allel bo‘ladi.
+
+# Aa × Aa nikohidan ikkita farzandning ikkalasi ham aa bo‘lish ehtimoli qancha?
++ 1/16
+- 1/4
+- 1/8
+- 1/2
+- 3/16
+= Ko‘paytirish qoidasi: 1/4 × 1/4.
+
+# Aa × Aa nikohidan dominant fenotipli farzand tug‘ilish ehtimoli qancha?
++ 3/4
+- 1/4
+- 1/2
+- 2/3
+- 1/16
+= Qo‘shish qoidasi: AA (1/4) + Aa (2/4).
+
+# Aa × Aa oilada uchta farzand kasal (aa) tug‘ildi. To‘rtinchi farzandning kasal bo‘lish ehtimoli qancha?
++ 1/4
+- 1/64
+- 1/256
+- 0
+- 3/4
+= Har bir homiladorlik mustaqil hodisa.
+
+# Ota-onasi sog‘lom (Aa × Aa), retsessiv kasal ukasi bor sog‘lom kishining geterozigota bo‘lish ehtimoli qancha?
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+= U aa bo‘la olmaydi, qolgan 1 AA : 2 Aa dan.
+
+# Sog‘lom ota-onadan kasal bola tug‘ildi. Kasallik va ota-onalar genotipi haqida qanday xulosa qilinadi?
++ Kasallik retsessiv, ikkala ota-ona geterozigota
+- Kasallik dominant, ikkala ota-ona geterozigota
+- Kasallik dominant, ota-onalar gomozigota
+- Kasallik retsessiv, ota-onalar dominant gomozigota
+- Kasallik faqat yangi mutatsiya bilan bog‘liq
+= Kasal ota-onadan sog‘lom bola tug‘ilsa — kasallik dominant.
+
+// ===== Allel genlarning o‘zaro ta’siri =====
+# Allel genlar o‘zaro ta’siri turi va F₂ dagi fenotip nisbati juftlaridan qaysilari to‘g‘ri?
++ To‘liq dominantlik — 3 : 1
++ To‘liqsiz dominantlik — 1 : 2 : 1
++ Kodominantlik — 1 : 2 : 1
+- To‘liq dominantlik — 1 : 2 : 1
+- To‘liqsiz dominantlik — 3 : 1
+- Kodominantlik — 9 : 3 : 3 : 1
+= To‘liqsiz dominantlikda geterozigotada oraliq belgi yuzaga chiqadi.
+
+# Allel genlar o‘zaro ta’siri turi va odamdagi misol juftlaridan qaysilari to‘g‘ri?
++ Kodominantlik — IV (AB) qon guruhi
++ To‘liqsiz dominantlik — sistinuriya
++ O‘ta dominantlik — HbAS geterozigotalarning bezgakka chidamliligi
+- To‘liq dominantlik — MN qon guruhlari (M antigen N ni bostiradi)
+- Kodominantlik — polidaktiliya
+- O‘ta dominantlik — qo‘y ko‘zlilik
+= Polidaktiliya va qo‘y ko‘zlilik — to‘liq dominantlik, MN — kodominantlik.
+
+# Kodominantlik nima?
++ Geterozigotada ikkala allel ham to‘liq namoyon bo‘lishi
+- Dominant allelning retsessivni to‘liq bostirishi
+- Geterozigotada oraliq belgining yuzaga chiqishi
+- Geterozigotaning gomozigotadan kuchliroq belgiga ega bo‘lishi
+- Bir genning boshqa noallel gen ta’sirini bostirishi
+= Masalan, IᴬIᴮ — AB (IV) qon guruhi.
+
+# Qora-qo‘ng‘ir tulkilar o‘zaro chatishtirilganda avlod qanday nisbatda ajraladi va nima uchun?
++ 2 : 1, chunki dominant gomozigotalar (AA) embrionligida halok bo‘ladi
+- 3 : 1, chunki rang geni to‘liq dominant
+- 1 : 2 : 1, chunki to‘liqsiz dominantlik bor
+- 1 : 1, chunki tahliliy chatishtirish bo‘ladi
+- 2 : 1, chunki retsessiv gomozigotalar (aa) embrionligida halok bo‘lib, tug‘ilmaydi
+= Bunday genlar letal genlar deyiladi.
+
+# Letal genlarga misollarni ko‘rsating.
++ Qorako‘l qo‘ylarda qo‘ng‘ir rang geni (AA)
++ Sariq sichqonlarda sariq rang geni (AA)
++ Odamda braxidaktiliya geni (gomozigotada)
+- Odamda qo‘y (qora) ko‘zlilik geni
+- No‘xatda sariq rang geni
+- Odamda Rh-musbatlik geni
+= Letal genlar gomozigotada organizmni embrional davrda yoki tug‘ilgach tez nobud qiladi.
+
+# Ikki sariq sichqon (Aa) chatishtirilib, 12 ta tirik sichqon olindi; AA embrionda halok bo‘ladi. Nechtasi sariq?
++ 8 ta
+- 9 ta
+- 6 ta
+- 4 ta
+- 12 ta
+= Tiriklar orasida sariq : kulrang = 2 : 1.
+
+# Bezgak keng tarqalgan hududlarda HbS geni ko‘p uchrashiga sabab nima?
++ Geterozigotalar (HbAS) bezgakka chidamli — balanslangan polimorfizm
+- HbS gomozigotalar bezgakka to‘liq chidamli va geterozigotalardan uzoq yashaydi
+- HbS geni bezgak plazmodiysi tomonidan hosil qilinadi
+- Bezgak HbS mutatsiyasini keltirib chiqaradi
+- HbS geni X xromosomaga birikkan
+= Gomozigotalar (HbS HbS) og‘ir anemiyadan erta o‘ladi.
+
+# Ko‘p allellik nima?
++ Bitta lokusda populyatsiyada ikkitadan ortiq allel bo‘lishi, har bir organizmda esa faqat ikkitasi
+- Bitta organizmning har bir hujayrasida bitta lokusda uchta va undan ortiq allel bo‘lishi, populyatsiyada esa ikkita
+- Bitta genning bir nechta belgiga ta’sir qilishi
+- Bir belgiga bir nechta noallel genning ta’sir qilishi
+- Bitta xromosomada ko‘p genlar joylashuvi
+= Misol — ABO qon guruhlari (I⁰, Iᴬ, Iᴮ).
+
+# Qon guruhi va genotip juftlaridan qaysilari to‘g‘ri?
++ I (0) — I⁰I⁰
++ II (A) — IᴬIᴬ yoki IᴬI⁰
++ IV (AB) — IᴬIᴮ
+- III (B) — IᴬI⁰
+- I (0) — IᴬIᴮ
+- IV (AB) — IᴮI⁰
+= III (B) — IᴮIᴮ yoki IᴮI⁰.
+
+# Qon guruhi va eritrotsitdagi antigen hamda plazmadagi antitelo juftlaridan qaysilari to‘g‘ri?
++ I (0) — antigen yo‘q; α va β antitelolar
++ II (A) — A antigen; β antitelo
++ III (B) — B antigen; α antitelo
+- IV (AB) — A va B antigen; α va β antitelolar
+- I (0) — A va B antigen; antitelo yo‘q
+- II (A) — B antigen; α antitelo
+= IV (AB) guruhda plazmada antitelo yo‘q.
+
+# ABO tizimida Iᴬ va Iᴮ allellari I⁰ ga va bir-biriga nisbatan qanday munosabatda?
++ I⁰ ga nisbatan dominant, o‘zaro kodominant
+- I⁰ ga nisbatan retsessiv, o‘zaro dominant
+- I⁰ ga nisbatan kodominant, o‘zaro to‘liqsiz dominant
+- Uchala allel o‘zaro to‘liq dominant
+- I⁰ ga nisbatan o‘ta dominant, o‘zaro epistatik
+= Shu sababli IᴬIᴮ da ikkala antigen ham bor.
+
+# Ona — I (0) qon guruhli. Bolada qaysi qon guruhi bo‘lishi mumkin emas?
++ IV (AB)
+- I (0)
+- II (A)
+- III (B)
+- II (A) yoki III (B)
+= Ona faqat I⁰ allelini beradi.
+
+# Ona — II (A), bola — I (0). Qaysi qon guruhli erkak bolaning otasi bo‘la olmaydi?
++ IV (AB)
+- III (B)
+- II (A)
+- I (0)
+- II (A) yoki I (0)
+= IᴬIᴮ erkak I⁰ allelini bera olmaydi; qon guruhlari otalikni faqat inkor qila oladi.
+
+# Qon guruhlari bo‘yicha sud-tibbiy ekspertiza haqidagi qaysi fikr to‘g‘ri?
++ Qon guruhlari otalikni inkor qila oladi, ammo isbotlay olmaydi
+- Qon guruhlari otalikni aniq isbotlaydi
+- Qon guruhlari otalik masalasida umuman ishlatilmaydi
+- Qon guruhi faqat ona tomonidan beriladi
+- Rezus omil otalikni to‘liq aniqlaydi
+= Otalikni isbotlash uchun DNK tahlili kerak.
+
+# Bombey fenomeni nima?
++ Epistatik retsessiv gen (hh) ta’sirida Iᴬ yoki Iᴮ geni bor odamning I (0) guruhli bo‘lib ko‘rinishi
+- Ona va homila ABO qon guruhlari mos kelmasligi tufayli yangi tug‘ilgan chaqaloqning og‘ir gemolitik kasalligi
+- Iᴬ va Iᴮ allellarining kodominant namoyon bo‘lishi
+- Rh-manfiy onada anti-D antitelolar hosil bo‘lishi
+- IV (AB) guruhli odamda plazmada antitelolar bo‘lmasligi
+= Bu retsessiv epistazga misol.
+
+# Rezus-konflikt qachon rivojlanishi mumkin?
++ Rh-manfiy (dd) onada Rh-musbat homila bo‘lganda, ikkinchi va keyingi homiladorliklarda
+- Rh-musbat onada Rh-manfiy homila bo‘lganda, ayniqsa birinchi homiladorlik va tug‘ruq vaqtida
+- Ona va otaning ikkalasi Rh-manfiy bo‘lganda
+- Faqat ona va homila qon guruhlari bir xil bo‘lganda
+- Faqat birinchi homiladorlikda, ota dd bo‘lsa
+= Ota dd bo‘lsa, konflikt bo‘lmaydi.
+
+# Rezus-konflikt mexanizmi va profilaktikasi haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Homila eritrotsitlari asosan tug‘ruq vaqtida ona qoniga o‘tadi
++ Keyingi homiladorlikda IgG anti-D antitelolar yo‘ldoshdan o‘tib, homila eritrotsitlarini yemiradi
++ Tug‘ruqdan keyin 72 soat ichida anti-D immunoglobulin yuboriladi
+- Anti-D antitelolar Rh-musbat onada hosil bo‘ladi
+- Konflikt birinchi homiladorlikda eng og‘ir kechadi
+- Profilaktika uchun homilaga tug‘ruqdan oldin anti-D immunoglobulin yuborilib, ona davolanmaydi
+= Oqibatlari — gemolitik anemiya, sariqlik, homila istisqosi.
+
+# Rh-manfiy ona va geterozigot Rh-musbat (Dd) otadan Rh-musbat homila bo‘lish ehtimoli qancha?
++ 50 %
+- 25 %
+- 75 %
+- 100 %
+- 0 %
+= dd × Dd → 1 Dd : 1 dd.
+
+# MN qon guruhlari tizimi haqidagi qaysi fikr to‘g‘ri?
++ Lᴹ va Lᴺ allellari kodominant; LᴹLᴺ — MN guruh
+- Lᴹ allel Lᴺ ga nisbatan to‘liq dominant
+- LᴹLᴺ geterozigotada hech qaysi antigen bo‘lmaydi
+- MN tizimi uchta allel bilan belgilanadi
+- Lᴺ allel letal hisoblanadi
+= LᴹLᴹ — M, LᴺLᴺ — N guruh.
+
+// ===== Di- va poliduragay chatishtirish =====
+# AaBb genotipli organizm qanday gametalar hosil qiladi?
++ AB, Ab, aB, ab
+- Aa, Bb
+- AB, ab
+- AaBb, aabb
+- A, a, B, b
+= Har bir gametada har bir gendan bitta allel bo‘ladi.
+
+@ t04_diduragay
+# Rasmda AaBb × AaBb chatishtirishda F₂ da nechta kombinatsiya, nechta genotip va nechta fenotip bo‘ladi?
++ 16 kombinatsiya, 9 genotip, 4 fenotip
+- 9 kombinatsiya, 16 genotip, 4 fenotip
+- 16 kombinatsiya, 4 genotip, 9 fenotip
+- 4 kombinatsiya, 3 genotip, 2 fenotip
+- 64 kombinatsiya, 27 genotip, 8 fenotip
+= Fenotip nisbati 9 : 3 : 3 : 1.
+
+@ t04_diduragay
+# Rasmdagi diduragay chatishtirishda F₂ da sariq silliq, sariq burishgan, yashil silliq va yashil burishgan donlar qanday nisbatda bo‘ladi?
++ 9 : 3 : 3 : 1
+- 3 : 1
+- 1 : 1 : 1 : 1
+- 9 : 7
+- 1 : 2 : 1
+= Har bir juft belgi bo‘yicha alohida ajralish 3 : 1.
+
+# Mendelning III qonuni qachon bajariladi?
++ Genlar har xil juft xromosomalarda joylashganda
+- Genlar bitta xromosomada bir-biriga yaqin joylashganda
+- Genlar X xromosomaga birikkanda
+- Faqat to‘liqsiz dominantlikda
+- Faqat letal genlar bo‘lganda
+= Sitologik asosi — metafaza I da gomologik juftlarning mustaqil tarqalishi.
+
+# AaBb × aabb tahliliy chatishtirishda avlodda fenotiplar qanday nisbatda bo‘ladi?
++ 1 : 1 : 1 : 1
+- 9 : 3 : 3 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 9 : 7
+= Bu genlarning mustaqil taqsimlanishini isbotlaydi.
+
+# Poliduragay chatishtirish ko‘rsatkichi va umumiy formulasi juftlaridan qaysilari to‘g‘ri?
++ F₁ gametalari turlari — 2ⁿ
++ F₂ kombinatsiyalari — 4ⁿ
++ F₂ genotiplari — 3ⁿ
+- F₂ fenotiplari (to‘liq dominantlikda) — 3ⁿ
+- F₁ gametalari turlari — 4ⁿ
+- F₂ kombinatsiyalari — 2ⁿ
+= To‘liq dominantlikda F₂ fenotiplari soni 2ⁿ.
+
+# Triduragay chatishtirishda (AaBbCc × AaBbCc) F₁ gametalari turlari va F₂ genotiplari soni qancha?
++ 8 xil gameta, 27 genotip
+- 6 xil gameta, 9 genotip
+- 8 xil gameta, 64 genotip
+- 16 xil gameta, 27 genotip
+- 3 xil gameta, 8 genotip
+= F₂ kombinatsiyalari 64 ta, fenotiplar 8 ta.
+
+# Geterozigot polidaktil qo‘y ko‘zli ota (PpBb) va besh barmoqli ko‘k ko‘zli ona (ppbb) dan besh barmoqli ko‘k ko‘zli bola tug‘ilish ehtimoli qancha?
++ 25 %
+- 6,25 %
+- 50 %
+- 75 %
+- 12,5 %
+= pp (1/2) × bb (1/2) = 1/4.
+
+# Ikki AaBb kishidan ikkala belgi bo‘yicha retsessiv (aabb) farzand tug‘ilish ehtimoli qancha?
++ 1/16 (6,25 %)
+- 1/4 (25 %)
+- 1/8 (12,5 %)
+- 9/16 (56,25 %)
+- 3/16 (18,75 %)
+= 1/4 × 1/4.
+
+// ===== Allel bo‘lmagan genlar o‘zaro ta’siri =====
+# Allel bo‘lmagan genlar o‘zaro ta’siri turi va F₂ dagi nisbat juftlaridan qaysilari to‘g‘ri?
++ Komplementarlik — 9 : 7
++ Dominant epistaz — 13 : 3
++ Retsessiv epistaz — 9 : 3 : 4
++ Polimeriya (kumulyativ) — 1 : 4 : 6 : 4 : 1
+- Komplementarlik — 13 : 3
+- Dominant epistaz — 1 : 4 : 6 : 4 : 1 (kumulyativ)
+- Polimeriya — 9 : 7
+- Retsessiv epistaz — 3 : 1
+= Komplementarlikda 9 : 6 : 1 va 9 : 3 : 4, dominant epistazda 12 : 3 : 1 ham bo‘ladi.
+
+# Komplementarlik nima?
++ Ikki dominant noallel genning birgalikda yangi belgini yuzaga chiqarishi
+- Bir genning dominant alleli boshqa genni bostirishi
+- Bir belgiga bir nechta gen kumulyativ ta’sir qilishi
+- Geterozigotada ikkala allelning to‘liq va bir vaqtda namoyon bo‘lishi
+- Bitta genning bir nechta belgiga ta’sir qilishi
+= Odamda normal eshitish D_E_ genotipda bo‘ladi.
+
+# Kar ota-onalardan (DDee × ddEE) qanday farzandlar tug‘iladi?
++ Farzandlarning 100 % i eshituvchi
+- Farzandlarning 100 % i kar
+- Eshituvchi va karlar 9 : 7 nisbatda
+- Eshituvchi va karlar 1 : 1 nisbatda
+- Eshituvchi va karlar 3 : 1 nisbatda
+= D — chig‘anoq, E — eshitish nervi rivojlanishi uchun zarur; ikkala dominant gen birga uchrashdi.
+
+# Ikki DdEe kishi turmush qursa, farzandlarda eshituvchilar va karlar qanday nisbatda bo‘ladi?
++ 9 : 7
+- 9 : 3 : 3 : 1
+- 3 : 1
+- 13 : 3
+- 15 : 1
+= Faqat D_E_ genotiplilar eshitadi.
+
+# Epistaz turi va misol juftlaridan qaysilari to‘g‘ri?
++ Dominant epistaz — tovuqlarda pat rangi (I geni rangni bostiradi)
++ Retsessiv epistaz — Bombey fenomeni (hh)
+- Dominant epistaz — Bombey fenomeni (hh)
+- Retsessiv epistaz — tovuqlarda dominant I geni pat rangini bostirishi
+= Albinizm ham retsessiv epistazga misol.
+
+# Polimeriya bilan irsiylanadigan odam belgilarini ko‘rsating.
++ Teri rangi
++ Bo‘y
++ Arterial bosim
+- ABO qon guruhi
+- Rezus omil
+- Ko‘z rangi (qo‘y yoki ko‘k)
+= Dominant allellar soni qancha ko‘p bo‘lsa, belgi shuncha kuchli.
+
+# Ikki o‘rta mulat (A₁a₁A₂a₂) farzandlarida teri rangi qanday nisbatda taqsimlanadi?
++ 1 : 4 : 6 : 4 : 1
+- 9 : 3 : 3 : 1
+- 1 : 2 : 1
+- 9 : 7
+- 15 : 1
+= Qora 1/16, to‘q mulat 4/16, o‘rta 6/16, och 4/16, oq 1/16.
+
+# Ikki o‘rta mulat (A₁a₁A₂a₂) farzandlaridan oq tanli bola tug‘ilish ehtimoli qancha?
++ 1/16
+- 4/16
+- 6/16
+- 0
+- 1/4
+= Oq tanli — a₁a₁a₂a₂, dominant allel yo‘q.
+
+# Pleyotropiya nima?
++ Bitta genning bir nechta belgiga ta’sir qilishi
+- Bitta belgiga bir nechta genning ta’sir qilishi
+- Bitta lokusda ko‘p allel bo‘lishi
+- Genning ayrim gen tashuvchilarda namoyon bo‘lmasligi
+- Belgining ifodalanish darajasi
+= Masalan, Marfan sindromi, fenilketonuriya.
+
+# Marfan sindromida fibrillin geni mutatsiyasining pleyotrop belgilarini ko‘rsating.
++ Uzun "o‘rgimchak barmoqlar"
++ Ko‘z gavharining chiqishi
++ Aorta anevrizmasi
+- Aqliy zaiflik va siydikdagi o‘ziga xos hid
+- Terining och rangi
+- Qo‘shimcha barmoq
+= Aqliy zaiflik, och teri va siydik hidi fenilketonuriyaga xos.
+
+# Pleyotropiya turi va misol juftlaridan qaysilari to‘g‘ri?
++ Birlamchi — Xartnup kasalligi (ichak va buyrakda triptofan so‘rilishi buziladi)
++ Ikkilamchi — o‘roqsimon hujayrali anemiyada belgilar zanjiri
+- Birlamchi — o‘roqsimon hujayrali anemiyada belgilar zanjiri
+- Ikkilamchi — Xartnup kasalligida bir vaqtda ichak va buyrak to‘qimalarining zararlanishi
+= Ikkilamchi pleyotropiyada birinchi belgi keyingilar zanjirini keltirib chiqaradi.
+
+# Penetrantlik va ekspressivlik tushunchalari haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Penetrantlik — gen bor odamlarning necha foizida belgi yuzaga chiqishi
++ Ekspressivlik — belgining ifodalanish darajasi
++ Tushunchalarni 1927-yilda N.V. Timofeev-Resovskiy kiritgan
+- Penetrantlik — belgining og‘ir yoki yengil kechishi (ifodalanish darajasi)
+- Ekspressivlik — populyatsiyada allellar chastotasi
+- Retinoblastoma geni penetrantligi 100 %
+= Retinoblastoma geni penetrantligi ≈ 90 %.
+
+# Retinoblastoma genining penetrantligi ≈ 90 % ekanligi nimani anglatadi?
++ Gen tashuvchilarning 10 % ida o‘sma rivojlanmaydi, lekin ular genni farzandlariga o‘tkazadi
+- Gen tashuvchilarning 90 % ida o‘sma rivojlanmaydi va ular genni farzandlariga o‘tkazmaydi
+- Bemorlarning 90 % i davolanadi
+- Kasallik 90 % hollarda ikkala ko‘zda rivojlanadi
+- Gen 90 % hollarda onadan o‘tadi
+= Polidaktiliyada qo‘shimcha barmoq soni har xil bo‘lishi — ekspressivlikka misol.
+
+# Odamda dominant irsiylanadigan belgi va kasalliklarni ko‘rsating.
++ Axondroplaziya
++ Marfan sindromi
++ Gentington xoreyasi
++ Polidaktiliya
+- Fenilketonuriya
+- Mukovistsidoz
+- Albinizm
+- Tey–Saks kasalligi
+= Noto‘g‘ri variantlar retsessiv tipda irsiylanadi.
+
+# Odamda retsessiv irsiylanadigan belgi va kasalliklarni ko‘rsating.
++ Ko‘k ko‘zlilik
++ Galaktozemiya
++ Vilson–Konovalov kasalligi
+- Jingalak soch
+- Braxidaktiliya
+- Oilaviy giperxolesterinemiya
+= Noto‘g‘ri variantlar dominant tipda irsiylanadi.
+
+# F₂ dagi qaysi nisbatlar ikki juft noallel genning o‘zaro ta’sirini (diduragay) ko‘rsatadi?
++ 9 : 7
++ 13 : 3
++ 15 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 2 : 1
+= Nisbatlar yig‘indisi 16 bo‘lsa — ikki gen.
+
+// ===== Genetik masalalar =====
+# Sistinuriya to‘liqsiz dominant: aa — sog‘lom, Aa — siydikda sistin ko‘p, AA — buyrak toshlari. Aa × Aa oilada buyrak toshli farzand tug‘ilish ehtimoli qancha?
++ 25 %
+- 50 %
+- 75 %
+- 0 %
+- 12,5 %
+= 1 AA : 2 Aa : 1 aa; to‘liqsiz dominantlikda genotip va fenotip nisbatlari bir xil.
+
+# Qo‘y ko‘zli (A) va o‘ng qo‘lli (B) ota-onadan ko‘k ko‘zli chap qo‘lli bola tug‘ildi. Ota-onalar genotipi qanday?
++ Ikkalasi ham ikkala gen bo‘yicha geterozigota
+- Biri dominant, ikkinchisi retsessiv gomozigota
+- Ikkalasi ham ikkala gen bo‘yicha dominant gomozigota
+- Biri A geni, ikkinchisi B geni bo‘yicha gomozigota
+- Ikkalasi ham faqat A geni bo‘yicha geterozigota, B bo‘yicha gomozigota
+= Retsessiv belgili farzand bo‘lsa, har bir ota-ona shu allelni tashiydi.
+
+# Pennet katakchasini tuzishda gametalar qanday joylashtiriladi?
++ Gorizontal — erkak (♂) gametalari, vertikal — urg‘ochi (♀) gametalari
+- Gorizontal — genotiplar, vertikal — fenotiplar
+- Gorizontal va vertikal — faqat dominant allellar, retsessivlar katakcha ichiga yoziladi
+- Gorizontal — F₂, vertikal — F₁ genotiplari
+- Gametalar katakcha ichiga yoziladi
+= So‘ng katakchalardagi genotiplar fenotiplarga ajratib sanaladi.
+
+// ===== Qo‘shimcha masalalar =====
+# Kasal ota-onadan sog‘lom bola tug‘ildi. Kasallik va ota-onalar genotipi haqida qanday xulosa qilinadi?
++ Kasallik dominant, ikkala ota-ona geterozigota
+- Kasallik retsessiv, ikkala ota-ona geterozigota
+- Kasallik retsessiv, ikkala ota-ona gomozigota
+- Kasallik dominant, ikkala ota-ona dominant gomozigota
+- Bola yangi mutatsiya natijasida sog‘lom tug‘ilgan
+= Sog‘lom bola ikkala ota-onadan retsessiv allel olgan.
+
+# Mendel tajribasida F₂ da 6022 sariq va 2001 yashil urug‘ olingan. Bu qaysi nisbatga to‘g‘ri keladi?
++ 3 : 1
+- 1 : 1
+- 9 : 7
+- 2 : 1
+- 1 : 2 : 1
+= 6022 : 2001 ≈ 3,01 : 1.
+
+# Geterozigota (Aa) retsessiv gomozigota (aa) bilan chatishtirilsa, avlodda qanday nisbat bo‘ladi?
++ 1 : 1
+- 3 : 1
+- 1 : 2 : 1
+- 2 : 1
+- Ajralish bo‘lmaydi
+= Bu tahliliy chatishtirish.
+
+# Ona — I (0), ota — IV (AB) qon guruhli. Farzandlarda qaysi qon guruhlari bo‘lishi mumkin?
++ II (A)
++ III (B)
+- I (0)
+- IV (AB)
+= I⁰I⁰ × IᴬIᴮ → IᴬI⁰ va IᴮI⁰.
+
+# Ona IᴬI⁰, ota IᴮI⁰ genotipli. I (0) qon guruhli bola tug‘ilish ehtimoli qancha?
++ 25 %
+- 0 %
+- 50 %
+- 75 %
+- 12,5 %
+= Bunday oilada to‘rtala qon guruhi 1 : 1 : 1 : 1 nisbatda bo‘lishi mumkin.
+
+# AaBbCc × AaBbCc chatishtirishda uchala belgi bo‘yicha retsessiv avlod ehtimoli qancha?
++ 1/64
+- 1/16
+- 1/27
+- 1/8
+- 3/64
+= 1/4 × 1/4 × 1/4.
+
+# Ikki o‘rta mulatdan (A₁a₁A₂a₂) o‘rta mulat (ikkita dominant allelli) bola tug‘ilish ehtimoli qancha?
++ 6/16
+- 4/16
+- 1/16
+- 8/16
+- 2/16
+= 1 : 4 : 6 : 4 : 1 qatorining o‘rtasi.
+
+# Ota Rh-manfiy, ona Rh-manfiy. Ularning farzandlarida rezus-konflikt xavfi bormi?
++ Yo‘q, chunki homila ham Rh-manfiy (dd) bo‘ladi
+- Ha, ikkinchi homiladorlikdan boshlab
+- Ha, faqat birinchi homiladorlikda
+- Ha, 50 % ehtimol bilan
+- Faqat o‘g‘il farzandlarda bor
+= Konflikt Rh-manfiy onada Rh-musbat homila bo‘lganda rivojlanadi.

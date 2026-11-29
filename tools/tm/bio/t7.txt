@@ -1,0 +1,419 @@
+// BIO 7-mavzu: Odam genetikasini o‘rganish usullari: genealogik, egizaklar va populyatsion-statistik usullar
+
+// ===== Odam genetikasining xususiyatlari =====
+# Odamda klassik duragaylash usulini qo‘llab bo‘lmasligining sabablarini ko‘rsating.
++ Eksperimental (maqsadli) chatishtirish mumkin emas
++ Avlodlar almashinuvi sekin, farzandlar soni kam
++ Tibbiy-etik cheklovlar mavjud
+- Odamda irsiyat qonunlari boshqa organizmlardan butunlay farq qiladi
+- Odamda xromosomalar juda kam (2n = 8)
+- Odam fenotipi va kasalliklari umuman o‘rganilmagan
+= Kariotip murakkab, odamlarni bir xil sharoitda kuzatib bo‘lmaydi.
+
+# Odam genetikasining afzalliklarini ko‘rsating.
++ Fenotip va kasalliklar chuqur o‘rganilgan
++ Populyatsiyalar katta
+- Avlodlar har 10–12 kunda almashadi
+- Maqsadli chatishtirish o‘tkazish to‘liq mumkin
+= Ko‘p avlodlar haqida yozma ma’lumotlar ham mavjud.
+
+# Usul va u bilan aniqlanadigan ma’lumot juftlaridan qaysilari to‘g‘ri?
++ Genealogik — belgining irsiylanish tipi
++ Egizaklar — belgida irsiyat va muhitning nisbiy ulushi
++ Populyatsion-statistik — allel va genotiplar chastotasi
++ Sitogenetik — kariotip va xromosoma kasalliklari
+- Biokimyoviy — irsiyat va muhit ulushi
+- Genealogik — allellar chastotasi
+- Egizaklar — kariotip, xromosoma kasalliklari va jinsiy xromatin
+- Dermatoglifika — fermentopatiyalar
+= Biokimyoviy usul fermentopatiyalarni, dermatoglifika teri naqshlarini o‘rganadi.
+
+# Genlarning xromosomalarda joylashuvini aniqlashda qaysi usul qo‘llaniladi?
++ Somatik hujayralar genetikasi (gibrid hujayralar)
+- Egizaklar usuli
+- Genealogik usul
+- Dermatoglifika
+- Populyatsion-statistik usul (allellar chastotasi)
+= Gibrid hujayralarda xromosomalar yo‘qolishi bilan genlar mahsuloti bog‘lanadi.
+
+// ===== Genealogik usul =====
+# Genealogik usulni kim va qachon taklif qilgan?
++ F. Galton, 1865-yil
+- G. Mendel, 1865-yil (no‘xat ustidagi tajribalarida)
+- T. Morgan, 1910-yil
+- G. Xardi, 1908-yil
+- N.I. Vavilov, 1920-yil
+= Usul ma’lumot yig‘ish va shajara tuzish hamda uni genetik tahlil qilish bosqichlaridan iborat.
+
+# Shajara atamasi va ma’nosi juftlaridan qaysilari to‘g‘ri?
++ Proband — shajara tuzish boshlangan shaxs
++ Sibslar — bir ota-onaning farzandlari
++ Avlod — rim raqamlari bilan belgilanadi
+- Proband — shajaradagi eng keksa ajdod
+- Sibslar — amakivachchalar va xolavachchalar
+- Avlod — arab raqamlari bilan belgilanadi
+= Avloddagi shaxslar arab raqamlari bilan chapdan o‘ngga raqamlanadi.
+
+# Shajarada proband qanday ko‘rsatiladi?
++ Strelka bilan
+- Ikki chiziq bilan
+- Ichida nuqta bilan
+- Yarim bo‘yalgan belgi bilan
+- Diagonal chiziq bilan
+= Odatda proband shifokorga murojaat qilgan bemor.
+
+@ t07_belgilar
+# Rasmdagi shajara belgilari va ma’nosi juftlaridan qaysilari to‘g‘ri?
++ Kvadrat — erkak
++ Doira — ayol
++ Bo‘yalgan belgi — kasal
++ Ikki chiziqli nikoh — qarindoshlar nikohi
+- Kvadrat — ayol
+- Doira — erkak
+- Bo‘yalgan belgi — sog‘lom
+- Ikki chiziqli nikoh — ajrashgan juftlik
+= Tashuvchi — ichida nuqta yoki yarim bo‘yalgan belgi.
+
+# Shajara tuzish qoidalaridan qaysilari to‘g‘ri?
++ Har bir avlod bir gorizontal qatorga yoziladi
++ Farzandlar tug‘ilish tartibida chapdan o‘ngga joylashtiriladi
++ Shajara ostida shartli belgilar izohi (legenda) beriladi
+- Avlodlar vertikal ustunlarga yoziladi
+- Farzandlar yoshi bo‘yicha o‘ngdan chapga joylashtiriladi
+- Proband doim shajaraning eng yuqorisiga yoziladi
+= Kamida 3 avlod haqida ma’lumot yig‘iladi.
+
+// ===== Irsiylanish tiplari =====
+# Autosom-dominant irsiylanish belgilarini ko‘rsating.
++ Belgi har bir avlodda uchraydi ("vertikal" tarqalish)
++ Kasal farzandning kamida bitta ota-onasi kasal
++ Erkak va ayollar teng kasallanadi
+- Belgi avlodlardan sakrab o‘tadi
+- Asosan erkaklar kasallanadi
+- Qarindoshlar nikohida tez-tez uchraydi
+= Kasal geterozigota va sog‘lom nikohidan farzandlarning 50 % i kasal.
+
+# Autosom-retsessiv irsiylanish belgilarini ko‘rsating.
++ Belgi avlodlardan sakrab o‘tadi ("gorizontal" tarqalish)
++ Kasal bolalar ko‘pincha sog‘lom ota-onadan tug‘iladi
++ Qarindoshlar nikohida tez-tez uchraydi
+- Belgi har avlodda uchraydi
+- Kasal otaning barcha qizlari kasal, o‘g‘illari esa sog‘lom bo‘ladi
+- Faqat otadan o‘g‘illarga o‘tadi
+= Ikki tashuvchi nikohida kasal bola xavfi 25 %.
+
+# Irsiylanish tipi va kasallik juftlaridan qaysilari to‘g‘ri?
++ Autosom-dominant — axondroplaziya
++ Autosom-retsessiv — fenilketonuriya
++ X-birikkan retsessiv — Dyushenn distrofiyasi
++ X-birikkan dominant — vitamin D ga rezistent raxit
+- Autosom-dominant — albinizm
+- Autosom-retsessiv — Marfan sindromi
+- X-birikkan retsessiv — Xantington kasalligi
+- Y-birikkan — gemofiliya
+= Y-birikkan belgiga misol — quloq suprasi gipertrixozi.
+
+# X-birikkan retsessiv irsiylanishda kasallik shajarada qanday tarqaladi?
++ Asosan erkaklar kasal; ona tomondan (tog‘alar, jiyanlar) o‘tadi; otadan o‘g‘ilga o‘tmaydi
+- Erkak va ayollar teng kasal; har avlodda vertikal tarqaladi
+- Faqat ayollar kasal; otadan qizlarga o‘tadi
+- Faqat erkaklar kasal; otadan barcha o‘g‘illarga o‘tadi
+- Ayollar 2 marta ko‘p kasal; kasal otaning barcha qizlari kasal, o‘g‘illari esa sog‘lom bo‘ladi
+= Misol — gemofiliya, daltonizm.
+
+@ t07_dominant
+# Rasmdagi autosom-dominant shajarada kasal shaxslarning genotipi qanday?
++ Geterozigota (Aa)
+- Dominant gomozigota (AA)
+- Retsessiv gomozigota (aa)
+- Gemizigota (XᴬY)
+- Har avlodda turlicha: AA yoki aa
+= Sog‘lom shaxslar — aa.
+
+@ t07_ar_shajara
+# Rasmdagi fenilketonuriya shajarasida IV avloddagi kasallar tug‘ilishiga nima sabab bo‘lgan?
++ Geterozigot ota-onalarning qarindoshlar nikohi
+- Ota-onalardan birining kasal bo‘lishi va undan dominant allel o‘tishi
+- Yangi dominant mutatsiya
+- X xromosoma orqali otadan o‘tish
+- Mitoxondriyalar orqali onadan o‘tish
+= Kasal farzandlar fenotipik sog‘lom geterozigota (Aa) ota-onalardan tug‘iladi.
+
+@ t07_viktoriya
+# Rasmdagi qirolicha Viktoriya avlodida gemofiliya haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Viktoriya gemofiliya geni tashuvchisi bo‘lgan
++ Uning qizlari Alisa va Beatrisa tashuvchi bo‘lgan
++ Rus taxt vorisi Aleksey gemofiliyaga chalingan
+- Viktoriyaning o‘zi gemofiliya bilan og‘rigan
+- Kasallik otadan o‘g‘illarga o‘tib borgan
+- Gen faqat Britaniya qirollik oilasida qolgan
+= O‘g‘li Leopold kasal bo‘lgan; gen Germaniya, Rossiya va Ispaniya qirollik oilalariga tarqalgan.
+
+# Mitoxondrial irsiylanish mezonlarini ko‘rsating.
++ Belgi faqat onadan barcha farzandlarga o‘tadi
++ Kasal otadan farzandlarga o‘tmaydi
++ Bir oilada kasallik og‘irligi turlicha bo‘ladi (geteroplazmiya)
+- Faqat o‘g‘il farzandlar kasallanadi
+- Kasal otaning barcha qizlari kasal
+- Belgi faqat otadan Y xromosoma orqali barcha o‘g‘illarga o‘tadi
+= Misollar — Leber ko‘ruv nervi atrofiyasi, MELAS, MERRF.
+
+# Geteroplazmiya nima?
++ Hujayrada normal va mutant mitoxondriyalarning aralash bo‘lishi
+- Bir organizmda ikki va undan ortiq xil kariotipli hujayralar qatori bo‘lishi
+- Ikkala ota-onadan mitoxondriya olish
+- Hujayrada mitoxondriyalar bo‘lmasligi
+- X xromosomalardan birining inaktivatsiyasi
+= Shu sababli mitoxondrial kasallik og‘irligi oilada turlicha.
+
+# Shajarada qaysi belgi retsessiv irsiylanishni ko‘rsatadi?
++ Sog‘lom ota-onadan kasal bola tug‘ilishi
+- Belgining har bir avlodda uchrashi
+- Kasal otaning barcha qizlari kasal bo‘lishi
+- Belgining faqat otadan o‘g‘illarga o‘tishi
+- Belgining faqat onadan barcha farzandlarga o‘tishi
+= Belgi avlodlardan sakrab o‘tsa ham retsessivlikka shubha qilinadi.
+
+# Shajarada kasal otaning barcha qizlari kasal, o‘g‘illari esa sog‘. Bu qaysi irsiylanish tipi?
++ X-birikkan dominant
+- X-birikkan retsessiv
+- Autosom-dominant
+- Y-birikkan
+- Mitoxondrial
+= Ayollar erkaklarga nisbatan 2 marta ko‘p kasallanadi.
+
+# Qarindoshlar nikohi nima uchun retsessiv kasalliklar xavfini oshiradi?
++ Qarindoshlar umumiy ajdoddan bir xil retsessiv allelni olgan bo‘lishi mumkin
+- Qarindoshlar nikohida dominant mutatsiyalar ko‘p yuzaga kelib, ular avloddan avlodga to‘planadi
+- Qarindoshlarda xromosomalar soni o‘zgaradi
+- Qarindoshlarda krossingover bo‘lmaydi
+- Qarindoshlarda mitoxondriyalar otadan o‘tadi
+= Noyob fermentopatiyali bolalarning ota-onalari orasida qarindoshlar ko‘p.
+
+# Birinchi darajali amakivachchalar haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Ular umumiy genlarining 1/8 qismiga ega
++ Ularning farzandida inbriding koeffitsiyenti (F) 1/16
+- Ular umumiy genlarining 1/2 qismiga ega
+- Ularning farzandida inbriding koeffitsiyenti 1/4 (25 %)
+= Inbriding koeffitsiyenti — farzandda ikkala allel umumiy ajdoddan kelish ehtimoli.
+
+// ===== Egizaklar usuli =====
+# Egizaklar usulini kim taklif qilgan va u nimani aniqlaydi?
++ F. Galton (1876); belgida irsiyat va muhitning nisbiy rolini
+- G. Mendel (1865); belgining dominant yoki retsessivligini no‘xat duragaylarida
+- T. Morgan (1910); genlar orasidagi masofani
+- G. Xardi (1908); allellar chastotasini
+- K. Shtern (1931); krossingoverning sitologik asosini
+= Odamda egizaklar o‘rtacha 1 % holatda tug‘iladi.
+
+# Bir va ikki tuxumli egizaklar farqlari juftlaridan qaysilari to‘g‘ri?
++ Bir tuxumli — genotipi bir xil (100 % umumiy genlar)
++ Ikki tuxumli — o‘rtacha 50 % umumiy genlar
++ Bir tuxumli — jinsi doimo bir xil
++ Bir tuxumli — to‘qima ko‘chirib o‘tkazilganda rad etilmaydi
+- Ikki tuxumli — jinsi doimo bir xil
+- Bir tuxumli — ikkita tuxum hujayra ikki spermatozoid bilan urug‘lanadi
+- Ikki tuxumli — dermatoglifika doim mos keladi
+- Bir tuxumli — qon guruhlari mos kelmasligi mumkin
+= Ikki tuxumli egizaklar oddiy sibslar kabi.
+
+# Bir tuxumli egizaklar qanday hosil bo‘ladi?
++ Bitta zigota maydalanishning ilk bosqichlarida ikkiga bo‘linadi
+- Ikkita tuxum hujayra ikki spermatozoid bilan urug‘lanadi
+- Bitta tuxum hujayra ikki spermatozoid bilan urug‘lanadi
+- Ikkita tuxum hujayra bitta spermatozoid bilan urug‘lanib, so‘ng zigotalar qo‘shiladi
+- Partenogenez yo‘li bilan urug‘lanmagan tuxumdan
+= Ular monozigotali egizaklar deyiladi.
+
+# Zigota bo‘linish vaqti va egizaklar tuzilishi juftlaridan qaysilari to‘g‘ri?
++ Dastlabki 3 kunda — dixorial-diamnional
++ 4–8-kunlarda — monoxorial-diamnional
++ 13-kundan keyin to‘liq bo‘linmasa — qo‘shilgan (siam) egizaklar
+- Dastlabki 3 kunda — qo‘shilgan egizaklar
+- 8–13-kunlarda — dixorial-diamnional
+- 4–8-kunlarda — alohida yo‘ldoshli va alohida pardali egizaklar
+= 8–13-kunlarda bo‘linsa umumiy amnion hosil bo‘ladi.
+
+# Egizaklarning zigotaligini aniqlashning eng aniq usuli qaysi?
++ DNK tahlili
+- Soch rangini taqqoslash
+- Quloq shaklini taqqoslash
+- Bo‘yni o‘lchash
+- Tug‘ilish vaznini solishtirish
+= Qon guruhlari va dermatoglifika ham qo‘llaniladi.
+
+# Konkordantlik va diskordantlik tushunchalari haqidagi to‘g‘ri fikrlarni ko‘rsating.
++ Konkordantlik — ikkala egizakda belgining bir xil bo‘lishi
++ Diskordantlik — belgining faqat bitta egizakda bo‘lishi
+- Konkordantlik — belgining faqat bitta egizakda bo‘lishi
+- Diskordantlik — ikkala egizakda belgining bir xil bo‘lishi
+= BE va IE juftlarida konkordantlik foizi taqqoslanadi.
+
+# Xolsinger formulasi qaysi?
++ H = (C_BE − C_IE) / (100 % − C_IE)
+- H = (C_BE + C_IE) / (100 % + C_BE)
+- H = C_IE / C_BE
+- H = (100 % − C_BE) / C_IE
+- H = C_BE × C_IE
+= Muhit ulushi E = 1 − H.
+
+# BE da konkordantlik 90 %, IE da 10 %. Xolsinger koeffitsiyenti (H) qancha?
++ ≈ 0,89
+- 0,800
+- 0,10
+- 0,50
+- 0,90
+= H = (90 − 10) / (100 − 10) = 80 / 90.
+
+# Xolsinger koeffitsiyenti H > 0,7 bo‘lsa, qanday xulosa qilinadi?
++ Belgi asosan irsiyat bilan belgilanadi
+- Belgi asosan muhit bilan belgilanadi
+- Irsiyat va muhit roli teng
+- Belgi faqat mitoxondriya orqali o‘tadi
+- Belgi faqat erkaklarda uchraydi
+= H < 0,4 bo‘lsa belgi asosan muhit bilan belgilanadi.
+
+# Qizamiqda BE va IE konkordantligi (98 % va 94 %) deyarli teng. Bu nimani ko‘rsatadi?
++ Kasallikka moyillik asosan muhit (virus bilan to‘qnashuv) bilan bog‘liq
+- Kasallik qat’iy irsiylanadi
+- Kasallik X-birikkan retsessiv
+- Kasallik faqat bir tuxumli egizaklarda va ularning ota-onalarida uchraydi
+- Kasallik xromosoma kasalligi hisoblanadi
+= Shizofreniya va 2-tip diabetda esa BE konkordantligi ancha yuqori.
+
+# Irsiy moyillikka ega (multifaktorial) kasalliklarni ko‘rsating.
++ Shizofreniya
++ Qandli diabet (2-tip)
+- Qizamiq
+- Gripp
+= Ularda BE konkordantligi IE dagiga nisbatan ancha yuqori.
+
+# Egizaklar usulining cheklovlarini ko‘rsating.
++ "Umumiy muhit" ulushi irsiyat ulushini oshirib ko‘rsatishi mumkin
++ Egizaklar ko‘pincha chala va kam vaznli tug‘iladi
+- Egizaklarda kariotipni aniqlab bo‘lmaydi
+- Bir tuxumli egizaklarning genotipi turlicha bo‘lib, faqat jinsi bir xil
+= Shu sababli alohida tarbiyalangan BE egizaklar taqqoslanadi.
+
+// ===== Populyatsion-statistik usul =====
+# Populyatsiyaning kichik guruhlari va ularning tavsifi juftlaridan qaysilari to‘g‘ri?
++ Dem — 1500–4000 kishi, guruh ichidagi nikohlar 80–90 %
++ Izolyat — 1500 kishigacha, guruh ichidagi nikohlar 90 % dan ortiq
+- Dem — 100 kishigacha, guruh ichidagi nikohlar 10 % dan kam
+- Izolyat — 1 mln dan ortiq, nikohlar tasodifiy
+= Izolyatlarda qarindoshlar nikohi ko‘p, retsessiv kasalliklar chastotasi yuqori.
+
+# O‘z-o‘zidan otalanuvchi organizmlar populyatsiyasida har avlodda nima sodir bo‘ladi?
++ Geterozigotalar ulushi ikki baravar kamayadi
+- Geterozigotalar ulushi har avlodda ikki baravar ortadi
+- Genotiplar nisbati o‘zgarmaydi
+- Dominant allellar yo‘qoladi
+- Mutatsiyalar soni ikki baravar ortadi
+= Populyatsiya gomozigot liniyalarga ajraladi.
+
+# Xardi-Vaynberg qonunining formulalarini ko‘rsating.
++ p + q = 1
++ p² + 2pq + q² = 1
+- p = 2q
+- p² + q² = 1 (geterozigotalarsiz)
+= p² — AA, 2pq — Aa, q² — aa chastotasi.
+
+# Xardi-Vaynberg qonuni bajariladigan ideal populyatsiya shartlarini ko‘rsating.
++ Populyatsiya katta
++ Nikohlar tasodifiy (panmiksiya)
++ Mutatsiyalar, tanlanish va migratsiya yo‘q
+- Populyatsiya kichik va izolyatsiyalangan
+- Qarindoshlar nikohi ko‘p
+- Tabiiy tanlanish kuchli
+= Real populyatsiyalarda bu shartlar to‘liq bajarilmaydi.
+
+# Xardi-Vaynberg hisobida nima uchun retsessiv gomozigotalardan boshlanadi?
++ Faqat ularning fenotipi genotipiga mos keladi
+- Ular populyatsiyada eng ko‘p uchraydi
+- Ularning chastotasi doim 0,5 ga teng
+- Dominant gomozigotalar populyatsiyada bo‘lmaydi
+- Geterozigotalarni sanash eng oson
+= Dominant fenotipda AA va Aa ni ajratib bo‘lmaydi.
+
+# Fenilketonuriya 1 : 10 000 chastotada uchraydi. Retsessiv allel (q) chastotasi qancha?
++ 0,01
+- 0,0001
+- 0,1
+- 0,99
+- 0,02
+= q² = 0,0001, q = √0,0001.
+
+# Fenilketonuriya 1 : 10 000 chastotada uchrasa, geterozigot tashuvchilar qancha?
++ ≈ 2 % (har 50 kishidan biri)
+- ≈ 0,01 % (har 10 000 kishidan biri)
+- ≈ 1 % (har 100 kishidan biri)
+- ≈ 50 % (har 2 kishidan biri)
+- ≈ 0,2 % (har 500 kishidan biri)
+= 2pq = 2 × 0,99 × 0,01 ≈ 0,02.
+
+# Populyatsiyada retsessiv kasallik 1 : 2500 chastotada. Retsessiv allel chastotasi (q) qancha?
++ 0,02
+- 0,0004
+- 0,04
+- 0,98
+- 0,2
+= q² = 1/2500 = 0,0004, q = 0,02.
+
+# Erkaklar orasida daltonizm 8 %. Ayollar orasida daltonizm va tashuvchilar chastotasi qancha?
++ Daltonik ayollar ≈ 0,6 %, tashuvchilar ≈ 15 %
+- Daltonik ayollar ≈ 8 %, tashuvchilar ≈ 92 %
+- Daltonik ayollar ≈ 4 %, tashuvchilar ≈ 8 %
+- Daltonik ayollar ≈ 16 %, tashuvchilar ≈ 0,6 %
+- Daltonik ayollar 0 %, tashuvchilar ≈ 8 %
+= Erkaklarda q = 0,08; ayollarda q² = 0,0064, 2pq ≈ 0,147.
+
+# X-birikkan belgilar uchun Xardi-Vaynberg hisobi nima uchun erkaklardan boshlanadi?
++ Erkaklar gemizigota — kasal erkaklar chastotasi bevosita q ga teng
+- Erkaklarda X xromosoma ikkita bo‘lib, ulardan biri inaktivatsiyalanadi
+- Erkaklarda mutatsiyalar ko‘p
+- Ayollarda X-genlar ishlamaydi
+- Erkaklar populyatsiyada ko‘p
+= Shuning uchun X-retsessiv kasalliklar erkaklarda ko‘p uchraydi.
+
+# Populyatsiyaga ta’sir qiluvchi omil va misol juftlaridan qaysilari to‘g‘ri?
++ Tabiiy tanlanish — HbS va bezgak
++ "Asoschi samarasi" — Ashkenazi yahudiylarida Tey–Saks kasalligi
++ Migratsiya — shahar aholisida qon guruhlari chastotalarining tenglashuvi
+- Mutatsiyalar — shahar aholisida qon guruhlari chastotalarining tasodifiy tenglashuvi
+- Migratsiya — izolyatlarda noyob kasalliklar ko‘payishi
+- Genlar dreyfi — HbS va bezgak
+= Genlar dreyfi kichik populyatsiyalarda allel chastotalarini tasodifiy o‘zgartiradi.
+
+# Har bir gen uchun mutatsiyalar chastotasi taxminan qancha?
++ 10⁻⁵–10⁻⁶ gameta
+- 10⁻¹–10⁻² gameta
+- 10⁻¹²–10⁻¹⁵ gameta
+- 50 % gameta
+- 1–5 % gameta
+= Misol — yangi (de novo) axondroplaziya holatlari.
+
+# Inbriding (qarindosh nikohlar) populyatsiyaga qanday ta’sir qiladi?
++ Gomozigotalar ulushini oshiradi
+- Geterozigotalar ulushini oshiradi
+- Allellar chastotasini tenglashtiradi
+- Yangi allellarni hosil qiladi
+- Populyatsiyani kattalashtiradi
+= Izolyatlarda retsessiv kasalliklar ko‘payadi.
+
+# Populyatsion-statistik usul qo‘llaniladigan sohalarni ko‘rsating.
++ Irsiy kasalliklar va tashuvchilar tarqalishini aniqlash
++ Tibbiy-genetik xizmatni rejalashtirish
++ Neonatal skrining dasturlarini rejalashtirish
+- Bitta oilada shajara asosida irsiylanish tipini aniqlash
+- Kariotipdagi aberratsiyalarni ko‘rish
+- Egizaklar zigotaligini aniqlash
+= Fenilketonuriya, tug‘ma gipotireoz, mukovistsidoz uchun barcha chaqaloqlar tekshiriladi.
+
+// ===== Ko‘nikma: shajara =====
+# Shajara tahlili algoritmining to‘g‘ri ketma-ketligi qaysi?
++ Ma’lumot yig‘ish → shajarani chizish → tarqalishni tahlil qilish → irsiylanish tipini aniqlash → xavfni hisoblash
+- Xavfni hisoblash → ma’lumot yig‘ish → shajarani chizish → irsiylanish tipini aniqlash → tarqalishni tahlil qilish → legenda
+- Irsiylanish tipini aniqlash → shajarani chizish → ma’lumot yig‘ish → xavfni hisoblash
+- Shajarani chizish → xavfni hisoblash → ma’lumot yig‘ish → tarqalishni tahlil qilish
+- Ma’lumot yig‘ish → xavfni hisoblash → irsiylanish tipini aniqlash → shajarani chizish
+= Ma’lumot probanddan boshlab kamida 3 avlod bo‘yicha yig‘iladi.

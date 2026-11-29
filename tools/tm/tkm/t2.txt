@@ -1,0 +1,827 @@
+// TKM 2-mavzu: Eritmalar. Eritmalarning kolligativ xossalari. Titrimetrik tahlil asoslari
+
+// ===== Eritmalar va eruvchanlik =====
+# Eritma qanday sistema?
++ Tarkibi o‘zgaruvchan gomogen sistema
+- Tarkibi doimiy geterogen sistema
+- Faqat bir komponentli toza modda
+- Fazalar chegarasi aniq ko‘rinadigan aralashma
+- Faqat qattiq moddalar aralashmasi
+= Ikki yoki undan ortiq komponentdan iborat.
+
+# Eruvchanlik qanday ta’riflanadi?
++ Berilgan haroratda 100 g erituvchida eriy oladigan moddaning maksimal massasi
+- 1 l eritmadagi eritilgan moddaning mollar soni
+- 1 kg erituvchidagi osmotik faol zarrachalar soni
+- Eritma ustidagi erituvchi bug‘ bosimining pasayishi
+- Moddaning erish tezligi
+= Shu holatdagi eritma to‘yingan deyiladi.
+
+# Harorat oshganda gazlarning suyuqlikdagi eruvchanligi qanday o‘zgaradi?
++ Kamayadi
+- Ortadi
+- O‘zgarmaydi
+- Avval ortib, keyin kamayadi
+- Faqat bosim o‘zgarganda o‘zgaradi
+= Qattiq moddalarning ko‘pchiligida esa ortadi.
+
+# Genri qonuni nimani ifodalaydi?
++ Gaz eruvchanligi uning parsial bosimiga to‘g‘ri proporsional
+- Gaz eruvchanligi bosimga emas, faqat haroratga to‘g‘ri proporsional
+- Elektrolit eritmalarida gaz eruvchanligi ortadi
+- Bug‘ bosimining pasayishi mol ulushiga teng
+- Osmotik bosim konsentratsiyaga proporsional
+= C = k·p, o‘zgarmas haroratda.
+
+# Sechenov qonuniga ko‘ra elektrolit eritmalarida gazlarning eruvchanligi qanday?
++ Toza suvdagiga nisbatan kamayadi
+- Toza suvdagiga nisbatan ortadi
+- Toza suvdagi bilan teng bo‘ladi
+- Faqat kislorod uchun ortadi
+- Haroratga bog‘liq bo‘lmay qoladi
+= Shuning uchun plazmada O₂ ning fizik erishi kam.
+
+# Kesson kasalligi qanday mexanizm bilan rivojlanadi?
++ Bosim keskin kamayib, qonda erigan azot pufakchalar holida ajraladi
+- Yuqori bosimda kislorod gemoglobindan ajralib qoladi
+- Chuqurlikda karbonat angidrid qonda to‘planadi
+- Sovuq suvda azot qonda ko‘proq eriydi va o‘pkani shikastlab, bronxlarni toraytiradi
+- Bosim oshganda eritrotsitlar gemolizga uchraydi
+= Gaz emboliyasi; davolash — barokamera.
+
+// ===== Suv va organizm suyuqliklari =====
+# Suvning qaysi xossalari uni yaxshi biologik erituvchi va termoregulyator qiladi?
++ Molekulaning kuchli qutbliligi
++ Vodorod bog‘lar hosil qilishi
++ Katta issiqlik sig‘imi
+- Molekulaning chiziqli shakli
+- Juda past dielektrik o‘tkazuvchanlik
+- Bug‘lanish issiqligining kichikligi
+= Molekula burchakli (≈ 104,5°), ε ≈ 80.
+
+# Hujayra ichi suyuqligi tana massasining qancha qismini tashkil etadi?
++ ≈ 40 %
+- ≈ 20 %
+- ≈ 5 %
+- ≈ 60 %
+- ≈ 15 %
+= Hujayradan tashqari suyuqlik ≈ 20 %.
+
+# Hujayradan tashqari suyuqlik qaysi qismlardan iborat?
++ To‘qimalararo suyuqlik (≈ 15 %)
++ Qon plazmasi (≈ 5 %)
+- Hujayra sitoplazmasi
+- Mitoxondriya matriksi
+= Jami tana massasining ≈ 20 %.
+
+# Qon plazmasi va hujayra ichidagi ion tarkibi farqini qaysi mexanizm saqlaydi?
++ Na⁺/K⁺-ATFaza
+- Karboangidraza
+- H⁺/K⁺-ATFaza
+- Akvaporin kanallari
+- Albuminning onkotik bosimi
+= Natriy tashqarida, kaliy ichkarida.
+
+# Hujayra ichida qaysi ionlar qon plazmasidagidan ko‘p?
++ K⁺
++ Mg²⁺
++ Organik fosfatlar
+- Na⁺
+- Cl⁻
+- Ionlangan Ca²⁺
+= K⁺ 140–150, Mg²⁺ ≈ 15 mmol/l.
+
+# Qon plazmasida qaysi ionlar hujayra ichidagidan ko‘p?
++ Na⁺
++ Cl⁻
++ HCO₃⁻
++ Ionlangan Ca²⁺
+- K⁺
+- Mg²⁺
+- Organik fosfatlar
+- Oqsil anionlari
+= Na⁺ 140, Cl⁻ 103, HCO₃⁻ 24 mmol/l.
+
+# Suv organizmga qaysi yo‘llar bilan kiradi?
++ Suyuqlik ichish
++ Ovqat tarkibidagi suv
++ Metabolik suv
+- Teri orqali bug‘lanish
+- Najas
+- Nafas bilan chiqarish
+= ≈ 1,5 + 0,7 + 0,3 l.
+
+# Suv organizmdan qaysi yo‘llar bilan chiqadi?
++ Siydik
++ Teri va nafas orqali bug‘lanish
++ Najas
+- Metabolik suv
+- Ovqat tarkibidagi suv
+- Ichilgan suyuqlik
+= Eng ko‘pi siydik bilan (≈ 1,5 l).
+
+# Degidratatsiya turi qaysi ko‘rsatkichga qarab aniqlanadi?
++ Plazma natriyiga
+- Plazma kaliyiga
+- Qondagi glyukozaga
+- Siydik pH iga
+- Gemoglobin miqdoriga
+= Izotonik, gipertonik va gipotonik turlar.
+
+# Gipertonik degidratatsiyaga xos belgilarni ko‘rsating.
++ Na⁺ > 145 mmol/l
++ Hujayralar suvsizlanadi
+- Na⁺ < 135 mmol/l
+- Hujayralar shishadi
+= Suv tuzdan ko‘proq yo‘qoladi: isitma, suv ichmaslik.
+
+// ===== Konsentratsiya =====
+# Massa ulushi qanday ifodalanadi?
++ Eritilgan modda massasining eritma massasiga nisbati
+- Eritilgan modda mollarining eritma hajmiga nisbati
+- Eritilgan modda mollarining erituvchi massasiga nisbati
+- Modda massasining eritma hajmiga (ml) nisbati
+- Bir komponent mollarining jami mollarga nisbati
+= Masalan, 0,9 % li NaCl.
+
+# Kriometriyada qaysi konsentratsiya ishlatiladi?
++ Molyal (mol/kg)
+- Molyar (mol/l)
+- Titr (g/ml)
+- Massa ulushi (%)
+- Normal (mol-ekv/l)
+= Haroratga bog‘liq emas, erituvchi massasiga nisbatan.
+
+# Titr nimani bildiradi?
++ 1 ml eritmadagi modda massasini (g/ml)
+- 1 l eritmadagi modda mollarini
+- 1 kg erituvchidagi modda mollarini
+- 100 g eritmadagi eritilgan modda grammlari sonini
+- Mol ulushini
+= T(HCl) = 0,003646 g/ml.
+
+# Sulfat kislota (H₂SO₄) uchun ekvivalent soni z nechaga teng?
++ 2
+- 1
+- 3
+- 4
+- 6
+= Almashinadigan H⁺ ionlari soni.
+
+# Al₂(SO₄)₃ uchun ekvivalent soni nechaga teng?
++ 6
+- 2
+- 3
+- 12
+- 1
+= Metall valentligi (3) × atomlar soni (2).
+
+# Ekvivalentning molyar massasi qanday topiladi?
++ Molyar massani ekvivalent soniga bo‘lib
+- Molyar massani ekvivalent soniga ko‘paytirib
+- Molyar massadan ekvivalent sonini ayirib
+- Massani hajmga bo‘lib
+- Molyar konsentratsiyani titrga bo‘lib
+= Mₑₖᵥ = M / z.
+
+# Normal konsentratsiya molyar konsentratsiya bilan qanday bog‘langan?
++ Molyar konsentratsiya ekvivalent soniga ko‘paytiriladi
+- Molyar konsentratsiya ekvivalent soniga bo‘linadi
+- Molyar konsentratsiyaga ekvivalent soni qo‘shib hisoblanadi
+- Ular har doim teng bo‘ladi
+- Molyar konsentratsiya kvadratga ko‘tariladi
+= 0,1 M H₂SO₄ = 0,2 n.
+
+# 36,5 % li HCl (ρ = 1,18 g/ml) ning molyar konsentratsiyasi qancha?
++ 11,8 mol/l
+- 1,18 mol/l
+- 36,5 mol/l
+- 3,65 mol/l
+- 118 mol/l
+= C = ω·ρ·10 / M = 36,5·1,18·10 / 36,5.
+
+# 40 % li glyukozadan 5 % li 200 ml eritma tayyorlash uchun necha ml konsentrat kerak?
++ 25 ml
+- 40 ml
+- 50 ml
+- 20 ml
+- 160 ml
+= V₁ = 5·200 / 40; so‘ng 200 ml gacha suv qo‘shiladi.
+
+# Suyultirish qoidasi qaysi formula bilan ifodalanadi?
++ Konsentratsiya va hajm ko‘paytmasi o‘zgarmaydi
+- Konsentratsiyalar ko‘paytmasi hajmlar ko‘paytmasiga teng
+- Konsentratsiyaning hajmga nisbati o‘zgarmaydi
+- Konsentratsiya va hajm yig‘indisi o‘zgarmaydi
+- Hajm o‘zgarmaydi, faqat konsentratsiya kamayadi
+= Eritilgan modda miqdori o‘zgarmaydi.
+
+# 0,9 % li NaCl eritmasining osmolyarligi qancha?
++ 308 mosmol/l
+- 154 mosmol/l
+- 278 mosmol/l
+- 1000 mosmol/l
+- 2220 mosmol/l
+= Na⁺ va Cl⁻ — 154 mmol/l dan.
+
+# 5 % li glyukoza eritmasining osmolyarligi qancha?
++ 278 mosmol/l
+- 308 mosmol/l
+- 2220 mosmol/l
+- 154 mosmol/l
+- 1000 mosmol/l
+= Glyukoza dissotsilanmaydi.
+
+# Ringer-laktat tarkibidagi ionlarni ko‘rsating.
++ Na⁺
++ K⁺
++ Ca²⁺
++ Laktat
+- Glyukoza
+- HCO₃⁻ (0,5 mmol/ml)
+- Mg²⁺
+- Fosfat
+= Osmolyarligi ≈ 273 mosmol/l.
+
+# Konsentrlangan KCl eritmasini yuborishda qaysi qoidalarga amal qilinadi?
++ Albatta suyultiriladi
++ Sekin, soatiga 10–20 mmol K⁺ dan oshmagan tezlikda yuboriladi
+- Vena ichiga bolyus bilan tez yuboriladi
+- Faqat mushak ichiga suyultirilmay yuboriladi
+= Bolyus yurak to‘xtashiga olib keladi.
+
+// ===== Kolligativ xossalar =====
+# Kolligativ xossalar nimaga bog‘liq?
++ Faqat zarrachalar soniga
+- Faqat zarrachalar tabiatiga
+- Faqat erituvchi rangiga
+- Eritilgan moddaning molyar massasiga
+- Zarrachalar zaryadining ishorasiga
+= Moddaning kimyoviy tabiatiga bog‘liq emas.
+
+# Kolligativ xossalarni ko‘rsating.
++ Erituvchi bug‘ bosimining pasayishi
++ Muzlash haroratining pasayishi
++ Qaynash haroratining ko‘tarilishi
++ Osmotik bosim
+- Eritmaning rangi
+- Elektr o‘tkazuvchanlikning yo‘nalishi
+- Optik faollik
+- Eritmaning hidi
+= Hammasi zarrachalar soniga bog‘liq.
+
+# Raulning 1-qonuni nimani ifodalaydi?
++ Bug‘ bosimining nisbiy pasayishi eritilgan moddaning mol ulushiga teng
+- Muzlash harorati pasayishi eritmaning molyal konsentratsiyasiga proporsional
+- Osmotik bosim molyar konsentratsiyaga proporsional
+- Gaz eruvchanligi parsial bosimga proporsional
+- Optik zichlik konsentratsiyaga proporsional
+= (p₀ − p) / p₀ = χ.
+
+# Raulning 2-qonuni qaysi usullar asosida yotadi?
++ Kriometriya
++ Ebuliometriya
+- Konduktometriya
+- Fotometriya
+= ΔT = K·Cₘ va ΔT = E·Cₘ.
+
+# Suv uchun krioskopik doimiy nechaga teng?
++ 1,86 K·kg/mol
+- 0,52 K·kg/mol
+- 8,314 K·kg/mol
+- 22,4 K·kg/mol
+- 0,56 K·kg/mol
+= Ebulioskopik doimiy 0,52.
+
+# Izotonik koeffitsient formulasi qanday?
++ i = 1 + α(ν − 1)
+- i = α(ν + 1)
+- i = 1 − αν
+- i = ν / α
+- i = α + ν
+= α — dissotsilanish darajasi, ν — ionlar soni.
+
+# NaCl va CaCl₂ uchun izotonik koeffitsient taxminan qancha?
++ NaCl ≈ 2, CaCl₂ ≈ 3
+- NaCl ≈ 1, CaCl₂ ≈ 2
+- NaCl ≈ 3, CaCl₂ ≈ 2
+- Ikkalasi ham 1
+- NaCl ≈ 2, CaCl₂ ≈ 4
+= Hosil bo‘ladigan ionlar soniga ko‘ra.
+
+# Qon plazmasi qaysi haroratda muzlaydi?
++ −0,56 °C
+- −1,86 °C
+- 0 °C
+- −0,052 °C
+- −5,6 °C
+= Osmolyallik ≈ 0,56 / 1,86 ≈ 0,3 mol/kg.
+
+// ===== Osmos =====
+# Osmos nima?
++ Erituvchining yarim o‘tkazgich membrana orqali suyultirilgan eritmadan konsentrlangan eritmaga o‘tishi
+- Eritilgan moddaning yarim o‘tkazgich membrana orqali konsentrlangan eritmadan suyultirilgan eritmaga o‘tishi
+- Zarrachalarning ATF sarflab konsentratsiya gradientiga qarshi o‘tishi
+- Erituvchining qizdirilganda bug‘lanishi
+- Gazning suyuqlikda erishi
+= Bir tomonlama diffuziya.
+
+# Vant-Goff qonuni formulasi qanday?
++ π = i·C·R·T
+- π = C·R / T
+- π = i·m·T
+- π = K·Cₘ
+- π = R·T / C
+= C — mol/l, T — kelvin.
+
+# Qon plazmasining osmotik bosimi 37 °C da qancha?
++ 740–780 kPa
+- 3,5–4 kPa
+- 101,3 kPa
+- 7,4–7,8 kPa
+- 7400–7800 kPa
+= 7,3–7,7 atm.
+
+# Onkotik bosim nima?
++ Plazma oqsillari hosil qiladigan osmotik bosim qismi
+- Plazmadagi natriy hosil qiladigan bosim
+- Kapillyar devoriga qonning yurak qisqarishidan hosil bo‘lgan gidrostatik bosimi
+- To‘qima suyuqligining umumiy bosimi
+- Eritrotsitlar ichidagi bosim
+= ≈ 3,5–4 kPa, suvni tomirda ushlaydi.
+
+# Izotonik eritmalarni ko‘rsating.
++ 0,9 % NaCl
++ 5 % glyukoza
++ Ringer eritmasi
+- 10 % NaCl
+- 0,3 % NaCl
+- 40 % glyukoza
+= Eritrotsitlar o‘zgarmaydi.
+
+# Gipotonik eritmada eritrotsitlar bilan nima sodir bo‘ladi?
++ Suv kirib, shishadi va yoriladi
+- Suv chiqib, burishadi
+- O‘zgarmaydi
+- Faqat rangi o‘zgaradi
+- Bir-biriga yopishib cho‘kadi
+= Gemoliz.
+
+# Gipertonik eritmada eritrotsitlarda qanday hodisa kuzatiladi?
++ Plazmoliz
+- Gemoliz
+- Agglyutinatsiya
+- Fagotsitoz
+- Mitoz
+= Krenatsiya — hujayra burishadi.
+
+# Gipertonik eritmalarni ko‘rsating.
++ 10 % NaCl
++ 40 % glyukoza
++ 25 % MgSO₄
+- Distillangan suv
+- 0,9 % NaCl
+- 0,3 % NaCl
+= Plazmadan yuqori osmotik bosim.
+
+# Gipertonik eritmalarning tibbiyotda qo‘llanishini ko‘rsating.
++ Yiringli yarani tozalash
++ Surgi ta’siri
++ Miya shishini kamaytirish
+- Gemolizni chaqirib qonni suyultirish
+- Degidratatsiyada asosiy quyiladigan suyuqlik sifatida
+- Eritrotsitlarni shishirish
+= 10 % NaCl, 25 % MgSO₄, mannit.
+
+# Osmolyarlik va osmolyallikning farqi nimada?
++ Biri 1 l eritmaga, ikkinchisi 1 kg erituvchiga nisbatan
+- Biri ionlarni, ikkinchisi faqat oqsillarni hisobga oladi
+- Biri haroratga, ikkinchisi bosimga bog‘liq
+- Biri kPa da, ikkinchisi °C da ifodalanadi
+- Hech qanday farqi yo‘q
+= Suyultirilgan suyuqliklarda deyarli teng.
+
+# Plazma osmolyalligining me’yori qancha?
++ 285–295 mosmol/kg
+- 135–145 mosmol/kg
+- 740–780 mosmol/kg
+- 28–30 mosmol/kg
+- 1000–1200 mosmol/kg
+= Osm = 2·[Na⁺] + [glyukoza] + [mochevina].
+
+# Plazma osmolyalligini taxminiy hisoblash formulasiga qaysilar kiradi?
++ 2·[Na⁺]
++ Glyukoza konsentratsiyasi
++ Mochevina
+- 2·[K⁺]
+- Albumin
+- Gemoglobin
+= Hammasi mmol/l da.
+
+# Toniklik nima?
++ Membranadan o‘tmaydigan zarrachalar hosil qilgan samarali osmolyallik
+- Eritmadagi barcha osmotik faol zarrachalarning (o‘tadigan va o‘tmaydigan) umumiy soni
+- Faqat oqsillar hosil qilgan bosim
+- Eritmaning muzlash harorati
+- Mushak qisqarish kuchi
+= Hujayra hajmini belgilaydi.
+
+# Qaysi moddalar toniklikka hissa qo‘shmaydi?
++ Mochevina
++ Etanol
+- Natriy xlorid
+- Mannit
+= Membranadan erkin o‘tadi va tez tenglashadi.
+
+# 5 % li glyukoza organizmda qanday ta’sir qiladi?
++ Glyukoza hujayraga kirib ishlatilgani uchun amalda erkin suv kabi
+- Gipertonik eritma kabi hujayralarni burishtiradi
+- Doimo izotonik eritma kabi tomir ichida qolib, qon hajmini uzoq ushlab turadi
+- Onkotik bosimni keskin oshiradi
+- Plazmada to‘planib, osmolyallikni oshiradi
+= Probirkada izotonik.
+
+# Starling kuchlariga ko‘ra kapillyarning venoz uchida nima sodir bo‘ladi?
++ Onkotik bosim ustun kelib, suv qonga qaytadi
+- Gidrostatik bosim ustun kelib, suv to‘qimaga chiqadi
+- Suv harakati to‘xtaydi
+- Oqsillar to‘qimaga chiqadi
+- Eritrotsitlar gemolizga uchraydi
+= Arterial uchida suv to‘qimaga chiqadi.
+
+# Albumin qaysi darajadan kamayganda shish rivojlanadi?
++ 20–25 g/l dan
+- 50 g/l dan
+- 40 g/l dan
+- 5 g/l dan
+- 80 g/l dan
+= Onkotik bosim pasayadi.
+
+# Gemodializda qondan qaysi moddalar chiqariladi?
++ Mochevina
++ Kreatinin
++ Ortiqcha kaliy ionlari
+- Oqsillar
+- Qon hujayralari
+- Albumin
+= Konsentratsiya gradienti bo‘yicha.
+
+# Gemodializda ortiqcha suv qanday chiqariladi?
++ Ultrafiltratsiya bilan
+- Osmos teskari yo‘nalishda borishi bilan
+- Elektroforez bilan
+- Faqat siydik bilan
+- Bug‘latish bilan
+= Membranaga bosim beriladi.
+
+// ===== Titrimetrik tahlil =====
+# Titrimetrik tahlil nimaga asoslangan?
++ Reaksiyaga sarflangan aniq konsentratsiyali reaktiv hajmini o‘lchashga
+- Cho‘kma massasini tarozida tortishga
+- Rangli birikma eritmasi rangining jadalligini fotometr bilan o‘lchashga
+- Eritma muzlash haroratini o‘lchashga
+- Alanga rangini kuzatishga
+= Hajmiy tahlil ham deyiladi.
+
+# Ekvivalent nuqta nima?
++ Reaktiv aniqlanadigan modda bilan ekvivalent miqdorda reaksiyaga kirishgan payt
+- Indikator rangi birinchi marta o‘zgargan, lekin reaksiya hali tugamagan har qanday payt
+- Byuretkadagi eritma tugagan payt
+- Eritma qaynay boshlagan payt
+- Reaktiv qo‘shila boshlagan payt
+= Amalda kuzatilgani — titrlashning oxirgi nuqtasi.
+
+# Titrimetrik hisob qaysi qonunga asoslanadi?
++ Ekvivalentlar qonuni
+- Vant-Goff qonuni
+- Genri qonuni
+- Raul qonuni
+- Gess qonuni
+= Cₙ₁·V₁ = Cₙ₂·V₂.
+
+@ t02_byuretka
+# Rasmda ishchi eritma qaysi idishdan qo‘shilmoqda?
++ Byuretkadan
+- Mor pipetkasidan
+- O‘lchov kolbasidan
+- Konussimon kolbadan
+- O‘lchov silindridan
+= Byuretka shtativga mahkamlangan.
+
+@ t02_byuretka
+# Rasmdagi idishlar va ularning vazifasini moslang: qaysilari to‘g‘ri?
++ Byuretka — titrantni tomchilab qo‘shish
++ Konussimon kolba — titrlanayotgan eritma
+- Byuretka — eritmani gorelkada isitish va bug‘latish
+- Konussimon kolba — titrantni saqlash
+= Kolba doimiy aylantiriladi.
+
+# Byuretkadan hajm qanday o‘qiladi?
++ Meniskning pastki qismi bo‘yicha, ko‘z menisk sathida
+- Meniskning yuqori qismi bo‘yicha, yuqoridan qarab
+- Byuretka jo‘mragi sathi bo‘yicha
+- Kolbadagi eritma sathi bo‘yicha
+- Ko‘z bilan taxminan, menisksiz
+= 0,05 ml aniqlikda.
+
+# Boshlang‘ich standart moddalarga qo‘yiladigan talablarni ko‘rsating.
++ Toza
++ Barqaror
++ Tarkibi formulasiga aniq mos
+- Havodan CO₂ yutadigan
+- Gigroskopik va namni o‘ziga tortadigan
+- Uchuvchan
+= Aniq tortimdan ishchi eritma konsentratsiyasi topiladi.
+
+# HCl ning ishchi eritmasini standartlash uchun qaysi modda ishlatiladi?
++ Bura (Na₂B₄O₇·10H₂O)
+- Oksalat kislota
+- Natriy xlorid
+- Kaliy permanganat
+- Trilon B
+= NaOH uchun esa oksalat kislota.
+
+# Titrimetrik usullar va ishchi eritmalarni moslang: qaysilari to‘g‘ri?
++ Neytrallash — HCl, NaOH
++ Kompleksonometriya — trilon B
++ Argentometriya — AgNO₃
+- Permanganatometriya — trilon B
+- Argentometriya — NaOH
+- Neytrallash — AgNO₃
+= Oksidimetriyada KMnO₄, I₂, Na₂S₂O₃.
+
+# Oksidimetriyaga qaysi usullar kiradi?
++ Permanganatometriya
++ Yodometriya
+- Argentometriya
+- Alkalimetriya
+= Oksidlanish-qaytarilish reaksiyalariga asoslangan.
+
+// ===== Neytrallash usuli =====
+# Alkalimetriya nima?
++ Kislotalarni ishqorning ishchi eritmasi bilan aniqlash
+- Asoslarni kislotaning ishchi eritmasi bilan aniqlash
+- Metall ionlarini trilon B bilan aniqlash
+- Xloridlarni kumush nitrat bilan aniqlash
+- Qaytaruvchilarni permanganat bilan aniqlash
+= Ishchi eritma — NaOH, KOH.
+
+# Titrlash sakrashi nima?
++ Ekvivalent nuqta yaqinida pH ning keskin o‘zgarishi
+- Indikatorning rangsizlanishi
+- Ekvivalent nuqta yaqinida titrant sarfining keskin ortib ketishi
+- Cho‘kma hosil bo‘lishi
+- Eritmaning qizib ketishi
+= Titrlash egri chizig‘ida ko‘rinadi.
+
+@ t02_egri
+# Rasmga ko‘ra 0,1 M HCl ni 0,1 M NaOH bilan titrlashda sakrash qaysi oraliqda?
++ pH 4,3 dan 9,7 gacha
+- pH 1 dan 4 gacha
+- pH 8,2 dan 10 gacha
+- pH 10 dan 12,5 gacha
+- pH 3,1 dan 4,4 gacha
+= Ekvivalent nuqtada pH = 7.
+
+@ t02_egri
+# Rasmga ko‘ra ekvivalent nuqtaga qancha NaOH hajmi to‘g‘ri keladi?
++ 20 ml
+- 10 ml
+- 40 ml
+- 15 ml
+- 30 ml
+= 20 ml 0,1 M HCl titrlangan.
+
+@ t02_egri
+# Rasmga ko‘ra bu titrlash uchun qaysi indikatorlar yaroqli?
++ Fenolftalein
++ Metil qizil
+- Lakmus qog‘ozi bilan sezgichsiz baholash
+- Hech qanday indikatorsiz rang bo‘yicha
+= Kuchli kislota + kuchli asosda metiloranj ham yaroqli.
+
+# Kuchsiz kislotani kuchli asos bilan titrlashda qaysi indikator tanlanadi?
++ Fenolftalein
+- Metiloranj
+- Dimetilaminoazobenzol
+- Metil qizil
+- Indikator tanlab bo‘lmaydi
+= Ekvivalent nuqta pH ≈ 8,7.
+
+# Kuchsiz asosni kuchli kislota bilan titrlashda qaysi indikatorlar tanlanadi?
++ Metiloranj
++ Metil qizil
+- Fenolftalein
+- Lakmus
+= Ekvivalent nuqta pH ≈ 5,3.
+
+# Kuchsiz kislotani kuchsiz asos bilan titrlash nima uchun qiyin?
++ Titrlash sakrashi deyarli yo‘q
+- Ekvivalent nuqta pH 1 da bo‘ladi
+- Indikatorlar bunday eritmada eriydi
+- Reaksiya umuman bormaydi
+- Cho‘kma hosil bo‘ladi
+= Aniq titrlab bo‘lmaydi.
+
+// ===== Titrlash usullari =====
+# Teskari (qoldiqni) titrlash qachon ishlatiladi?
++ Reaksiya sekin borganda
++ Modda uchuvchan bo‘lganda
+- Reaksiya tez va to‘liq borganda
+- Ishchi eritma juda arzon bo‘lganda
+= Masalan, NH₃, CaCO₃.
+
+# O‘rinbosarni titrlashga misol qaysi?
++ Yodometriyada ajralgan I₂ ni titrlash
+- HCl ni NaOH bilan to‘g‘ridan-to‘g‘ri titrlash
+- NH₃ ga ortiqcha kislota qo‘shib qoldiqni titrlash
+- NaCl ni AgNO₃ bilan titrlash
+- Ca²⁺ ni trilon B bilan titrlash
+= Ekvivalent miqdorda hosil bo‘lgan modda titrlanadi.
+
+# NaOH ishchi eritmasini aniq tortim bilan tayyorlab bo‘lmasligining sababi nima?
++ Havodan CO₂ yutadi
+- Suvda erimaydi
+- Rangli bo‘lgani uchun
+- Juda kuchsiz asos bo‘lgani uchun
+- Uchuvchan bo‘lgani uchun
+= Konsentratsiyasi oksalat kislota bo‘yicha aniqlanadi.
+
+# Tasodifiy xatoni kamaytirish uchun nima qilinadi?
++ Kamida 3 marta titrlab, o‘rtachasi olinadi
+- Idishlar kalibrlanadi
+- Natija hisobga olinmaydi
+- Faqat bitta titrlash bajariladi
+- Indikator almashtiriladi
+= Takroriy o‘lchashlarda tarqoqlik beradi.
+
+# Sistematik xato sabablarini ko‘rsating.
++ Noto‘g‘ri kalibrlangan idish
++ Noto‘g‘ri tanlangan indikator
+- Eritmaning to‘kilishi
+- Hajmning noto‘g‘ri yozilishi
+= Natijani doimo bir tomonga siljitadi.
+
+// ===== Indikatorlar =====
+# Kislota-asosli indikatorlar nima?
++ pH ga qarab rangini o‘zgartiradigan kuchsiz organik kislota yoki asoslar
+- Kuchli anorganik kislotalar
+- Rangsiz neytral tuzlar
+- pH ga bog‘liq bo‘lmagan bo‘yoqlar
+- pH ga bog‘liq bo‘lmagan, metallar bilan rangli kompleks hosil qiluvchi moddalar
+= HInd ⇄ H⁺ + Ind⁻.
+
+# Indikator rangi taxminan qaysi pH oralig‘ida o‘zgaradi?
++ pK(Ind) ± 1
+- pK(Ind) ± 5
+- Faqat pH = 7 da
+- pK(Ind) ± 0,01
+- pH 0–14 oralig‘ida bir tekis
+= Rang to‘liq o‘zgaradigan pH — titrlash ko‘rsatkichi.
+
+# Indikatorlarning rang o‘zgarish oraliqlarini moslang: qaysilari to‘g‘ri?
++ Metiloranj — 3,1–4,4
++ Fenolftalein — 8,2–10,0
++ Lakmus — 5,0–8,0
+- Metiloranj — 8,2–10,0
+- Fenolftalein — 3,1–4,4
+- Metil qizil — 8,2–10,0
+= Metil qizil — 4,4–6,2.
+
+# Fenolftaleinning ishqoriy muhitdagi rangi qanday?
++ Qip-qizil (malina rang)
+- Rangsiz
+- Sariq
+- Ko‘k
+- Qizil-to‘q sariq
+= Kislotali muhitda rangsiz.
+
+# Universal indikator nima?
++ pH 1–14 da rangini bosqichma-bosqich o‘zgartiradigan indikatorlar aralashmasi
+- Faqat kuchli kislotalarni aniqlaydigan va pH 1–3 da rang o‘zgartiradigan bitta indikator
+- Rangsiz neytral eritma
+- Metallarni aniqlaydigan kompleks birikma
+- Faqat pH 7 da rang beradigan modda
+= Indikator qog‘ozi siydik pH ini aniqlashda ishlatiladi.
+
+// ===== Me’da shirasi kislotaliligi =====
+# Me’da shirasi kislotaliligi qaysi usul bilan aniqlanadi?
++ NaOH bilan ikki indikator ishtirokida titrlash (Mixaelis usuli)
+- HCl bilan bitta indikator ishtirokida titrlash
+- AgNO₃ bilan cho‘ktirish
+- Trilon B bilan kompleksonometrik titrlash
+- Kaliy permanganat bilan oksidimetrik titrlash, eritma rangsizlanguncha
+= Avval erkin HCl, keyin umumiy kislotalilik.
+
+# Erkin HCl ni titrlashda qaysi indikator ishlatiladi?
++ Dimetilaminoazobenzol
+- Fenolftalein
+- Lakmus
+- Metil qizil
+- Universal indikator
+= Qizil rang to‘q sariqqa o‘tadi.
+
+# Umumiy kislotalilikka nimalar kiradi?
++ Erkin HCl
++ Oqsillar bilan bog‘langan HCl
++ Kislotali fosfatlar va organik kislotalar
+- Gidrokarbonatlar
+- Ammiak
+- Natriy xlorid
+= Fenolftalein bilan aniqlanadi.
+
+# Bog‘langan kislotalilik qanday hisoblanadi?
++ Umumiy kislotalilikdan erkin HCl ayiriladi
+- Erkin HCl ga umumiy kislotalilik qo‘shiladi
+- Umumiy kislotalilik ikkiga bo‘linadi
+- Erkin HCl 20 ga ko‘paytiriladi
+- Faqat fenolftalein bilan alohida titrlanadi
+= Me’yori 10–20 t.b.
+
+# 5 ml me’da shirasi olinganda kislotalilik qanday hisoblanadi?
++ Sarflangan NaOH hajmi 20 ga ko‘paytiriladi
+- Sarflangan NaOH hajmi 5 ga ko‘paytiriladi
+- Sarflangan NaOH hajmi 20 ga bo‘linadi
+- Sarflangan NaOH hajmi 100 ga ko‘paytiriladi
+- Sarflangan hajm o‘zgarishsiz yoziladi
+= 100 ml ga qayta hisoblanadi.
+
+# Me’da shirasi kislotaliligining me’yorlarini moslang: qaysilari to‘g‘ri?
++ Umumiy kislotalilik — 40–60 t.b.
++ Erkin HCl — 20–40 t.b.
++ Bog‘langan HCl — 10–20 t.b.
+- Umumiy kislotalilik — 10–20 t.b.
+- Erkin HCl — 60–80 t.b.
+- Bog‘langan HCl — 40–60 t.b.
+= Titrlash birligi son jihatdan mmol/l ga teng.
+
+# Axlorgidriya qaysi kasalliklarda uchraydi?
++ Autoimmun atrofik gastrit
++ B₁₂-tanqisligi kamqonligi
+- Zollinger–Ellison sindromi
+- O‘n ikki barmoqli ichak yarasi
+= Erkin HCl yo‘q.
+
+# Giperatsid holat qaysi kasalliklarda kuzatiladi?
++ O‘n ikki barmoqli ichak yarasi
++ Zollinger–Ellison sindromi
+- Me’da saratoni
+- Autoimmun atrofik gastrit
+= Umumiy kislotalilik > 60 t.b.
+
+# Me’da tana qismida nahorga pH qancha?
++ 1,5–2,0
+- 7,35–7,45
+- 4,0–5,0
+- 6,5–8,5
+- 8,2–10,0
+= Intragastral pH-metriya bilan o‘lchanadi.
+
+# HCl me’daning qaysi hujayralarida hosil bo‘ladi?
++ Obkladka (parietal) hujayralarida
+- Bosh hujayralarda
+- Qo‘shimcha (shilliq) hujayralarda
+- G-hujayralarda
+- Enterokromaffin hujayralarda
+= Me’da tubi bezlarida.
+
+# Parietal hujayrada HCl hosil bo‘lishida qaysi omillar qatnashadi?
++ Karboangidraza
++ H⁺/K⁺-ATFaza
++ Cl⁻ kanallari
+- Na⁺/K⁺-ATFaza H⁺ ni bo‘shliqqa chiqarishi
+- Pepsinogen
+- Gastrin retseptorlarisiz to‘g‘ridan-to‘g‘ri diffuziya
+= HCO₃⁻ qonga chiqadi.
+
+# Ovqatdan keyingi "ishqoriy to‘lqin"ning sababi nima?
++ Parietal hujayralardan HCO₃⁻ qonga chiqadi
+- Me’dada HCl to‘liq neytrallanadi
+- Ovqatdagi ishqorlar qonga so‘riladi
+- Buyrak H⁺ ni ushlab qoladi
+- O‘pka CO₂ ni ushlab qoladi
+= Qon va siydik biroz ishqoriylashadi.
+
+# Proton nasosi ingibitorlari qanday ta’sir qiladi?
++ H⁺/K⁺-ATFazani qaytmas bloklaydi
+- Tayyor kislotani neytrallash reaksiyasi bilan bog‘laydi
+- Karboangidrazani faollashtiradi
+- Pepsinni parchalaydi
+- Na⁺/K⁺-ATFazani bloklaydi
+= Omeprazol va boshqalar.
+
+# Antatsidlarni ko‘rsating.
++ Alyuminiy gidroksid
++ Magniy gidroksid
+- Omeprazol
+- HCl
+= Neytrallash reaksiyasi bilan kislotani bog‘laydi.
+
+// ===== Ko‘nikmalar =====
+# Byuretka titrlashdan oldin qanday tayyorlanadi?
++ Distillangan suv, so‘ng ishchi eritma bilan 2 marta chayiladi
+- Faqat spirt bilan chayiladi
+- Quritish shkafida qizdiriladi
+- Aniqlanadigan eritma bilan chayilib, so‘ng quritish shkafida qizdiriladi
+- Chayilmaydi
+= Uchidagi havo pufakchasi chiqariladi.

@@ -1,0 +1,829 @@
+// BKM 26-mavzu: Toksik moddalarning jigarda zararsizlantirilishi
+
+// ===== Umumiy tamoyillar =====
+# Ksenobiotiklar nima?
++ Organizm uchun begona moddalar
+- Organizmda sintezlanadigan gormonlar
+- Faqat oziq moddalar (oqsil, yog‘, uglevod)
+- Faqat vitaminlar
+- Hujayra ichidagi fermentlar va ularning kofermentlari
+= Dorilar, zaharlar, pestitsidlar.
+
+# Nima uchun lipofil ksenobiotiklar organizmda to‘planadi?
++ Buyrak kanalchalarida qayta so‘riladi
++ Membranalar va yog‘ to‘qimasida to‘planadi
+- Ular suvda yaxshi eriydi
+- Ular buyrakda filtrlanmaydi va siydik bilan darhol chiqadi
+= Biotransformatsiya kerak.
+
+# Biotransformatsiyaning asosiy maqsadi nima?
++ Moddalarni gidrofil birikmalarga aylantirib chiqarish
+- Moddalarni lipofil qilib yog‘ to‘qimasida saqlash
+- Moddalardan energiya olish
+- Moddalarni oqsillarga aylantirish
+- Moddalarni yog‘ kislotalarga aylantirib, membranaga qo‘shish
+= Siydik yoki o‘t bilan.
+
+@ p277_52
+# Rasmga ko‘ra biotransformatsiya fazalari va mazmuni bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ I faza — funksionalizatsiya (mikrosomal oksidlanish)
++ II faza — konyugatsiya
+- I faza — konyugatsiya
+- II faza — sitoxrom P450 bilan oksidlanish
+= III faza — tashuvchilar orqali chiqarish.
+
+@ p277_52
+# Rasmga ko‘ra sitoxrom P450 ga elektron beruvchi ferment qaysi?
++ NADPH-sitoxrom P450-reduktaza
+- Glutation-S-transferaza
+- UDF-glukuroniltransferaza
+- Alkogoldegidrogenaza
+- Katalaza
+= FAD, FMN tutadi.
+
+@ p277_52
+# Rasmga ko‘ra II fazada biriktiriladigan guruhlarni ko‘rsating.
++ Glukuronid
++ Sulfat
++ Glutation
+- Gidroksil (P450 orqali)
+- Amin guruhining ajralishi
+- Karboksil guruhining ajralishi
+= Atsetil, metil, glitsin ham.
+
+@ p277_52
+# Rasmga ko‘ra I faza ba’zan qanday salbiy oqibatga olib keladi?
++ Reaktiv oraliq mahsulot hosil bo‘lib toksiklik
+- Moddaning to‘liq yo‘qolishi
+- ATF ko‘p hosil bo‘lishi
+- Moddaning yog‘ to‘qimasida to‘planib, organizmdan umuman chiqmay qolishi
+- Siydik bilan tez chiqishi
+= NAPQI, epoksidlar.
+
+# I faza reaksiyalari turlarini ko‘rsating.
++ Oksidlanish
++ Qaytarilish
++ Gidroliz
+- Glukuronidlanish
+- Sulfatlanish
+- Atsetillanish
+= Qutbli guruhlar kiritiladi.
+
+# III faza nima?
++ Konyugatlarning tashuvchilar orqali hujayradan chiqarilishi
+- Moddaning P450 bilan oksidlanishi
+- Glutation bilan konyugatsiya
+- Moddaning buyrakda qayta so‘rilishi
+- Moddaning ichakda qayta so‘rilib, darvoza vena orqali jigarga qaytishi (enterogepatik aylanish)
+= P-glikoprotein, MRP.
+
+# Jigardan tashqari zararsizlantirish boradigan a’zolarni ko‘rsating.
++ Ichak
++ Buyrak
++ O‘pka
+- Suyak
+- Tish emali
+- Ko‘z gavhari
+= Teri ham.
+
+// ===== Mikrosomal oksidlanish =====
+# Mikrosomalar nima?
++ Silliq endoplazmatik retikulum fragmentlari
+- Mitoxondriya bo‘laklari
+- Lizosomalar
+- Ribosomalar
+- Yadro qobig‘i va yadrocha bo‘laklaridan iborat ribonukleoprotein zarrachalar
+= Gomogenatdan ajratiladi.
+
+# Monooksigenaza reaksiyasida kislorod atomlari qayerga o‘tadi?
++ Biri substratga, biri suvga
+- Ikkalasi ham substratga
+- Ikkalasi ham suvga
+- Biri CO₂ ga, biri suvga
+- Biri NADPH ga, biri substratga
+= Aralash funksiyali oksidaza.
+
+# Mikrosomal oksidlanish reaksiyasida ishtirok etuvchi moddalarni ko‘rsating.
++ O₂
++ NADPH
+- ATF
+- NAD⁺
+= RH + O₂ + NADPH + H⁺ → ROH + H₂O + NADP⁺.
+
+# NADPH-sitoxrom P450-reduktazaning kofermentlarini ko‘rsating.
++ FAD
++ FMN
+- NAD⁺
+- Piridoksalfosfat
+= Flavoprotein.
+
+# Sitoxrom P450 ga ikkinchi elektronni qaysi oqsil ham berishi mumkin?
++ Sitoxrom b5
+- Sitoxrom c
+- Sitoxrom a₃
+- Ferritin
+- Gemoglobin
+= NADH-sitoxrom b5-reduktaza orqali.
+
+# “P450” nomi nimani anglatadi?
++ Qaytarilgan shakli CO bilan 450 nm da yutilish beradi
+- 450 aminokislotadan iborat
+- 450 ta izoshakli bor
+- 450 °C da denaturatsiyalanadi
+- Molekulyar massasi 450 kDa bo‘lgan va 450 ta gemdan iborat oqsil
+= Spektral xossa.
+
+# Sitoxrom P450 siklida substrat qaysi shakldagi temirga bog‘lanadi?
++ Fe³⁺
+- Fe²⁺
+- Fe⁴⁺ (faqat)
+- Fe⁰
+- Cu²⁺
+= So‘ng birinchi elektron keladi.
+
+# Odamda nechta P450 geni bor?
++ 57
+- 5
+- 500
+- 2
+- 20 000
+= CYP1, 2, 3 — ksenobiotiklar.
+
+# P450 izoshakli va xususiyati bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ CYP3A4 — dorilarning ≈ 50 % i
++ CYP2D6 — dorilarning ≈ 25 % i
++ CYP2E1 — etanol, paratsetamol, organik erituvchilar
+- CYP3A4 — faqat etanol
+- CYP2D6 — steroid gormonlar sintezi
+- CYP2E1 — dorilarning ≈ 50 % i
+= CYP2C9, 2C19, 1A2 ham.
+
+# Endogen moddalar sintezida ishtirok etuvchi P450 lar vazifalarini ko‘rsating.
++ Steroid gormonlar sintezi
++ O‘t kislotalari sintezi
++ D vitamini gidroksillanishi
+- Glikogen sintezi
+- Oqsil sintezi
+- DNK replikatsiyasi
+= Eykozanoidlar ham.
+
+# Mikrosomal oksidlanish reaksiya turlarini ko‘rsating.
++ Gidroksillanish
++ Epoksidlanish
++ Dealkillanish
+- Glukuronidlanish
+- Atsetillanish
+- Metillanish
+= Degalogenlanish ham.
+
+# “Letal sintez” nima?
++ P450 ta’sirida moddaning zaharliroq birikmaga aylanishi
+- Hujayrada oqsil sintezining to‘xtashi
+- Zaharning siydik bilan chiqishi
+- Moddaning glutation bilan konyugatsiyasi
+- Induktorlar ta’sirida organizmda yangi P450 fermentlarining ko‘plab sintezlanishi
+= Toksik faollashuv.
+
+# Modda va P450 ta’sirida hosil bo‘ladigan toksik mahsulot bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Paratsetamol — NAPQI
++ CCl₄ — triklormetil radikali
++ Metanol — formaldegid, chumoli kislota
+- Paratsetamol — formaldegid
+- CCl₄ — NAPQI
+- Metanol — oksalat
+= Etilenglikol — oksalat.
+
+# Metanol bilan zaharlanish oqibatlarini ko‘rsating.
++ Ko‘rlik
++ Atsidoz
+- Gipoglikemiya
+- Giperkaliemiya
+= Chumoli kislota.
+
+# Etilenglikol bilan zaharlanishda qaysi a’zo shikastlanadi?
++ Buyrak
+- Ko‘z
+- Teri
+- Suyak
+- Tish
+= Oksalat kristallari.
+
+# Mikrosomal oksidlanishning mitoxondrial oksidlanishdan farqlarini ko‘rsating.
++ ATF hosil qilmaydi
++ Substrat spetsifikligi past
++ Induksiyalanadi
+- ATF ko‘p hosil qiladi
+- Faqat bitta substratga xos
+- NADH ishlatib suv hosil qiladi
+= NADPH sarflanadi.
+
+// ===== Konyugatsiya =====
+# Eng ko‘p uchraydigan konyugatsiya reaksiyasi qaysi?
++ Glukuronidlanish
+- Metillanish
+- Atsetillanish
+- Glitsin bilan
+- Sulfatlanish (asosiy endogen yo‘l sifatida)
+= UGT.
+
+# Konyugatsiya turi va donori bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Glukuronidlanish — UDF-glyukuron kislota
++ Sulfatlanish — FAFS
++ Metillanish — S-adenozilmetionin
++ Atsetillanish — atsetil-KoA
+- Glukuronidlanish — FAFS
+- Sulfatlanish — atsetil-KoA
+- Metillanish — UDF-glyukuron kislota
+- Atsetillanish — S-adenozilmetionin
+= Glutation — GST.
+
+# Glutation bilan konyugatsiya mahsulotlari siydikda qanday shaklda chiqadi?
++ Merkapturat kislotalar
+- Gippur kislota
+- Indikan
+- Siydik kislota
+- Oksalat
+= Elektrofil moddalar.
+
+# Atsetillanish orqali zararsizlantiriladigan dorilarni ko‘rsating.
++ Izoniazid
++ Sulfanilamidlar
++ Prokainamid
+- Morfin
+- Paratsetamol (asosiy)
+- Bilirubin
+= NAT2.
+
+# Metillanish orqali zararsizlantiriladigan moddalarni ko‘rsating.
++ Katexolaminlar
++ Gistamin
++ 6-Merkaptopurin
+- Bilirubin
+- Benzoy kislota
+- Etanol
+= KOMT, TPMT.
+
+# Benzoy kislota qaysi aminokislota bilan konyugatsiyalanadi?
++ Glitsin
+- Taurin
+- Glutamin
+- Sistein
+- Metionin
+= Gippur kislota.
+
+# Fenilatsetat qaysi aminokislota bilan konyugatsiyalanadi?
++ Glutamin
+- Glitsin
+- Taurin
+- Serin
+- Alanin
+= Fenilatsetilglutamin.
+
+# Aminokislotalar bilan konyugatsiyada qaysi molekula faollashadi?
++ Substrat (atsil-KoA shaklida)
+- Aminokislota (aminoatsil-AMF shaklida)
+- Ikkalasi ham faollashmaydi
+- Faqat ferment
+- Glutation
+= Boshqa konyugatsiyalarda donor faollashadi.
+
+# Glukuronidlanish substratlarini ko‘rsating.
++ Bilirubin
++ Morfin
++ Steroid gormonlar
+- Benzoy kislota
+- Gistamin
+- Izoniazid
+= Fenollar, paratsetamol ham.
+
+# Sulfatlanish substratlarini ko‘rsating.
++ Fenol
++ Indoksil
++ Katexolaminlar
+- Benzoy kislota
+- Izoniazid
+- Gistamin (asosiy)
+= Steroidlar, paratsetamol ham.
+
+// ===== Chirish mahsulotlari =====
+# Chirish mahsulotlari jigarga qaysi yo‘l bilan keladi?
++ Darvoza vena
+- Limfa yo‘li
+- O‘t yo‘li
+- Pastki kovak vena
+- O‘pka venasi
+= Yo‘g‘on ichakdan so‘riladi.
+
+# Aminokislota, chirish mahsuloti va zararsizlantirilishi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Triptofan — indol — indoksilsulfat
++ Tirozin — fenol — sulfat yoki glukuronid
++ Lizin — kadaverin — aminooksidazalar
+- Triptofan — kadaverin — metillanish
+- Tirozin — indol — aminooksidazalar
+- Lizin — fenol — glukuronidlanish
+= Sistein — H₂S — oksidlanish.
+
+# Indolning zararsizlantirilishi ketma-ketligi qanday?
++ Indol → indoksil → indoksilsulfat (indikan)
+- Indol → skatol → kadaverin
+- Indol → fenol → kreazol
+- Indol → triptofan → serotonin → 5-gidroksiindolsirka kislota (siydikda)
+- Indol → urobilinogen → sterkobilin
+= Siydikka chiqadi.
+
+# Siydikda indikan oshadigan holatlarni ko‘rsating.
++ Ich qotishi
++ Ichak tutilishi
++ Ahiliya
+- Ich ketishi
+- Oqsilsiz parhez
+- Ichak mikroflorasining yo‘qligi
+= Disbioz ham.
+
+# Gistamin jigarda qanday zararsizlantiriladi?
++ Metillanish va oksidlanish
+- Glukuronidlanish
+- Atsetillanish
+- Glitsin bilan konyugatsiya
+- Siydikchilga aylanish
+= Gistidin chirishidan.
+
+// ===== Normal metabolitlar =====
+# Gormon va inaktivatsiya mahsuloti bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Kortizol — 17-gidroksikortikosteroidlar
++ Androgenlar — 17-ketosteroidlar
++ Katexolaminlar — vanililbodom kislota
+- Kortizol — vanililbodom kislota
+- Androgenlar — merkapturat kislota
+- Katexolaminlar — 17-ketosteroidlar
+= Siydikda aniqlanadi.
+
+# Insulin qanday zararsizlantiriladi?
++ Proteoliz (insulinaza)
+- Glukuronidlanish
+- Sulfatlanish
+- Metillanish
+- Atsetillanish
+= ≈ 50 % i birinchi o‘tishda jigarda.
+
+# Jigar sirrozida estrogenlar inaktivatsiyasi kamayganda erkaklarda kuzatiladigan belgilarni ko‘rsating.
++ Ginekomastiya
++ “Tomir yulduzchalari”
++ Palmar eritema
+- Ko‘k skleralar
+- Gipertrixoz
+- Gipoglikemiya
+= Estrogenlar to‘planadi.
+
+# Jigar sirrozida aldosteron inaktivatsiyasi kamayishining oqibati nima?
++ Na⁺ va suv ushlanib assit rivojlanadi
+- Natriyning siydik bilan ko‘p yo‘qotilishi va og‘ir suvsizlanish
+- Giperkaliemiya va atsidoz
+- Gipoglikemiya
+- Poliuriya
+= Ikkilamchi giperaldosteronizm.
+
+# Tireoid gormonlar qanday inaktivatsiyalanadi?
++ Deyodlanish
++ Glukuronidlanish
++ Sulfatlanish
+- Atsetillanish
+- Glitsin bilan konyugatsiya
+- Merkapturat hosil qilish
+= Jigar va to‘qimalarda.
+
+# Chaqaloqlarda xloramfenikol “kul rang sindromi” sababi nima?
++ UGT faolligi past
+- P450 faolligi yuqori
+- Glutation ortiqchaligi
+- Albumin ko‘pligi
+- Buyrak filtratsiyasi yuqori
+= Glukuronidlanmaydi.
+
+// ===== Dorilar biotransformatsiyasi =====
+# Dorilar biotransformatsiyasiga ta’sir etuvchi omillarni ko‘rsating.
++ Yosh
++ Genetik polimorfizm
++ Boshqa dorilar
+- Ko‘z rangi
+- Qon guruhi
+- Bo‘y uzunligi
+= Ovqatlanish, chekish, alkogol ham.
+
+# Chekish qaysi P450 ni induksiya qiladi?
++ CYP1A2
+- CYP2E1
+- CYP3A4
+- CYP2D6
+- CYP2C19
+= Aromatik uglevodorodlar.
+
+# Surunkali alkogol qaysi P450 ni induksiya qiladi?
++ CYP2E1
+- CYP1A2
+- CYP3A4
+- CYP2D6
+- CYP2C9
+= MEOS.
+
+# “Birinchi o‘tish” effekti nima?
++ Og‘iz orqali qabul qilingan dorining ichak va jigardan o‘tganda parchalanishi
+- Dorining buyrak koptokchalarida birinchi marta filtrlanib, siydik bilan o‘zgarmay chiqishi
+- Dorining qonga birinchi marta tushishi
+- Dorining miyaga birinchi o‘tishi
+- Dorining albumin bilan bog‘lanishi
+= Til ostiga yoki parenteral yuboriladi.
+
+# Birinchi o‘tish effekti yuqori bo‘lgan dorilarni ko‘rsating.
++ Nitroglitserin
++ Propranolol
++ Morfin
+- Penitsillin (vena ichiga)
+- Insulin (teri ostiga)
+- Geparin (teri ostiga)
+= Og‘iz orqali samarasi kam.
+
+# Prodori va faollashtiruvchi ferment bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Kodein → morfin — CYP2D6
++ Klopidogrel — CYP2C19
++ Enalapril → enalaprilat — esterazalar
+- Kodein — CYP2C19
+- Klopidogrel — esterazalar
+- Enalapril — CYP2D6
+= Siklofosfamid — CYP2B6.
+
+# P450 induktorlarini ko‘rsating.
++ Rifampitsin
++ Fenobarbital
++ Karbamazepin
+- Ketokonazol
+- Greypfrut sharbati
+- Klaritromitsin
+= Dalachoy (zveroboy) ham.
+
+# P450 ingibitorlarini ko‘rsating.
++ Ketokonazol
++ Klaritromitsin
++ Greypfrut sharbati
+- Rifampitsin
+- Fenitoin
+- Fenobarbital
+= Ritonavir, simetidin ham.
+
+# Induktorlar qabul qilganda kuzatiladigan klinik oqibatlarni ko‘rsating.
++ Og‘iz kontratseptivlarining samarasizligi
++ Varfarin dozasini oshirish zarurati
++ Paratsetamol toksikligining oshishi
+- Statinlar miopatiyasining kuchayishi
+- Takrolimus konsentratsiyasining oshishi
+- Varfarin bilan qon ketish xavfi oshishi
+= Ferment sintezi oshadi.
+
+# Ingibitorlar qabul qilganda kuzatiladigan klinik oqibatlarni ko‘rsating.
++ Statinlar bilan miopatiya
++ Varfarin bilan qon ketish
++ Siklosporin toksikligi
+- Kontratseptivlar samarasizligi
+- Varfarin dozasini oshirish zarurati
+- Prodorilar faolligining oshishi
+= Darhol ta’sir qiladi.
+
+# Greypfrut sharbati qaysi P450 ni ingibirlaydi?
++ Ichak CYP3A4
+- Jigar CYP2E1
+- CYP2D6
+- CYP1A2
+- CYP2C19
+= Dorilar konsentratsiyasi oshadi.
+
+# Induktorlar va ingibitorlar ta’sir tezligi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Induktorlar — 1–2 haftada (ferment sintezi)
++ Ingibitorlar — darhol
+- Induktorlar — darhol
+- Ingibitorlar — 1–2 haftada
+= Klinik ahamiyati katta.
+
+// ===== Polimorfizm =====
+# CYP2D6 o‘ta tez metabolizmlovchilarda kodein qanday xavf tug‘diradi?
++ Ko‘p morfin hosil bo‘lib nafas markazi susayadi
+- Kodein umuman ta’sir qilmaydi
+- Kodein jigarda to‘planib nekroz chaqiradi
+- Gemolitik kriz rivojlanadi
+- Psevdoxolinesteraza yetishmovchiligidagi kabi uzoq apnoe va mushaklar falaji
+= Bolalarda o‘lim hollari.
+
+# CYP2D6 sust metabolizmlovchilarda kodein qanday ta’sir qiladi?
++ Samarasiz
+- Juda kuchli
+- Toksik
+- Allergik
+- O‘zgarmaydi
+= Morfinga aylanmaydi.
+
+# CYP2C19 sust metabolizmlovchilarda klopidogrel qanday ta’sir qiladi?
++ Faollashmaydi, tromboz xavfi oshadi
+- Juda kuchli ta’sir qilib, qon ketish xavfi oshadi
+- Jigarda to‘planib sirroz chaqiradi
+- Ta’siri o‘zgarmaydi
+- Gemoliz chaqiradi
+= Prodori.
+
+# Polimorf ferment va klinik oqibat bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ TPMT yetishmovchiligi — 6-merkaptopurinda suyak ko‘migi supressiyasi
++ NAT2 sekin atsetillash — izoniazid polineyropatiyasi
++ UGT1A1*28 — irinotekan toksikligi
+- TPMT — izoniazid polineyropatiyasi
+- NAT2 — irinotekan toksikligi
+- UGT1A1*28 — suksinilxolin apnoesi
+= Psevdoxolinesteraza — suksinilxolin apnoesi.
+
+# Varfarin dozasini tanlashda qaysi genlar hisobga olinadi?
++ CYP2C9
++ VKORC1
+- CYP2D6
+- NAT2
+= Genotipga qarab doza.
+
+# Sekin atsetillovchilarda gidralazin va prokainamid qanday nojo‘ya ta’sir chaqiradi?
++ Lyupus-sindrom
+- Gemolitik anemiya
+- Nefrolitiaz
+- Gipoglikemiya
+- Ototoksiklik
+= NAT2 polimorfizmi.
+
+// ===== Etanol =====
+# Etanolning qancha qismi jigarda oksidlanadi?
++ ≈ 90 %
+- ≈ 10 %
+- ≈ 50 %
+- 100 %
+- ≈ 2–10 %
+= Qolgani o‘pka va siydik bilan.
+
+# Jigarda etanol oksidlanish tezligi qancha?
++ ≈ 7–10 g/soat
+- ≈ 70–100 g/soat
+- ≈ 0,7 g/soat
+- ≈ 1 kg/soat
+- ≈ 100 mg/sutka
+= 0,1–0,15 ‰/soat.
+
+@ p281_53
+# Rasmga ko‘ra etanol oksidlanish yo‘llari va joylashuvi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Alkogoldegidrogenaza — sitozol
++ MEOS (CYP2E1) — mikrosomalar
++ Katalaza — peroksisomalar
+- Alkogoldegidrogenaza — peroksisomalar
+- MEOS — sitozol
+- Katalaza — mikrosomalar
+= ADG — asosiy yo‘l.
+
+@ p281_53
+# Rasmga ko‘ra etanol metabolizmining eng zaharli oraliq mahsuloti qaysi?
++ Atsetaldegid
+- Atsetat
+- Atsetil-KoA
+- NADH
+- CO₂
+= Oqsil va DNK adduktlari.
+
+@ p281_53
+# Rasmga ko‘ra disulfiram qaysi fermentni ingibirlaydi?
++ Aldegiddegidrogenaza
+- Alkogoldegidrogenaza
+- CYP2E1
+- Katalaza
+- Atsetil-KoA-sintetaza
+= Atsetaldegid to‘planadi.
+
+@ p281_53
+# Rasmga ko‘ra NADH/NAD⁺ nisbati oshishining oqibatlarini ko‘rsating.
++ Laktatatsidoz
++ Gipoglikemiya
++ Yog‘li gepatoz
+- Giperglikemiya
+- Glyukoneogenez kuchayishi
+- β-Oksidlanish kuchayishi
+= Giperurikemiya ham.
+
+@ p281_53
+# Rasmga ko‘ra atsetat qanday yo‘llarga yo‘naltiriladi?
++ Krebs sikli
++ Yog‘ kislotalar sintezi
++ Keton tanachalari
+- Glyukoneogenez
+- Glikogen sintezi
+- Siydikchil sintezi
+= Atsetil-KoA orqali.
+
+# MEOS xususiyatlarini ko‘rsating.
++ Surunkali ichishda induksiyalanadi
++ Erkin radikallar hosil qiladi
++ NADPH va O₂ ishlatadi
+- NAD⁺ ishlatadi
+- Peroksisomalarda joylashgan
+- Induksiyalanmaydi
+= “Tolerantlik”.
+
+# Aldegiddegidrogenaza izoshakllari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ ALDG2 — mitoxondrial, past Kₘ, asosiy
++ ALDG1 — sitozol
+- ALDG2 — sitozol, yuqori Kₘ
+- ALDG1 — mitoxondrial, asosiy
+= ALDG2*2 — nofaol variant.
+
+# ALDG2*2 varianti bo‘lgan odamlarda alkogoldan keyin kuzatiladigan belgilarni ko‘rsating.
++ Yuz qizarishi
++ Taxikardiya
++ Ko‘ngil aynishi
+- Bradikardiya
+- Gipotermiya va oqarish
+- Uyquchanlik va eyforiya kuchayishi
+= Atsetaldegid to‘planadi.
+
+# Disulfiramga o‘xshash ta’sir qiluvchi dorilarni ko‘rsating.
++ Metronidazol
++ Ba’zi sefalosporinlar
+- Paratsetamol
+- Fomepizol
+= ALDG ingibirlanadi.
+
+# Alkogol nima uchun gipoglikemiya chaqiradi?
++ NADH ortib glyukoneogenez to‘xtaydi
+- Insulin sekretsiyasi keskin oshadi
+- Glikogen sintezi kuchayadi
+- Glyukoza buyrakda qayta so‘rilmay, siydik bilan ko‘p yo‘qotiladi
+- Glyukagon sintezi to‘xtaydi
+= Och qoringa xavfli.
+
+# Alkogol nima uchun giperurikemiya chaqiradi?
++ Laktat buyrakda urat sekretsiyasi bilan raqobatlashadi
+- Purinlar sintezi kamayadi
+- Ksantinoksidaza ingibirlanadi
+- Urat jigarda parchalanmaydi
+- Siydik kislota ichakdan ko‘p so‘rilib, jigarda allantoinga aylanmaydi
+= Podagra xuruji.
+
+# Alkogolli yog‘li gepatoz mexanizmlarini ko‘rsating.
++ β-Oksidlanish sekinlashadi
++ Gliserol-3-fosfat ko‘payadi
++ Yog‘ kislotalar sintezi kuchayadi
+- β-Oksidlanish tezlashadi
+- Lipogenez to‘xtaydi
+- VLDL sekretsiyasi keskin kuchayib, jigar bo‘shaydi
+= TAG to‘planadi.
+
+# Surunkali alkogolizmda yetishmovchiligi kuzatiladigan vitaminlarni ko‘rsating.
++ Tiamin (B₁)
++ Folat
++ B₆
+- K₂ (ichak sintezi)
+- D (teri sintezi)
+- Biotin
+= Vernike–Korsakov sindromi.
+
+# Metanol va etilenglikol bilan zaharlanishda antidotlarni ko‘rsating.
++ Etanol
++ Fomepizol
+- Disulfiram
+- Metronidazol
+= ADG uchun raqobat yoki ingibitsiya.
+
+# Surunkali alkogolizm laboratoriya markerlarini ko‘rsating.
++ GGT oshishi
++ AsAT/AlAT > 2
++ CDT oshishi
+- MCV kamayishi
+- Triglitseridlar kamayishi
+- Siydik kislota kamayishi
+= Makrotsitoz.
+
+// ===== Laboratoriya =====
+# Kvik–Pytel sinamasining asosi nima?
++ Jigar benzoy kislotani glitsin bilan gippur kislotaga aylantiradi
+- Jigar bilirubinni glukuronidlaydi
+- Jigar ammiakni siydikchilga aylantiradi
+- Jigar etanolni atsetaldegidga oksidlaydi
+- Buyrak benzoy kislotani konyugatsiyasiz, o‘zgarmagan holda faol sekretsiya qiladi
+= Konyugatsiya faoliyati.
+
+# Kvik–Pytel sinamasida kiritiladigan natriy benzoat miqdori qancha?
++ 4 g
+- 40 g
+- 0,4 g
+- 100 g
+- 400 mg/kg
+= 30 ml suvda.
+
+# Gippur kislota qanday holatda cho‘kadi?
++ Kislotali muhitda ignasimon kristallar
+- Ishqoriy muhitda amorf cho‘kma
+- Neytral muhitda gel
+- Qizdirilganda gaz
+- Kislotali muhitda temir xlorid bilan ko‘k rangli eritma hosil qiladi
+= Muzli hammomda.
+
+# Kvik–Pytel sinamasida me’yorda benzoatning qancha qismi gippur kislota sifatida chiqadi?
++ ≈ 65–85 %
+- ≈ 5–10 %
+- ≈ 100 %
+- ≈ 30 %
+- 0 %
+= 4 soatda.
+
+# Gippur kislota chiqarilishi kamayadigan holatlarni ko‘rsating.
++ Gepatit
++ Sirroz
++ Glitsin yetishmasligi
+- Gemolitik anemiya
+- Ich qotishi
+- Temir tanqisligi
+= Buyrak funksiyasi saqlangan bo‘lishi kerak.
+
+# Paratsetamol terapevtik dozada metabolizm yo‘llari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Glukuronidlanish — ≈ 55 %
++ Sulfatlanish — ≈ 30 %
++ CYP2E1 orqali NAPQI — ≈ 5–10 %
+- Glukuronidlanish — ≈ 5 %
+- Sulfatlanish — ≈ 90 %
+- NAPQI — ≈ 55 %
+= NAPQI glutation bilan zararsizlantiriladi.
+
+# Paratsetamol bilan zaharlanishda jigar shikastlanish mexanizmi nima?
++ Glutation tugab NAPQI oqsillarga bog‘lanadi
+- Paratsetamol bevosita gepatotsitlarni eritadi
+- Bilirubin konyugatsiyasi to‘xtaydi
+- Ammiak to‘planadi
+- Atsetaldegid hosil bo‘ladi
+= Sentrilobulyar nekroz.
+
+# N-atsetilsisteinning paratsetamol zaharlanishidagi ta’sirini ko‘rsating.
++ Glutation sintezi uchun sistein beradi
++ NAPQI ni bevosita bog‘laydi
+- CYP2E1 ni induksiya qiladi
+- Glukuronidlanishni to‘xtatadi
+= 8–10 soat ichida samarali.
+
+# Paratsetamol toksikligini oshiruvchi omillarni ko‘rsating.
++ Surunkali alkogolizm
++ Ochlik
+- Glutation ortiqchaligi
+- N-atsetilsistein
+= CYP2E1 induksiyasi, glutation kamayishi.
+
+// ===== Qo‘shimcha =====
+# Qaytarilish reaksiyalari qaysi birikmalar uchun xos?
++ Nitro- va azobirikmalar
+- Fenollar va spirtlar
+- Katexolaminlar
+- Steroid gormonlar
+- Yog‘ kislotalari va xolesterin
+= I faza reaksiyasi.
+
+# Gidroliz reaksiyalarini katalizlovchi fermentlarni ko‘rsating.
++ Esterazalar
++ Amidazalar
++ Epoksidgidrolaza
+- Sitoxrom P450
+- Sulfotransferazalar
+- UGT
+= I faza.
+
+# Alkogoldegidrogenaza qaysi kofermentni ishlatadi?
++ NAD⁺
+- NADPH
+- FAD
+- Koenzim A
+- Piridoksalfosfat
+= Sitozolda.
+
+# Nima uchun ayollar alkogolga sezgirroq?
++ Me’da ADG si kamroq
+- Jigarda ADG ko‘p
+- CYP2E1 juda faol
+- ALDG2 ortiqcha faol
+- Etanol tez chiqariladi
+= Birinchi o‘tish metabolizmi kam.
+
+# Alkogolli ketoatsidoz mexanizmi nima?
++ Atsetil-KoA ko‘p, oksaloatsetat kam
+- Insulin ortiqchaligi
+- Glyukoza ko‘payishi
+- Keton tanachalari buyrakda sintezlanishi
+- Atsetaldegid keton tanachasiga aylanishi
+= NADH ko‘p.
+
+# Katexolaminlar inaktivatsiyasida ishtirok etuvchi fermentlarni ko‘rsating.
++ KOMT
++ MAO
+- UGT1A1
+- NAT2
+= Vanililbodom kislota.
+
+# Ovqatlanishning P450 ga ta’siri bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Oqsil yetishmasligi — P450 kamayadi
++ Qovurilgan go‘sht — CYP1A2 induksiyasi
+- Oqsil yetishmasligi — P450 induksiyasi
+- Qovurilgan go‘sht — CYP1A2 ingibitsiyasi
+= Ovqat omillari.

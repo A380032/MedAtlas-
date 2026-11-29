@@ -1,0 +1,754 @@
+// TKM 4-mavzu: Kislota-asosli muvozanat. Bufer sistemalar
+
+// ===== Suvning ion ko‘paytmasi va pH =====
+# 25 °C da suvning ion ko‘paytmasi nechaga teng?
++ 10⁻¹⁴
+- 10⁻⁷
+- 10⁻¹, har qanday haroratda o‘zgarmas qiymat
+- 10¹⁴
+- 14
+= [H⁺]·[OH⁻] = 10⁻¹⁴.
+
+# Neytral muhitda [H⁺] qancha?
++ 10⁻⁷ mol/l
+- 10⁻¹⁴ mol/l
+- 1 mol/l
+- 10⁻¹ mol/l, ya’ni 0,1 mol/l
+- 7 mol/l
+= [H⁺] = [OH⁻].
+
+# pH va pOH o‘rtasidagi bog‘liqlik qanday?
++ Yig‘indisi 14 ga teng
+- Ayirmasi 14 ga teng
+- Ko‘paytmasi 14 ga teng
+- Ular har doim teng
+- Bo‘linmasi 7 ga teng, harorat qanday bo‘lmasin
+= 25 °C da.
+
+# 0,01 M HCl eritmasining pH i nechaga teng?
++ 2
+- 1
+- 12
+- 0,01
+- 7, chunki HCl to‘liq neytrallanadi
+= Kuchli kislota: pH = −lg C.
+
+# 0,01 M NaOH eritmasining pH i nechaga teng?
++ 12
+- 2
+- 14
+- 10
+- 7, chunki ishqor suvda to‘liq neytrallanadi
+= pOH = 2, pH = 14 − 2.
+
+# 0,1 M sirka kislota (pKa = 4,76) eritmasining pH i taxminan qancha?
++ 2,88
+- 1
+- 4,76
+- 7
+- 5,76
+= pH = ½(pKa − lg C).
+
+# Biologik suyuqliklar va ularning pH ini moslang: qaysilari to‘g‘ri?
++ Arterial qon — 7,35–7,45
++ Me’da shirasi — 1,5–2,0
++ O‘n ikki barmoqli ichak shirasi — 7,5–8,5
++ Siydik — 4,5–8,0
+- Me’da shirasi — 7,5–8,5
+- Arterial qon — 6,4–7,4
+- Siydik — 1,5–2,0
+- Orqa miya suyuqligi — 4,5–5,0
+= Orqa miya suyuqligi — 7,3–7,4.
+
+# Hujayra ichi suyuqligining pH i qancha?
++ ≈ 6,9–7,2
+- 7,35–7,45, qon bilan bir xil
+- 1,5–2,0
+- 8,0–8,5
+- 4,5–5,0
+= Qondan biroz kislotaliroq.
+
+// ===== Kislota-asos nazariyalari =====
+# Brensted–Louri nazariyasiga ko‘ra kislota nima?
++ Proton donori
+- Proton akseptori
+- Elektron jufti akseptori
+- Suvda OH⁻ hosil qiluvchi modda
+- Elektron jufti donori, masalan NH₃
+= Asos — proton akseptori.
+
+# Lyuis nazariyasiga ko‘ra kislota nima?
++ Elektron jufti akseptori
+- Proton donori
+- Elektron jufti donori
+- Suvda H⁺ hosil qiluvchi modda
+- Faqat kislorodli kislotalar, masalan H₂SO₄
+= Masalan, Fe³⁺, BF₃.
+
+# Arrenius nazariyasining kamchiliklarini ko‘rsating.
++ Suvsiz muhitni tushuntira olmaydi
++ NH₃ kabi asoslarni tushuntira olmaydi
+- Kuchli kislotalarni umuman tushuntirmaydi
+- Faqat organik kislotalarga tegishli
+= Kislota suvda H⁺, asos OH⁻ hosil qiladi.
+
+# Qo‘shma kislota-asos juftlarini ko‘rsating.
++ CH₃COOH / CH₃COO⁻
++ NH₄⁺ / NH₃
++ H₂CO₃ / HCO₃⁻
+- HCl / NaOH
+- H₂O / O₂
+- NaCl / KCl
+= Kislota proton bergach, qo‘shma asos qoladi.
+
+# pKa va kislota kuchi qanday bog‘langan?
++ pKa qancha kichik bo‘lsa, kislota shuncha kuchli
+- pKa qancha katta bo‘lsa, kislota shuncha kuchli
+- pKa kislota kuchiga bog‘liq emas, faqat haroratga bog‘liq
+- pKa doimo 7 ga teng
+- pKa faqat asoslar uchun ishlatiladi
+= pKa = −lgKa.
+
+# Qo‘shma juft uchun pKa va pKb yig‘indisi nechaga teng?
++ 14
+- 7
+- 1
+- 0
+- 10⁻¹⁴, ya’ni suvning ion ko‘paytmasi
+= Ka·Kb = Kw.
+
+# Ostvaldning suyultirish qonuniga ko‘ra eritma suyultirilganda kuchsiz elektrolitning dissotsilanish darajasi qanday o‘zgaradi?
++ Ortadi
+- Kamayadi
+- O‘zgarmaydi
+- Nolga tushadi
+- Avval kamayib, keyin konsentratsiyaga bog‘liq bo‘lmay qoladi
+= α ≈ √(K / C).
+
+# Kislotalar va pKa qiymatlarini moslang: qaysilari to‘g‘ri?
++ Sirka kislota — 4,76
++ Sut kislota — 3,9
++ Karbonat kislota (amaliy) — 6,1
++ Ammoniy ioni — 9,25
+- Sirka kislota — 9,25
+- Sut kislota — 6,8
+- Ammoniy ioni — 3,6
+- Karbonat kislota — 12,4
+= Fosfat kislota — 2,1; 6,8; 12,4.
+
+# Fosfat bufer qaysi dissotsilanish bosqichiga asoslangan?
++ Ikkinchi bosqich (pKa 6,8)
+- Birinchi bosqich (pKa 2,1)
+- Uchinchi bosqich (pKa 12,4)
+- Hech qaysi
+- Uchala bosqichning o‘rtacha qiymatiga
+= H₂PO₄⁻ / HPO₄²⁻.
+
+# Keton tanalariga kiradigan kislotalarni ko‘rsating.
++ Atsetosirka kislota
++ β-gidroksimoy kislota
+- Sut kislota
+- Sirka kislota
+= Ketoatsidozda to‘planadi.
+
+# Oqsil va gemoglobin buferlarining asosiy kislota guruhi qaysi?
++ Gistidinning imidazol guruhi
+- Sisteinning tiol guruhi
+- Serinning gidroksil guruhi
+- Lizinning ε-aminoguruhi
+- Glutamatning karboksil guruhi
+= pKa ≈ 6,0.
+
+# Qaysi tuzlarning eritmasi ishqoriy muhitga ega?
++ NaHCO₃
++ CH₃COONa
+- NH₄Cl
+- NaCl
+= Kuchsiz kislota va kuchli asos tuzi.
+
+# NaHCO₃ eritmasining pH i taxminan qancha?
++ 8,3
+- 7,0
+- 2,0
+- 12,5
+- 5,5
+= Gidrolizda ishqoriy muhit.
+
+# Ammoniy xlorid tibbiyotda nima maqsadda ishlatiladi?
++ Siydikni kislotalash uchun
+- Siydikni ishqorlash uchun
+- Me’da kislotasini neytrallash uchun
+- Qonni ishqorlash uchun
+- Metabolik atsidozni davolash uchun
+= Kuchli kislota va kuchsiz asos tuzi — kislotali.
+
+# Dorilarning qaysi shakli membranadan yaxshi o‘tadi?
++ Ionlanmagan shakli
+- Ionlangan shakli
+- Ikkala shakli bir xil o‘tadi
+- Faqat kompleks shakli
+- Faqat oqsil bilan bog‘langan shakli
+= Nisbat Genderson–Gasselbax tenglamasidan topiladi.
+
+# Atsetilsalitsil kislota (pKa ≈ 3,5) me’dada qanday holatda bo‘ladi?
++ Asosan ionlanmagan
+- Asosan ionlangan
+- To‘liq kompleks holatda
+- Gaz holatida
+- To‘liq parchalangan holatda
+= Qisman shu yerda so‘riladi.
+
+// ===== Bufer sistemalar =====
+# Bufer sistema nima?
++ Oz miqdorda kislota yoki ishqor qo‘shilganda pH ini deyarli o‘zgarmas saqlaydigan eritma
+- Kuchli kislota va kuchli asosning teng aralashmasi
+- Faqat suyultirilganda pH i keskin o‘zgaradigan eritma
+- Faqat bitta kuchli elektrolitdan iborat eritma
+- Indikator rangini o‘zgartiradigan eritma
+= Suyultirilganda ham pH deyarli o‘zgarmaydi.
+
+# Bufer sistemaning komponentlarini ko‘rsating.
++ Kuchsiz kislota (proton donori)
++ Uning tuzi — qo‘shma asos (proton akseptori)
+- Kuchli kislota
+- Kuchli asos
+= Ikki komponentdan iborat.
+
+# Bufer turlari va misollarini moslang: qaysilari to‘g‘ri?
++ Kislotali — CH₃COOH / CH₃COONa
++ Asosli — NH₃·H₂O / NH₄Cl
++ Tuzli — NaH₂PO₄ / Na₂HPO₄
+- Kislotali — NH₃·H₂O / NH₄Cl
+- Asosli — NaH₂PO₄ / Na₂HPO₄
+- Tuzli — HCl / NaCl
+= Amfolitli — aminokislotalar, oqsillar.
+
+# Amfolitli bufer sistemalarga nimalar kiradi?
++ Aminokislotalar
++ Oqsillar
+- Ammiak
+- Sirka kislota
+= Amfoter birikmalar.
+
+# Atsetat buferga kislota qo‘shilganda nima sodir bo‘ladi?
++ H⁺ ni CH₃COO⁻ bog‘laydi
+- H⁺ ni CH₃COOH bog‘laydi
+- OH⁻ ionlari hosil bo‘ladi
+- Tuz cho‘kmaga tushadi
+- CH₃COOH to‘liq dissotsilanadi va pH keskin pasayadi
+= Kuchli kislota kuchsiz kislotaga almashadi.
+
+# Atsetat buferga ishqor qo‘shilganda OH⁻ ni nima neytrallaydi?
++ CH₃COOH
+- CH₃COO⁻
+- Na⁺
+- Suv
+- H₂CO₃, u eritmada doimo bo‘ladi
+= CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.
+
+# Bufer suyultirilganda pH nima uchun deyarli o‘zgarmaydi?
++ Komponentlar nisbati o‘zgarmaydi
+- Komponentlar miqdori ortadi
+- Suv kislota bilan reaksiyaga kirishadi
+- Bufer sig‘imi cheksiz bo‘ladi
+- Suyultirilganda tuz cho‘kmaga tushib, nisbatni saqlaydi
+= pH nisbatga bog‘liq.
+
+# Gidrokarbonat buferining kuchi nimada?
++ U ochiq sistema: o‘pka CO₂ ni, buyrak HCO₃⁻ ni boshqaradi
+- U yopiq sistema bo‘lib, CO₂ organizmdan chiqmaydi
+- Uning pKa qiymati aynan 7,4 ga teng
+- U faqat hujayra ichida ishlaydi
+- U qonda eng kam konsentratsiyada bo‘ladi
+= HCO₃⁻ + H⁺ → H₂CO₃ → CO₂↑ + H₂O.
+
+// ===== Bufer pH i va sig‘imi =====
+# Kislotali bufer uchun Genderson–Gasselbax tenglamasi qanday?
++ pH = pKa + lg([tuz] / [kislota])
+- pH = pKa − lg([tuz] / [kislota]) · 14
+- pH = pKw + lg([kislota] / [tuz])
+- pH = −lg[tuz]
+- pH = 14 + pKa
+= Komponentlar teng bo‘lsa, pH = pKa.
+
+# Bufer komponentlari konsentratsiyasi teng bo‘lsa, pH nimaga teng?
++ pKa ga
+- 7 ga
+- 14 ga
+- 0 ga
+- pKa ning ikki barobariga
+= lg1 = 0.
+
+# 0,1 M CH₃COOH va 0,1 M CH₃COONa aralashmasining pH i qancha?
++ 4,76
+- 7,00
+- 2,88
+- 9,25
+- 3,76
+= pH = pKa + lg1.
+
+# 1 l atsetat buferga (0,1 M + 0,1 M) 0,01 mol HCl qo‘shilsa, pH qancha bo‘ladi?
++ 4,67
+- 2,00
+- 4,76
+- 3,76
+- 7,00
+= pH atigi 0,09 ga o‘zgaradi.
+
+# 0,01 mol HCl 1 l suvga qo‘shilsa, pH qanday o‘zgaradi?
++ 7 dan 2 ga tushadi
+- 7 dan 6,9 ga tushadi
+- O‘zgarmaydi
+- 7 dan 12 ga ko‘tariladi
+- 7 dan 4,67 ga tushadi
+= Suvda bufer xossasi yo‘q.
+
+# Bufer sig‘imi nima?
++ 1 l buferning pH ini 1 birlikka o‘zgartirish uchun kerak bo‘lgan kuchli kislota yoki ishqor mol-ekvivalentlari soni
+- Bufer eritmaning umumiy hajmi
+- Bufer komponentlarining nisbati
+- Buferning pKa qiymati
+- Buferga qo‘shilishi mumkin bo‘lgan suv miqdori
+= B = Δn / (ΔpH · V).
+
+# Bufer sig‘imi qachon katta bo‘ladi?
++ Komponentlar konsentratsiyasi katta bo‘lganda
++ Komponentlar nisbati 1 : 1 ga yaqin bo‘lganda
+- Komponentlar konsentratsiyasi juda kichik bo‘lganda
+- Nisbat 1 : 100 bo‘lganda
+= Bufer sohasi pKa ± 1.
+
+@ t04_bufer
+# Rasmga ko‘ra yarim neytrallanish nuqtasida pH nimaga teng?
++ pKa = 4,76
+- 7,0
+- 8,7
+- 2,88
+- 12,3
+= 10 ml NaOH qo‘shilganda.
+
+@ t04_bufer
+# Rasmdagi bufer sohasi qaysi pH oralig‘ini qamraydi?
++ pKa ± 1
+- pKa ± 5
+- Faqat pH = 7 nuqtasini
+- pH 8,7 dan 12 gacha
+- pH 0 dan 2 gacha
+= Taxminan 3,8–5,8.
+
+@ t04_bufer
+# Rasmga ko‘ra kuchsiz kislotani kuchli asos bilan titrlashda ekvivalent nuqta qayerda?
++ Ishqoriy sohada, pH ≈ 8,7
+- Neytral nuqtada, pH = 7
+- Kislotali sohada, pH ≈ 4,76
+- pH ≈ 2,88 da
+- pH ≈ 12 da
+= Hosil bo‘lgan atsetat gidrolizlanadi.
+
+// ===== Organizm buferlari =====
+# Qon bufer sistemalari va ularning bufer sig‘imidagi ulushini moslang: qaysilari to‘g‘ri?
++ Gidrokarbonat — ≈ 53 %
++ Gemoglobin — ≈ 35 %
++ Plazma oqsillari — ≈ 7 %
++ Fosfat — ≈ 5 %
+- Gidrokarbonat — ≈ 5 %
+- Fosfat — ≈ 53 %
+- Gemoglobin — ≈ 7 %
+- Plazma oqsillari — ≈ 35 %
+= Gidrokarbonat — eng katta ulush.
+
+# Hujayradan tashqari suyuqlikning asosiy buferi qaysi?
++ Gidrokarbonat bufer
+- Fosfat bufer
+- Gemoglobin bufer
+- Ammiakli bufer
+- Atsetat bufer
+= Plazmada HCO₃⁻ 22–26 mmol/l.
+
+# Hujayra ichi suyuqligi va siydikning asosiy buferi qaysi?
++ Fosfat bufer
+- Gidrokarbonat bufer
+- Gemoglobin bufer
+- Atsetat bufer
+- Ammiakli bufer
+= pKa 6,8.
+
+# Plazmada [HCO₃⁻] va [H₂CO₃] nisbati me’yorda qancha?
++ 20 : 1
+- 1 : 20
+- 1 : 1
+- 4 : 1
+- 10 : 1
+= 24 : 1,2.
+
+# Plazmada H₂CO₃ konsentratsiyasi qanday topiladi?
++ 0,03·pCO₂
+- pCO₂ / 0,03
+- 24·pCO₂
+- pH − 6,1
+- 0,3·pO₂
+= 0,03·40 = 1,2 mmol/l.
+
+# Qonda [HPO₄²⁻] : [H₂PO₄⁻] nisbati qancha?
++ 4 : 1
+- 1 : 4
+- 20 : 1
+- 1 : 1
+- 10 : 1
+= pH = 6,8 + lg4 = 7,4.
+
+# Fosfat bufer buyrakda qanday ishtirok etadi?
++ H₂PO₄⁻ holida H⁺ ni siydikka chiqaradi
+- HCO₃⁻ ni siydikka chiqaradi
+- NH₃ ni qonga qaytaradi
+- Glyukozani qayta so‘radi
+- Kalsiyni bog‘laydi
+= Titrlanadigan kislotalilik.
+
+# Gemoglobin bufer to‘qimalarda qanday ishlaydi?
++ O₂ ni berib, kuchsizroq kislotaga aylanadi va H⁺ ni bog‘laydi
+- O₂ ni biriktirib, H⁺ ni ajratadi
+- CO₂ ni to‘liq gaz holida chiqaradi
+- HCO₃⁻ ni eritrotsitda ushlab qoladi
+- Faqat o‘pkada ishlaydi
+= Bor effekti.
+
+# Qaysi biri kuchliroq kislota?
++ Oksigemoglobin
+- Dezoksigemoglobin
+- Ikkalasi bir xil
+- Karboksigemoglobin
+- Metgemoglobin
+= HHbO₂ pKa ≈ 6,95, HHb pKa ≈ 8,2.
+
+# Standart gidrokarbonat (SB) va asoslar ortiqchaligi (BE) me’yorlari qanday?
++ SB 22–26 mmol/l, BE 0 ± 2,3 mmol/l
+- SB 35–45 mmol/l, BE 7,35–7,45 mmol/l
+- SB 50–70 hajm %, BE 22–26 mmol/l
+- SB 0 ± 2,3 mmol/l, BE 22–26 mmol/l
+- SB 2–4 mmol/l, BE 8–12 mmol/l
+= Ishqoriy zahira o‘rniga ishlatiladi.
+
+# Qonning ishqoriy zahirasi me’yori qancha?
++ 50–70 hajm %
+- 22–26 hajm %
+- 5–7 hajm %
+- 95–98 hajm %
+- 100–120 hajm %
+= 100 ml plazma bog‘lay oladigan CO₂.
+
+# Gidrokarbonat bufer uchun Genderson–Gasselbax tenglamasiga ko‘ra pH qaysi kattaliklar nisbatiga bog‘liq?
++ HCO₃⁻
++ pCO₂
+- pO₂
+- Qondagi glyukoza
+= HCO₃⁻ ni buyrak, pCO₂ ni o‘pka boshqaradi.
+
+# Me’yorda pH = 6,1 + lg20 nechaga teng?
++ 7,4
+- 7,0
+- 6,1
+- 8,1
+- 26,1
+= lg20 ≈ 1,3.
+
+# Xlorid siljishi (Gamburger hodisasi) nima?
++ HCO₃⁻ plazmaga chiqqanda uning o‘rniga Cl⁻ eritrotsitga kiradi
+- Cl⁻ me’dada HCl hosil qilish uchun qondan chiqadi
+- Eritrotsitdan K⁺ chiqib, Na⁺ kiradi
+- Cl⁻ buyrakda HCO₃⁻ o‘rniga qayta so‘riladi
+- Plazmadagi Cl⁻ gemoglobinga bog‘lanadi
+= Elektroneytrallik saqlanadi.
+
+# Eritrotsitda CO₂ ni H₂CO₃ ga aylantiruvchi ferment qaysi?
++ Karboangidraza
+- Katalaza
+- Rodanaza
+- Peroksidaza
+- Glyukoza-6-fosfatdegidrogenaza
+= Rux saqlovchi ferment.
+
+# CO₂ ning asosiy qismi qonda qanday tashiladi?
++ HCO₃⁻ holida
+- Fizik erigan holda
+- Karbaminogemoglobin holida
+- Karboksigemoglobin holida
+- CO holida
+= Xlorid siljishi tufayli.
+
+# Qon gaz ko‘rsatkichlari me’yorlarini moslang: qaysilari to‘g‘ri?
++ pCO₂ — 35–45 mm sim. ust.
++ pO₂ — 80–100 mm sim. ust.
++ SaO₂ — 95–98 %
++ Laktat — < 2 mmol/l
+- pCO₂ — 80–100 mm sim. ust.
+- pO₂ — 35–45 mm sim. ust.
+- SaO₂ — 50–70 %
+- Laktat — 22–26 mmol/l
+= HCO₃⁻ — 22–26 mmol/l.
+
+// ===== Atsidoz va alkaloz =====
+# Qon pH i qaysi qiymatdan past bo‘lsa atsidoz deyiladi?
++ 7,35
+- 7,45
+- 7,0
+- 6,8
+- 7,8
+= 7,45 dan yuqori — alkaloz.
+
+# Respirator buzilishlarda birlamchi o‘zgaradigan ko‘rsatkich qaysi?
++ pCO₂
+- HCO₃⁻
+- pO₂
+- Na⁺
+- Laktat
+= Metabolik buzilishlarda — HCO₃⁻.
+
+# Metabolik buzilishlar qaysi tizim orqali kompensatsiya qilinadi?
++ Nafas tizimi
+- Buyrak
+- Jigar
+- Me’da
+- Teri
+= Respirator buzilishlar — buyrak orqali.
+
+# Respirator atsidoz sabablarini ko‘rsating.
++ SOO‘K
++ Astma xuruji
++ Opioidlar bilan nafas markazining bosilishi
+- Xavotir bilan giperventilyatsiya
+- Baland tog‘
+- Ko‘p qusish
+= Gipoventilyatsiya; pCO₂ > 45.
+
+# Metabolik atsidoz sabablarini ko‘rsating.
++ Diabetik ketoatsidoz
++ Laktatatsidoz
++ Buyrak yetishmovchiligi
++ Diareya
+- Ko‘p qusish
+- Diuretiklar
+- Giperventilyatsiya
+- Gipokaliyemiya
+= HCO₃⁻ < 22 mmol/l.
+
+# Metabolik atsidozda qanday nafas kuzatiladi?
++ Kussmaul nafasi
+- Cheyn–Stoks nafasi
+- Biot nafasi
+- Nafas to‘xtashi
+- Sayoz va siyrak nafas
+= Kompensator giperventilyatsiya.
+
+# Respirator alkaloz sabablarini ko‘rsating.
++ Xavotir
++ Baland tog‘
++ Isitma
+- Opioidlar
+- SOO‘K
+- Diabetik ketoatsidoz
+= Giperventilyatsiya; pCO₂ < 35.
+
+# Metabolik alkaloz sabablarini ko‘rsating.
++ Ko‘p qusish
++ Diuretiklar
++ Gipokaliyemiya
+- Diareya
+- Laktatatsidoz
+- Buyrak yetishmovchiligi
+= HCO₃⁻ > 26 mmol/l.
+
+# Ko‘p qusishda qanday buzilish rivojlanadi?
++ Metabolik alkaloz
+- Metabolik atsidoz
+- Respirator atsidoz
+- Respirator alkaloz
+- Buzilish bo‘lmaydi
+= HCl yo‘qotiladi.
+
+# Metabolik atsidozni davolashda asosiy yondashuv qanday?
++ Sababini bartaraf etish
+- Faqat natriy gidrokarbonatni katta dozada tez yuborish
+- Ammoniy xlorid yuborish
+- Bemorni giperventilyatsiyaga majburlash
+- Diuretiklar berish
+= Ketoatsidozda — insulin va suyuqlik.
+
+# Anion oralig‘i qanday hisoblanadi?
++ Na⁺ dan Cl⁻ va HCO₃⁻ yig‘indisini ayirib
+- Na⁺ ga Cl⁻ ni qo‘shib, HCO₃⁻ ni ayirib
+- K⁺ dan Na⁺ ni ayirib
+- Cl⁻ ni HCO₃⁻ ga bo‘lib
+- Na⁺ ni ikkiga ko‘paytirib, glyukozani qo‘shib
+= Me’yori 8–12 mmol/l.
+
+# Anion oralig‘i oshgan metabolik atsidoz sabablarini ko‘rsating.
++ Diabetik ketoatsidoz
++ Laktatatsidoz
++ Metanol bilan zaharlanish
++ Salitsilatlar bilan zaharlanish
+- Diareya
+- Ichak oqmalari
+- Buyrak kanalchalari atsidozi
+- Ko‘p qusish
+= Qonga organik kislota qo‘shiladi.
+
+# Giperxloremik (anion oralig‘i me’yoridagi) metabolik atsidoz sabablarini ko‘rsating.
++ Diareya
++ Buyrak kanalchalari atsidozi
+- Diabetik ketoatsidoz
+- Etilenglikol bilan zaharlanish
+= HCO₃⁻ yo‘qoladi, o‘rnini Cl⁻ egallaydi.
+
+# Uinter formulasi nima uchun ishlatiladi?
++ Metabolik atsidozda nafas kompensatsiyasi yetarliligini tekshirish uchun
+- Anion oralig‘ini hisoblash uchun
+- Plazma osmolyalligini hisoblash uchun
+- To‘g‘rilangan kalsiyni hisoblash uchun
+- Bufer sig‘imini hisoblash uchun
+= Kutilgan pCO₂ = 1,5·[HCO₃⁻] + 8 ± 2.
+
+# Metabolik atsidozda HCO₃⁻ = 12 mmol/l bo‘lsa, kutilgan pCO₂ qancha?
++ 26 ± 2 mm sim. ust.
+- 40 ± 2 mm sim. ust.
+- 18 ± 2 mm sim. ust.
+- 12 ± 2 mm sim. ust.
+- 34 ± 2 mm sim. ust.
+= 1,5·12 + 8 = 26.
+
+# O‘lchangan pCO₂ Uinter formulasi bo‘yicha kutilganidan yuqori bo‘lsa, nima haqida gapiriladi?
++ Qo‘shimcha respirator atsidoz
+- Qo‘shimcha respirator alkaloz
+- To‘liq kompensatsiya
+- Metabolik alkaloz
+- Laboratoriya xatosi
+= Masalan, bemor charchab nafasi susaygan.
+
+# Kompensatsiyaga oid to‘g‘ri fikrlarni ko‘rsating.
++ Kompensatsiya buzilishni hech qachon to‘liq yo‘qotmaydi
++ pH ni teskari tomonga o‘tkazmaydi
+- Kompensatsiya pH ni doimo teskari tomonga o‘tkazadi
+- Kompensatsiya bir necha soniyada to‘liq bo‘ladi
+= pH me’yorida, lekin ikkala ko‘rsatkich keskin o‘zgargan bo‘lsa — aralash buzilish.
+
+# Alkalozda nima uchun tetaniya belgilari paydo bo‘ladi?
++ Albumin Ca²⁺ ni ko‘proq bog‘lab, ionlangan kalsiy kamayadi
+- Umumiy kalsiy suyakdan chiqib, qonda keskin ortadi
+- Kaliy hujayradan chiqib, giperkaliyemiya rivojlanadi
+- Natriy qonda keskin kamayadi
+- Kalsiy buyrak orqali butunlay chiqib ketadi
+= "Akusher qo‘li", lab atrofi uvishishi.
+
+// ===== Fosfat bufer tayyorlash =====
+# Fosfat bufer tayyorlashda qaysi eritmalar ishlatiladi?
++ 1/15 M KH₂PO₄
++ 1/15 M Na₂HPO₄
+- 0,1 M HCl
+- 0,1 M NaOH
+= Har xil nisbatda aralashtiriladi.
+
+# Na₂HPO₄ va KH₂PO₄ 8 : 2 nisbatda aralashtirilsa, pH qancha bo‘ladi?
++ 7,4
+- 6,2
+- 6,8
+- 8,0
+- 5,8
+= 6,8 + lg4.
+
+# Na₂HPO₄ va KH₂PO₄ 2 : 8 nisbatda aralashtirilsa, pH qancha bo‘ladi?
++ 6,2
+- 7,4
+- 6,8
+- 5,0
+- 8,2
+= 6,8 + lg0,25.
+
+@ t04_phmetr
+# Rasmdagi asbob nima uchun ishlatiladi?
++ Eritmaning pH ini o‘lchash
+- Eritmaning osmotik bosimini o‘lchash
+- Eritmaning muzlash haroratini o‘lchash
+- Eritmaning optik zichligini o‘lchash
+- Eritmaning qovushqoqligini o‘lchash
+= pH-metr.
+
+@ t04_phmetr
+# Rasmdagi pH-metrning eritmaga botirilgan qismi qanday elektrod?
++ Shisha elektrod
+- Platina vodorod elektrodi
+- Kumush sim
+- Mis plastinka
+- Grafit tayoqcha
+= H⁺ faolligiga sezgir.
+
+# Bufer va suvga bir xil HCl qo‘shilganda kutilgan natija qanday?
++ Suvda pH ≈ 2 ga tushadi, buferda bir necha o‘ndan biriga o‘zgaradi
+- Ikkalasida ham pH ≈ 2 ga tushadi
+- Buferda pH keskin tushadi, suvda o‘zgarmaydi
+- Ikkalasida ham pH o‘zgarmaydi
+- Buferda pH ko‘tariladi
+= Bufer ta’siri.
+
+// ===== Siydik pH i va buyrak =====
+# Buyraklar sutkasiga taxminan qancha H⁺ chiqaradi?
++ 50–100 mmol
+- 1–2 mmol
+- 500–1000 mmol
+- 5–10 mol
+- 0,1 mmol
+= Fosfat bufer va ammoniy holida.
+
+# Kislotali siydikda qanday toshlar hosil bo‘ladi?
++ Urat toshlari
+- Fosfat toshlari
+- Struvit toshlari
+- Faqat kalsiy karbonat toshlari
+- Tosh hosil bo‘lmaydi
+= Siydik kislota kam dissotsilanib kristallanadi.
+
+# Ishqoriy siydikka olib keladigan omillarni ko‘rsating.
++ O‘simlik ovqati
++ Proteus infeksiyasi
+- Go‘shtli ovqat
+- Podagra
+= Fosfat va struvit toshlari xavfi.
+
+# Ammoniogenezda NH₃ qaysi moddadan hosil bo‘ladi?
++ Glutamin
+- Mochevina
+- Kreatinin
+- Siydik kislota
+- Glyukoza
+= Buyrak kanalchalari hujayralarida.
+
+# Ammoniogenezda bitta H⁺ chiqarilganda qonga nima qaytadi?
++ Bitta yangi HCO₃⁻
+- Bitta Cl⁻
+- Bitta NH₄⁺
+- Bitta K⁺
+- Hech narsa qaytmaydi
+= Surunkali atsidozda kuchayadi.
+
+# Qon gazlari talqinida pCO₂ pH bilan qarama-qarshi yo‘nalishda o‘zgarsa, qanday buzilish haqida gapiriladi?
++ Respirator buzilish
+- Metabolik buzilish
+- Aralash buzilish doimo
+- Laboratoriya xatosi
+- Buzilish yo‘q
+= HCO₃⁻ pH bilan bir yo‘nalishda — metabolik.
+
+# pH 7,25, pCO₂ 60 mm sim. ust., HCO₃⁻ 26 mmol/l. Qanday buzilish?
++ Respirator atsidoz
+- Metabolik atsidoz
+- Respirator alkaloz
+- Metabolik alkaloz
+- Me’yor
+= pCO₂ oshgan, HCO₃⁻ hali o‘zgarmagan.
+
+# pH 7,52, pCO₂ 46 mm sim. ust., HCO₃⁻ 36 mmol/l. Qanday buzilish?
++ Metabolik alkaloz
+- Respirator alkaloz
+- Metabolik atsidoz
+- Respirator atsidoz
+- Me’yor
+= HCO₃⁻ oshgan, pCO₂ kompensator ortgan.

@@ -1,0 +1,761 @@
+// FZL 3-mavzu: Nerv tolalari va sinapslar fiziologiyasi
+
+// ===== Neyron va nerv tolasi =====
+# Neyronning axborotni qabul qiluvchi o‘simtalari qaysilar?
++ Dendritlar
+- Akson, chunki u eng uzun va tarmoqlanmagan o‘simta
+- Akson tepachasi, chunki u trigger zona hisoblanadi
+- Ranvye bo‘g‘ilmalari, chunki ularda kanallar zich joylashgan
+- Shvann hujayralari, chunki ular aksonni o‘rab oladi
+= Akson axborotni uzatadi.
+
+# Harakat potensiali neyronning qaysi qismida hosil bo‘ladi?
++ Akson tepachasi
+- Dendritlarning uchki qismlarida, chunki ular axborotni qabul qiladi
+- Neyron tanasining (somaning) markaziy qismida, yadro atrofida
+- Presinaptik terminalda, mediator ajraladigan joyda
+- Miyelin qobig‘i ostida, Shvann hujayralari orasida
+= Boshlang‘ich segment eng past bo‘sag‘aga ega (trigger zona).
+
+# Nima uchun akson tepachasi trigger zona deyiladi?
++ U eng past bo‘sag‘aga ega
+- U miyelin qobig‘i bilan qalin o‘ralgan
+- Unda mediator saqlovchi pufakchalar to‘plangan
+- U dendritlardan axborotni bevosita qabul qilmaydi
+- Unda Na⁺ kanallari umuman bo‘lmaydi
+= Harakat potensiali aynan shu yerda boshlanadi.
+
+# Periferiyada va MNT da miyelin qobig‘ini hosil qiluvchi hujayralarni ko‘rsating.
++ Periferiyada — Shvann hujayralari
++ MNT da — oligodendrotsitlar
+- Periferiyada — astrotsitlar
+- MNT da — Shvann hujayralari
+= Miyelin — lipidlarga boy ko‘p qavatli qobiq.
+
+# Ranvye bo‘g‘ilmalari nima?
++ Miyelin qobig‘ining uzilgan joylari
+- Akson va dendrit tutashgan joylar
+- Neyron tanasidagi yadro atrofidagi sohalar
+- Sinaptik pufakchalar to‘plangan joylar
+- Shvann hujayralarining yadrolari joylashgan sohalar
+= Miyelin har 1–2 mm da uziladi.
+
+# Ranvye bo‘g‘ilmalarida qanday kanallar juda zich joylashgan?
++ Potensialga sezgir Na⁺ kanallari
+- Ligand bilan boshqariladigan N-xolinoretseptorlar
+- Mexanosezgir kanallar va Ca²⁺-ATFaza nasoslari
+- Konneksonlar (tirqishli birikmalar) kanallari
+- Faqat K⁺ “sizish” kanallari
+= Shu sababli HP faqat bo‘g‘ilmalarda hosil bo‘ladi.
+
+@ p38_10
+# Rasmda miyelinli tolaning qaysi tuzilmalari ko‘rsatilgan?
++ Miyelin qobig‘i (Shvann hujayrasi)
++ Ranvye bo‘g‘ilmalari
++ Akson
+- Sinaptik pufakchalar
+- Postsinaptik membrana
+- Sinaptik yoriq
+= Bo‘g‘ilmalar oralig‘i ≈ 1 mm.
+
+@ p38_10
+# Rasmda Ranvye bo‘g‘ilmalari orasidagi masofa taxminan qancha ko‘rsatilgan?
++ ≈ 1 mm
+- ≈ 1 mkm
+- ≈ 10 sm
+- ≈ 1 nm
+- ≈ 50 mm
+= Matnda: miyelin har 1–2 mm da uziladi.
+
+// ===== Erlanger–Gasser tasnifi =====
+# Tola turi va o‘tkazish tezligi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Aα — 70–120 m/s
++ Aδ — 12–30 m/s
++ C — 0,5–2 m/s
+- Aα — 0,5–2 m/s
+- C — 70–120 m/s
+- B — 70–120 m/s
+= B tolalar — 3–15 m/s.
+
+# Eng tez o‘tkazuvchi nerv tolalari qaysilar?
++ Aα
+- C, chunki ular miyelinsiz bo‘lgani uchun qarshilik kam
+- B, chunki ular vegetativ tizimga tegishli
+- Aδ, chunki ular og‘riq signalini tez yetkazadi
+- Aγ, chunki ular muskul duklariga boradi
+= 120 m/s gacha.
+
+# C tolalarning xususiyatlarini ko‘rsating.
++ Miyelinsiz
++ Diametri 0,4–1,2 mkm
++ Sekin og‘riqni o‘tkazadi
+- Tezligi 70–120 m/s
+- Skelet muskullarining motor tolalari
+- Qalin miyelin qobig‘iga ega
+= Postganglionar simpatik tolalar ham C turiga kiradi.
+
+# Vegetativ nerv tizimining preganglionar tolalari qaysi turga kiradi?
++ B
+- Aα, chunki ular eng yo‘g‘on va tez
+- Aβ, chunki ular teri retseptorlaridan boshlanadi
+- C, chunki barcha vegetativ tolalar miyelinsiz
+- Aγ, chunki ular muskul duklariga boradi
+= B tolalar — yupqa miyelinli, 3–15 m/s.
+
+# Teri mexanoretseptorlaridan (teginish, bosim) keluvchi afferent tolalar qaysi turga kiradi?
++ Aβ
+- Aα
+- Aγ
+- B
+- C
+= Diametri 5–12 mkm, tezligi 30–70 m/s.
+
+# Muskul duklariga boruvchi motor tolalar qaysi turga kiradi?
++ Aγ
+- Aα
+- Aβ
+- Aδ
+- B
+= Tezligi 15–30 m/s.
+
+# Tez (o‘tkir) og‘riq va sekin (simillovchi) og‘riq qaysi tolalar orqali o‘tadi?
++ Tez og‘riq — Aδ, sekin og‘riq — C
+- Tez og‘riq — C, sekin og‘riq — Aδ
+- Tez og‘riq — Aα, sekin og‘riq — B
+- Tez og‘riq — B, sekin og‘riq — Aγ
+- Ikkalasi ham faqat C tolalar orqali o‘tadi
+= Aδ — miyelinli, 12–30 m/s; C — miyelinsiz, 0,5–2 m/s.
+
+# O‘tkazish tezligi qaysi omillarga bog‘liq?
++ Tola diametri
++ Miyelin qalinligi
+- Mediator turi
+- Neyron tanasining hajmi
+= Tola qancha yo‘g‘on va miyelini qalin bo‘lsa, tezlik shuncha yuqori.
+
+# Ko‘nikma: ikki nuqta orasidagi masofa 50 mm, HP lar orasidagi vaqt 0,5 ms. Tola turi qaysi?
++ Aα
+- C, chunki tezlik 0,5–2 m/s oralig‘ida
+- B, chunki tezlik 3–15 m/s oralig‘ida
+- Aδ, chunki tezlik 12–30 m/s oralig‘ida
+- Aγ, chunki tezlik 15–30 m/s oralig‘ida
+= v = 50 mm / 0,5 ms = 100 m/s — Aα (70–120 m/s).
+
+# Nerv tolasida o‘tkazish tezligi qanday hisoblanadi?
++ Masofani vaqtga bo‘lish (mm/ms = m/s)
+- Vaqt / masofa (ms/mm)
+- Masofa × vaqt (mm × ms)
+- Amplituda / vaqt (mV/ms)
+- Diametr × masofa (mkm × mm)
+= Natija Erlanger–Gasser jadvali bilan solishtiriladi.
+
+// ===== O‘tkazish mexanizmi =====
+# Nerv tolasida qo‘zg‘alish qanday mexanizm bilan tarqaladi?
++ Mahalliy (aylanma) toklar orqali
+- Mediatorning tola bo‘ylab diffuziyasi orqali
+- Na⁺/K⁺-nasosning tola bo‘ylab ketma-ket ishlashi orqali
+- Miyelin qobig‘idagi lipidlarning elektr o‘tkazishi orqali
+- Gormonlarning akson ichida tashilishi orqali
+= Qo‘zg‘algan va qo‘shni soha orasidagi toklar qo‘shni sohani KDD gacha depolyarizatsiyalaydi.
+
+# Qo‘zg‘algan soha ichki yuzasi qo‘shni qo‘zg‘almagan sohaga nisbatan qanday zaryadlangan?
++ Musbat
+- Manfiy
+- Neytral
+- Bir xil zaryadlangan
+- Navbatma-navbat o‘zgaradi
+= Shu farq mahalliy toklarni hosil qiladi.
+
+# Miyelinsiz tolada qo‘zg‘alish qanday o‘tkaziladi?
++ Uzluksiz
+- Saltator, bo‘g‘ilmadan bo‘g‘ilmaga sakrab
+- Faqat elektrotonik, so‘nish bilan
+- Sinapslar orqali, mediator yordamida
+- Faqat bir tomonga, retseptordan markazga
+= Har bir qo‘shni bo‘lak ketma-ket qo‘zg‘aladi; tezlik past.
+
+# Saltator o‘tkazishning xususiyatlarini ko‘rsating.
++ HP faqat Ranvye bo‘g‘ilmalarida hosil bo‘ladi
++ Tezlik 50 martagacha oshadi
++ Energiya tejaladi
+- Qo‘zg‘alish har bir membrana bo‘lagida hosil bo‘ladi
+- Miyelinsiz tolalarga xos
+- Na⁺/K⁺-nasos butun membrana bo‘ylab ishlaydi
+= Miyelin elektr izolyator vazifasini bajaradi.
+
+# Saltator o‘tkazishda qo‘zg‘alish nechta bo‘g‘ilmani oshib o‘ta oladi?
++ 2–3 tagacha
+- Faqat bittasini, hech qachon oshib o‘tmaydi
+- 50–100 tagacha
+- Bo‘g‘ilmalarni oshib o‘tmaydi, internodlarda hosil bo‘ladi
+- Faqat oxirgi bo‘g‘ilmaga to‘g‘ridan-to‘g‘ri o‘tadi
+= Xavfsizlik zahirasi yuqori.
+
+# Nima uchun saltator o‘tkazishda energiya tejaladi?
++ Ion oqimi va Na⁺/K⁺-nasos ishi faqat bo‘g‘ilmalarda
+- Miyelin ATF sintez qilib, tolaga yetkazib beradi
+- Bo‘g‘ilmalarda K⁺ kanallari umuman bo‘lmaydi
+- Harakat potensiali amplitudasi kamayadi
+- Mediator sarfi kamayadi
+= Ionlar oqimi faqat bo‘g‘ilmalarda kuzatiladi.
+
+@ p39_11
+# Rasmning I va II qismlarida qo‘zg‘alish o‘tkazilishining qaysi turlari ko‘rsatilgan?
++ I — uzluksiz, II — saltator
+- I — saltator, II — uzluksiz
+- I — kimyoviy sinaps, II — elektr sinaps
+- I — elektrotonik, II — dekrementli
+- Ikkalasi ham uzluksiz o‘tkazish
+= II — miyelinli tola, toklar bo‘g‘ilmadan bo‘g‘ilmaga.
+
+@ p39_11
+# Rasmning II qismida mahalliy toklar qayerga yo‘naltirilgan?
++ Qo‘shni Ranvye bo‘g‘ilmalariga
+- Miyelin qobig‘ining ichki qavatlariga
+- Membrananing har bir qo‘shni bo‘lagiga
+- Akson tepachasiga qaytib
+- Shvann hujayrasining yadrosiga
+= Miyelin bilan qoplangan qism izolyatsiyalangan.
+
+# Demiyelinizatsiya kasalliklarini ko‘rsating.
++ Tarqoq skleroz
++ Giyen–Barre sindromi
+- Miasteniya
+- Botulizm
+= Saltator o‘tkazish buziladi.
+
+# Demiyelinizatsiyada qanday o‘zgarishlar kuzatiladi?
++ Impulslar sekinlashadi yoki to‘xtaydi
++ Falajlik va sezgi buzilishi
++ ENMG da tezlik pasayadi
+- Saltator o‘tkazish tezlashadi
+- Sinaptik kechikish qisqaradi
+- N-xolinoretseptorlarga autoantitelalar hosil bo‘ladi
+= Ko‘rishning yomonlashishi ham mumkin.
+
+// ===== O‘tkazish qonunlari =====
+# Nervda qo‘zg‘alish o‘tkazilishi qonunlarini ko‘rsating.
++ Anatomik va fiziologik butunlik
++ Ikki tomonlama o‘tkazish
++ Alohida o‘tkazish
++ Nisbiy charchamaslik
+- Sinaptik kechikish
+- Bir tomonlama o‘tkazish
+- Mediatorga sezuvchanlik
+- Tez charchash
+= So‘nmasdan o‘tkazish ham shu qonunlarga kiradi.
+
+# Mahalliy anesteziya nervda o‘tkazishning qaysi qonuniga asoslangan?
++ Fiziologik butunlik
+- Ikki tomonlama o‘tkazish, chunki impuls ikkala tomonga ketadi
+- Alohida o‘tkazish, chunki har bir tola mustaqil ishlaydi
+- Nisbiy charchamaslik, chunki nerv uzoq ishlaydi
+- So‘nmasdan o‘tkazish, chunki amplituda kamaymaydi
+= Sovutish, novokain, bog‘lash o‘tkazishni to‘xtatadi.
+
+# Tolaning o‘rtasi ta’sirlansa, qo‘zg‘alish qanday tarqaladi?
++ Ikkala tomonga
+- Faqat markazga (retseptordan miyaga)
+- Faqat periferiyaga (markazdan effektorga)
+- Faqat qo‘shni tolalarga ko‘ndalang
+- Umuman tarqalmaydi
+= Ikki tomonlama o‘tkazish qonuni.
+
+# Organizmda qo‘zg‘alishning bir tomonlama yo‘nalishini nima ta’minlaydi?
++ Sinapslar
+- Miyelin qobig‘i, chunki u impulsni bir yo‘nalishga yo‘naltiradi
+- Ranvye bo‘g‘ilmalari, chunki ularda Na⁺ kanallari zich
+- Akson tepachasi, chunki u faqat chiquvchi signal hosil qiladi
+- Nerv tolasining diametri, chunki u tomon bo‘yicha o‘zgaradi
+= Nerv tolasining o‘zi ikki tomonlama o‘tkazadi.
+
+# Alohida (izolyatsiyalangan) o‘tkazishning ahamiyati nimada?
++ Har bir muskul va retseptorning aniq, alohida innervatsiyasi
+- Qo‘zg‘alishning qo‘shni tolalarga tarqalib, kuchayishi
+- Nervning soatlab ta’sirlansa ham charchamasligi
+- Impuls amplitudasining tola bo‘ylab kamaymasligi
+- Tolaning ikkala tomonga qo‘zg‘alish o‘tkazishi
+= Miyelin va to‘qima suyuqligining qarshiligi hisobiga.
+
+# Nervning nisbiy charchamasligi nima bilan tushuntiriladi?
++ Bitta impulsda kam energiya sarflanadi
+- Nervda mediator zahirasi juda katta
+- Nerv tolasining absolyut refrakter davri yo‘q
+- Nerv tolalari doimiy ravishda yangilanadi
+- Nervda akkomodatsiya umuman rivojlanmaydi
+= Vvedenskiy tajribasi bilan isbotlangan.
+
+# Nima uchun harakat potensiali amplitudasi tola bo‘ylab kamaymaydi?
++ HP tolaning har bir nuqtasida qaytadan hosil bo‘ladi
+- Miyelin qobig‘i potensialni kuchaytirib boradi
+- Na⁺/K⁺-nasos tola bo‘ylab ionlarni yig‘ib boradi
+- Mahalliy javob kabi summatsiyalanadi
+- Akson tepachasi doimiy tok yuborib turadi
+= So‘nmasdan o‘tkazish qonuni.
+
+// ===== Parabioz =====
+# Parabioz tushunchasini kim kiritgan?
++ N.Ye. Vvedenskiy
+- A.A. Uxtomskiy, ritmni o‘zlashtirish tushunchasi bilan
+- Ch. Sherrington, sinaps atamasi bilan birga
+- I.M. Sechenov, markaziy tormozlanish bilan birga
+- B.F. Verigo, katod depressiyasi bilan birga
+= 1901-yil.
+
+# “Parabioz” so‘zining ma’nosi qanday?
++ Hayot yonida
+- Birikish, qo‘shilish
+- Tabiat haqidagi ta’limot
+- Ichki muhit doimiyligi
+- Qo‘zg‘alishning tarqalishi
+= Nervning zararlangan qismidagi o‘ziga xos holat.
+
+# Parabioz chaqiruvchi omillarni ko‘rsating.
++ KCl
++ Novokain (mahalliy anestetik)
++ Efir
+- Ringer eritmasi
+- Atsetilxolin
+- Glyukoza
+= Sovuq ham parabioz chaqiradi.
+
+# Parabiozda nervning qaysi xossasi asosan pasayadi?
++ Labillik
+- Ikki tomonlama o‘tkazish qobiliyati
+- Alohida o‘tkazish qobiliyati
+- Miyelin qalinligi
+- Tola diametri
+= Labillik pasaygani sababli impulslar refrakter davrga tushadi.
+
+# Parabioz fazalarining to‘g‘ri ketma-ketligini ko‘rsating.
++ Tenglashtiruvchi → paradoksal → tormozlovchi
+- Paradoksal → tenglashtiruvchi → tormozlovchi
+- Tormozlovchi → paradoksal → tenglashtiruvchi
+- Tenglashtiruvchi → tormozlovchi → paradoksal
+- Paradoksal → tormozlovchi → tenglashtiruvchi
+= Tiklanishda fazalar teskari tartibda o‘tadi.
+
+# Parabiozning tenglashtiruvchi (provizor) fazasida nima kuzatiladi?
++ Kuchli va kuchsiz ta’sirotga bir xil javob
+- Kuchsiz ta’sirotga kuchliga nisbatan katta javob
+- Hech qanday ta’sirotga javob yo‘q
+- Kuchli ta’sirotga javob me’yordan katta
+- Kuchsiz ta’sirotga javob yo‘q, kuchliga bor
+= Kuchli ta’sirotga javob kuchsizlanadi.
+
+# Paradoksal fazaning xususiyati nima?
++ Kuchsiz ta’sirotga javob kuchli ta’sirotga nisbatan kattaroq
+- Kuchli va kuchsiz ta’sirotlarga javoblar tenglashadi
+- Hech qanday ta’sirotga javob bo‘lmaydi
+- Kuchli ta’sirotga javob me’yordan ham katta
+- Faqat kuchli ta’sirotga javob bo‘ladi
+= Kuchli (tez-tez) impulslar sohani chuqur tormozlaydi.
+
+# Tormozlovchi fazaning mexanizmi nima?
++ Doimiy depolyarizatsiya va Na⁺ kanallari inaktivatsiyasi
+- Membrananing kuchli giperpolyarizatsiyasi va KDD pasayishi
+- Mediator zahirasining tugashi va retseptorlar desensitizatsiyasi
+- Miyelin qobig‘ining yemirilishi
+- K⁺ kanallarining to‘liq yopilishi
+= Qo‘zg‘alish o‘tmaydi.
+
+@ p40_12
+# Rasmning B qismida pastki qatordagi (1) yozuvda hech qanday javob yo‘q. Bu qaysi faza?
++ Tormozlovchi
+- Tenglashtiruvchi
+- Paradoksal
+- Provizor
+- Me’yoriy holat
+= Kuchli ham, kuchsiz ham ta’sirotga javob yo‘q.
+
+@ p40_12
+# Rasmdagi parabioz tajribasida parabiotik soha qanday hosil qilinadi?
++ Nervga KCl yoki novokain shimdirilgan paxta qo‘yiladi
+- Nerv qaychi bilan to‘liq kesib qo‘yiladi
+- Muskulga Ringer eritmasi tomiziladi
+- Nervga doimiy tok anodi uzoq qo‘yiladi
+- Nerv ip bilan mahkam bog‘lab qo‘yiladi
+= Ta’sirlovchi elektrodlar parabiotik sohadan yuqoriroqqa qo‘yiladi.
+
+# Vvedenskiy parabiozni qanday holat deb hisoblagan?
++ Lokallashgan, statsionar qo‘zg‘alish
+- Nervning qaytmas o‘limi va nekrozi
+- Tormozlanishdan butunlay farq qiluvchi alohida jarayon
+- Sinapsdagi mediator zahirasining tugashi
+- Miyelin qobig‘ining yemirilishi
+= Tormozlanish qo‘zg‘alishning maxsus shakli bo‘lishi mumkin.
+
+# Parabiozning qaytar jarayon ekanini nima ko‘rsatadi?
++ Omil olib tashlansa funksiya tiklanadi
+- Fazalar faqat bir yo‘nalishda o‘tadi
+- Nerv to‘liq nekrozga uchraydi
+- Muskul bevosita ta’sirlanganda ham qisqarmaydi
+- Tormozlovchi fazadan keyin nerv o‘ladi
+= Yuvilgandan keyin fazalar teskari tartibda o‘tadi.
+
+# Novokain yuborilganda mahalliy anesteziyada fazalar qanday kechadi?
++ Avval kuchli og‘riq impulslari o‘tmaydi, keyin barcha impulslar to‘xtaydi
+- Avval barcha impulslar to‘xtaydi, keyin faqat kuchsizlari o‘tadi
+- Faqat tenglashtiruvchi faza kuzatiladi va u uzoq saqlanadi
+- Avval sezgi kuchayadi, keyin o‘zgarishsiz qoladi
+- Fazalar kuzatilmaydi, o‘tkazish birdaniga to‘xtaydi
+= Paradoksal, keyin tormozlovchi faza.
+
+// ===== Sinaps tuzilishi va tasnifi =====
+# “Sinaps” atamasini kim kiritgan?
++ Charlz Sherrington
+- N.Ye. Vvedenskiy
+- I.P. Pavlov
+- A. Xodjkin
+- L. Galvani
+= Yunoncha synapsis — birikish.
+
+# Har qanday sinapsning tarkibiy qismlarini ko‘rsating.
++ Presinaptik membrana
++ Sinaptik yoriq
++ Postsinaptik membrana
+- Ranvye bo‘g‘ilmasi
+- Miyelin qobig‘i
+- Akson tepachasi
+= Sinaps — qo‘zg‘alishni bir hujayradan ikkinchisiga o‘tkazuvchi tuzilma.
+
+# Tuzilmalar orasidagi joylashuviga ko‘ra sinaps turlarini ko‘rsating.
++ Akso-dendritik
++ Akso-somatik
++ Akso-aksonal
++ Dendro-dendritik
+- Xolinergik
+- Adrenergik
+- Qo‘zg‘atuvchi
+- Tormozlovchi
+= Mediator va samara bo‘yicha alohida tasniflar bor.
+
+# Periferik sinapslarga misollarni ko‘rsating.
++ Nerv-muskul
++ Nerv-bez
++ Vegetativ ganglionlardagi
+- Bosh miya po‘stlog‘idagi
+- Orqa miya kulrang moddasidagi
+- Miyachadagi
+= Markaziy sinapslar MNT da joylashgan.
+
+# Mediator va sinaps turi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Atsetilxolin — xolinergik
++ Noradrenalin — adrenergik
++ GAMK — GAMK-ergik
+- Atsetilxolin — adrenergik
+- Noradrenalin — glitsinergik
+- Glutamat — xolinergik
+= Dofaminergik, serotoninergik, peptidergik sinapslar ham bor.
+
+# Elektr sinapslarining xususiyatlarini ko‘rsating.
++ Yoriq juda tor (2–4 nm)
++ Konneksonlar orqali bog‘lanish
++ Kechikishsiz o‘tkazish
+- Yoriq kengligi 20–50 nm
+- Mediator orqali o‘tkazish
+- Faqat bir tomonlama o‘tkazish
+= Qo‘zg‘alish ikki tomonlama o‘tadi.
+
+# Elektr sinapslari qayerlarda uchraydi?
++ Yurak muskulida
++ Silliq muskullarda
++ MNT ning ba’zi qismlarida
+- Skelet nerv-muskul sinapsida
+- Teri retseptorlarida
+- Vegetativ ganglionlarda (asosan)
+= Odamda sinapslarning aksariyati kimyoviy.
+
+// ===== Kimyoviy sinaps =====
+# Kimyoviy sinapsda sinaptik yoriq kengligi qancha?
++ 20–50 nm
+- 2–4 nm
+- 200–500 nm
+- 1–2 mm
+- 0,1–0,5 nm
+= Elektr sinapsda 2–4 nm.
+
+# Kvant nima?
++ Bitta pufakchadagi mediator miqdori
+- Bitta impulsda ajraladigan barcha mediator miqdori
+- Postsinaptik membranadagi retseptorlar soni
+- Sinaptik yoriqning kengligi
+- Bitta Ca²⁺ kanali o‘tkazadigan ionlar soni
+= Atsetilxolinning bir kvanti ≈ 5–10 ming molekula.
+
+# Atsetilxolinning bir kvanti nechta molekuladan iborat?
++ ≈ 5–10 ming
+- ≈ 5–10 ta
+- ≈ 100–300 ta
+- ≈ 1 million
+- ≈ 50 ta
+= Bir impulsda 100–300 kvant ajraladi.
+
+# Miniatyur potensiallar nima?
++ Tinch holatda o‘z-o‘zidan ajralgan pufakchalar hosil qilgan kichik potensial
+- Bir impulsda 100–300 kvant ajralishidan hosil bo‘lgan potensial
+- Muskul tolasida hosil bo‘lgan harakat potensiali
+- Akson tepachasida hosil bo‘lgan trigger potensiali
+- Parabiotik sohada hosil bo‘lgan doimiy depolyarizatsiya
+= Ular kichik va qo‘zg‘alish chaqirmaydi.
+
+# Nerv-muskul sinapsining mediatori va postsinaptik retseptori qaysi?
++ Atsetilxolin; N-xolinoretseptor (nikotinik)
+- Noradrenalin; α-adrenoretseptor
+- Atsetilxolin; M-xolinoretseptor
+- Glutamat; NMDA-retseptor
+- GAMK; GAMK-A retseptor
+= N-xolinoretseptor — ligand bilan boshqariladigan kation kanali.
+
+# Mediator ajralishi (ekzotsitoz) uchun qaysi ion kirishi zarur?
++ Ca²⁺
+- Na⁺, chunki u terminalni depolyarizatsiyalaydi
+- K⁺, chunki u terminalni repolyarizatsiyalaydi
+- Cl⁻, chunki u pufakchalarni membranaga tortadi
+- Mg²⁺, chunki u ATF faolligini oshiradi
+= HP kelganda potensialga sezgir Ca²⁺ kanallari ochiladi.
+
+# Bir impulsda nerv-muskul sinapsida nechta kvant atsetilxolin ajraladi?
++ 100–300
+- 1–2
+- 5–10 ming
+- 10–20
+- 1 million
+= Bir kvant ≈ 5–10 ming molekula.
+
+# Nerv-muskul sinapsida qo‘zg‘alish o‘tkazilish bosqichlarini to‘g‘ri tartibda ko‘rsating.
++ HP keladi → Ca²⁺ kiradi → AX ajraladi → retseptorga birikadi → OPP → muskul HP
+- Ca²⁺ kiradi → HP keladi → retseptorga birikadi → AX ajraladi → OPP → muskul HP
+- HP keladi → AX ajraladi → Ca²⁺ kiradi → OPP → retseptorga birikadi → muskul HP
+- AX ajraladi → HP keladi → OPP → Ca²⁺ kiradi → retseptorga birikadi → muskul HP
+- HP keladi → retseptorga birikadi → Ca²⁺ kiradi → AX ajraladi → muskul HP → OPP
+= “Kel–Kir–Chiq–Bog‘–Och–Buz”.
+
+# Oxirgi plastinka potensialining (OPP) xossalarini ko‘rsating.
++ Darajali
++ Summatsiyalanadi
+- “Bo‘ladi yoki yo‘q” tamoyiliga bo‘ysunadi
+- So‘nmasdan tarqaladi
+= U mahalliy javob kabi.
+
+# Atsetilxolin sinapsda qanday inaktivatsiyalanadi?
++ AXE bilan xolin va sirka kislotasiga parchalanadi
+- Presinaptik terminalga butunligicha qayta so‘riladi
+- MAO fermenti bilan oksidlanib parchalanadi
+- Qon oqimi bilan jigarga olib ketiladi
+- Postsinaptik membranada uzoq vaqt bog‘langan holda qoladi
+= 1–2 ms ichida; xolin yangi AX sinteziga sarflanadi.
+
+# Xolin parchalangandan keyin qanday taqdirga uchraydi?
++ Presinaptik terminalga qaytib, yangi AX sinteziga sarflanadi
+- Postsinaptik membranada to‘planib, retseptorlarni bloklaydi
+- Siydik bilan o‘zgarmagan holda chiqariladi
+- Muskul tolasiga kirib, glikogenga aylanadi
+- Sinaptik yoriqda qolib, miniatyur potensiallar hosil qiladi
+= Qayta foydalanish mexanizmi.
+
+# Nerv-muskul sinapsining xavfsizlik omili nimani bildiradi?
++ OPP zarur miqdordan 3–4 marta katta
+- Sinaps faqat har ikkinchi impulsni o‘tkazadi
+- Sinaptik kechikish 3–4 marta qisqargan
+- Mediator faqat 3–4 kvant miqdorida ajraladi
+- Retseptorlar soni zarur miqdordan 3–4 marta kam
+= Me’yorda har bir motor impuls muskul tolasini albatta qo‘zg‘atadi.
+
+@ p41_13
+# Rasmdagi sxemada 2-bosqichda nima sodir bo‘ladi?
++ Ca²⁺ kanallari ochilib, Ca²⁺ ionlari terminalga kiradi
+- Mediator sinaptik yoriq orqali diffuziyalanadi
+- Pufakchalar ekzotsitoz bilan mediatorni ajratadi
+- Mediator postsinaptik retseptorlar bilan birikadi
+- Mediator ferment bilan inaktivatsiyalanadi
+= Ca²⁺ kirishi ekzotsitoz uchun zarur.
+
+@ p41_13
+# Rasmda keltirilgan mediator inaktivatsiyasi yo‘llarini ko‘rsating.
++ Ferment bilan parchalanish
++ Qayta qamrab olish
++ Diffuziya
+- Postsinaptik membranada to‘planish
+- Ekzotsitoz
+- Ca²⁺ bilan bog‘lanish
+= 7-bosqich.
+
+@ p41_13
+# Rasmdagi sxemaga ko‘ra qo‘zg‘atuvchi postsinaptik potensial (QPSP) qanday jarayon?
++ Depolyarizatsiya
+- Giperpolyarizatsiya
+- Repolyarizatsiya
+- Overshut
+- Iz giperpolyarizatsiyasi
+= TPSP — giperpolyarizatsiya.
+
+@ p42_14
+# Rasmda nerv-muskul sinapsidagi qaysi tuzilmalar ko‘rsatilgan?
++ Atsetilxolin pufakchalari
++ Potensialga sezgir Ca²⁺ kanali
++ Atsetilxolinesteraza
+- Ranvye bo‘g‘ilmasi
+- Konnekson
+- Shvann hujayrasining yadrosi
+= Postsinaptik membranada AX bilan boshqariladigan kation kanallari.
+
+// ===== Kimyoviy sinaps xossalari =====
+# Kimyoviy sinapslarning xossalarini ko‘rsating.
++ Bir tomonlama o‘tkazish
++ Sinaptik kechikish
++ Past labillik
++ Tez charchash
+- Ikki tomonlama o‘tkazish
+- Nisbiy charchamaslik
+- Kechikishsiz o‘tkazish
+- Kimyoviy moddalarga befarqlik
+= Summatsiya va facilitatsiya ham xos.
+
+# Nima uchun kimyoviy sinaps qo‘zg‘alishni bir tomonlama o‘tkazadi?
++ Mediator faqat presinaptik terminalda ajraladi
+- Postsinaptik membranada Na⁺ kanallari bo‘lmaydi
+- Sinaptik yoriq faqat bir tomonga qarab kengayadi
+- Presinaptik membranada retseptorlar ko‘p joylashgan
+- Miyelin qobig‘i impulsni bir tomonga yo‘naltiradi
+= Retseptorlar faqat postsinaptik membranada.
+
+# Bitta sinapsdagi sinaptik kechikish qancha?
++ 0,2–0,5 millisekund
+- 5–10 ms
+- 250–300 ms
+- 0,001 ms
+- 1–2 s
+= Mediator ajralishi, diffuziyasi, retseptorga birikishi uchun vaqt.
+
+# Sinapsning tez charchashi sabablarini ko‘rsating.
++ Mediator zahirasining kamayib ketishi
++ Retseptorlar desensitizatsiyasi
+- Miyelin yemirilishi
+- Ranvye bo‘g‘ilmalarining yopilishi
+= Shuning uchun sinaps birinchi charchaydi.
+
+# Facilitatsiya (yengillashish) nima bilan tushuntiriladi?
++ Ketma-ket impulslarda Ca²⁺ to‘planishi
+- Mediator zahirasining tugashi va retseptorlar desensitizatsiyasi
+- Postsinaptik membrananing giperpolyarizatsiyasi
+- AXE fermentining faollashishi
+- Presinaptik terminalda Na⁺ kanallarining yopilishi
+= Mediator ajralishi ortadi.
+
+// ===== Farmakologiya va klinika =====
+# Modda va uning ta’sir joyi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Botulin toksini — AX ajralishi bloki
++ Kurare — N-xolinoretseptorlar raqobatli blokadasi
++ Prozerin — AXE ingibitori
+- Botulin toksini — AXE ingibitori
+- Kurare — AX ajralishini kuchaytiradi
+- Prozerin — N-xolinoretseptorlarni raqobatli bloklaydi
+= Suksametoniy — depolyarizatsiyalovchi blokada.
+
+# Botulizmda qanday falajlik rivojlanadi va nima sababdan?
++ Bo‘shashgan falajlik — AX ajralmaydi
+- Spastik falajlik — AX ortiqcha ajraladi
+- Bo‘shashgan falajlik — AXE haddan tashqari faol
+- Spastik falajlik — retseptorlar doimiy faollashgan
+- Falajlik bo‘lmaydi, faqat tirishish kuzatiladi
+= Botulin toksini AX ajralishini bloklaydi.
+
+# Raqobatli N-xolinoretseptor blokatorlarini ko‘rsating.
++ Tubokurarin
++ Atrakuriy
+- Suksametoniy
+- Prozerin
+= Narkozda muskul relaksatsiyasi uchun ishlatiladi.
+
+# Suksametoniyning (ditilin) ta’siri qanday kechadi?
++ Avval fibrillyatsiya, so‘ngra muskul relaksatsiyasi
+- Avval relaksatsiya, keyin kuchli tirishish
+- Faqat AX ajralishini to‘xtatadi
+- AXE ni qaytmas ingibitsiya qiladi
+- Muskul kuchini uzoq vaqt oshiradi
+= Depolyarizatsiyalovchi blokada.
+
+# AXE ingibitorlarini ko‘rsating.
++ Prozerin
++ Neostigmin
++ Fosfororganik birikmalar
+- Botulin toksini
+- Tubokurarin
+- Suksametoniy
+= Fosfororganik birikmalar qaytmas ingibitorlar.
+
+# Fosfororganik birikmalar bilan zaharlanishda qanday holat kuzatiladi?
++ AX to‘planib, tirishish va falajlik rivojlanadi
+- AX ajralishi to‘xtab, faqat bo‘shashgan falajlik rivojlanadi
+- N-xolinoretseptorlar raqobatli bloklanib, relaksatsiya rivojlanadi
+- Miyelin yemirilib, o‘tkazish tezligi pasayadi
+- Muskul kuchi uzoq vaqt ortib, charchoq yo‘qoladi
+= AXE qaytmas ingibitsiyalanadi.
+
+# Miasteniyada asosiy patogenetik o‘zgarish nima?
++ N-xolinoretseptorlarga autoantitelalar
+- AX ajralishining botulin toksini bilan bloklanishi
+- Miyelin qobig‘ining autoimmun yemirilishi
+- AXE fermentining tug‘ma yetishmovchiligi
+- Ca²⁺ kanallarining haddan tashqari faolligi
+= Retseptorlar soni kamayadi, OPP kichrayadi.
+
+# Miasteniya belgilarini ko‘rsating.
++ Qovoq osilishi
++ Ko‘z oldida ikkilanish
++ Yutishning qiyinlashishi (disfagiya)
+- Muskullarning doimiy tirishishi
+- Sezgining yo‘qolishi
+- Saltator o‘tkazishning tezlashishi
+= Muskullar tez charchaydi.
+
+# Miasteniyani davolashda qanday preparatlar qo‘llaniladi va nima uchun?
++ AXE ingibitorlari — AX miqdorini oshiradi
+- Kurare — retseptorlarni dam oldiradi
+- Botulin toksini — AX ajralishini kamaytiradi
+- Suksametoniy — membranani doimiy depolyarizatsiyalaydi
+- Novokain — Na⁺ kanallarini bloklaydi
+= Masalan, piridostigmin.
+
+// ===== Laboratoriya ishlari =====
+# Nervda alohida o‘tkazish tajribasida qanday natija kutiladi?
++ Faqat ta’sirlangan tolalarning muskullari qisqaradi
+- Nervning qaysi qismi ta’sirlanmasin, barcha muskullar qisqaradi
+- Muskullar qisqarmaydi, chunki sinaps charchaydi
+- Qo‘zg‘alish qo‘shni tolalarga o‘tib, kuchayadi
+- Faqat eng yaqin muskul qisqaradi
+= Qo‘zg‘alish qo‘shni tolalarga o‘tmaydi.
+
+# Parabioz tajribasida ta’sirlovchi elektrodlar qayerga qo‘yiladi?
++ Parabiotik sohadan yuqoriroqqa
+- Bevosita parabiotik soha ustiga
+- Parabiotik soha bilan muskul orasiga
+- Bevosita muskulning o‘ziga
+- Orqa miyaga
+= Impuls parabiotik sohadan o‘tib muskulga yetishi kerak.
+
+# Nerv uzoq ta’sirlanib muskul qisqarishdan to‘xtagach, muskul bevosita ta’sirlansa nima kuzatiladi?
++ Muskul yana qisqaradi
+- Muskul qisqarmaydi, chunki u charchagan
+- Muskul tetanik qisqaradi va bo‘shashmaydi
+- Nerv qayta qo‘zg‘alib, impuls o‘tkazadi
+- Muskulda parabioz rivojlanadi
+= Birinchi bo‘lib nerv-muskul sinapsi charchagan.
+
+# 3-ish natijasiga ko‘ra nerv-muskul preparatining qaysi qismi birinchi charchaydi?
++ Nerv-muskul sinapsi
+- Nerv tolasi, chunki u eng uzun qism
+- Muskul tolasi, chunki u ish bajaradi
+- Ranvye bo‘g‘ilmalari, chunki ularda kanallar zich
+- Akson tepachasi, chunki u HP hosil qiladi
+= Sinapsning labilligi eng past.
+
+# Sinaps sxemasida qaysi tuzilmalar belgilanishi kerak?
++ Presinaptik terminal va pufakchalar
++ Sinaptik yoriq va postsinaptik membrana
++ Ca²⁺ kanallari, retseptorlar, AXE
+- Ranvye bo‘g‘ilmalari va internodlar
+- Neyron yadrosi va Nissl moddasi
+- Miyelin qavatlari va Shvann hujayralari
+= Har bir bosqichga ta’sir qiluvchi modda misoli keltiriladi.

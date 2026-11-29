@@ -1,0 +1,707 @@
+// TKM 7-mavzu: Sirt hodisalari va adsorbsiya. Xromatografiya. Adsorbsiyaga asoslangan sifat reaksiyalari
+
+// ===== Sirt energiyasi va sirt tarangligi =====
+# Sirt qatlamidagi molekulalar nima uchun ortiqcha energiyaga ega?
++ Ularga ichkariga yo‘nalgan teng ta’sir etuvchi kuch ta’sir qiladi
+- Ular har tomondan bir xil kuch bilan tortiladi va muvozanatda turadi
+- Ular faza ichidagi molekulalardan og‘irroq va sekin harakatlanadi
+- Ular doimo ionlangan holatda bo‘ladi
+- Ular atmosfera bosimidan himoyalangan
+= Sirt energiyasi.
+
+# Sirt tarangligi qaysi birliklarda o‘lchanadi?
++ J/m²
++ N/m
+- S/m
+- Pa·s
+= Birlik sirt yuzasiga to‘g‘ri keladigan erkin sirt energiyasi.
+
+# Sistema sirt energiyasini kamaytirishga intilishining ko‘rinishlarini ko‘rsating.
++ Tomchilarning shar shaklini olishi
++ Mayda tomchilarning qo‘shilib yiriklashishi
++ Sirtda sirt tarangligini kamaytiradigan moddalarning to‘planishi
+- Tomchilarning mayda bo‘laklarga o‘z-o‘zidan parchalanishi
+- Sirt yuzasining o‘z-o‘zidan kattalashishi
+- Suyuqlikning idish devorlaridan uzoqlashishi
+= Shar — eng kichik sirt.
+
+# 20 °C da suvning sirt tarangligi taxminan qancha?
++ ≈ 73 mN/m
+- ≈ 22 mN/m
+- ≈ 48 mN/m
+- ≈ 7,3 mN/m
+- ≈ 730 mN/m
+= Juda yuqori.
+
+# Suyuqliklar va sirt tarangligini moslang: qaysilari to‘g‘ri?
++ Suv — ≈ 73 mN/m
++ Qon zardobi — ≈ 45–50 mN/m
++ Etil spirti — ≈ 22 mN/m
+- Etil spirti — ≈ 73 mN/m
+- Suv — ≈ 22 mN/m
+- Qon zardobi — ≈ 100 mN/m
+= Siydik ≈ 64–69, o‘t ≈ 48 mN/m.
+
+# Gey sinamasida siydikda o‘t kislotalari bo‘lsa nima kuzatiladi?
++ Oltingugurt kukuni cho‘kadi
+- Oltingugurt kukuni yuzada qoladi
+- Siydik ko‘k rangga bo‘yaladi
+- Gaz pufakchalari ajraladi
+- Siydik loyqalanadi
+= Sirt tarangligi pasayadi; mexanik sariqlikda musbat.
+
+// ===== Ho‘llanish va kapillyar hodisalar =====
+# Ho‘llanish nimaga bog‘liq?
++ Kogeziya va adgeziya nisbatiga
+- Faqat suyuqlikning rangiga
+- Faqat qattiq jismning massasiga
+- Faqat atmosfera bosimiga
+- Suyuqlikning elektr o‘tkazuvchanligiga
+= Ho‘llanish burchagi θ bilan baholanadi.
+
+# Ho‘llanish burchagi 90° dan kichik bo‘lsa, sirt qanday ataladi?
++ Gidrofil
+- Gidrofob
+- Liofob
+- Neytral
+- Izolyatsiyalangan
+= Sirt suyuqlik bilan ho‘llanadi.
+
+# Gidrofil sirtlarni ko‘rsating.
++ Shisha
++ Kvars
++ Oqsil
+- Parafin
+- Teflon
+- Yog‘
+= θ < 90°.
+
+# Gidrofob sirtlarni ko‘rsating.
++ Parafin
++ Teflon
+- Shisha
+- Kvars
+= θ > 90°.
+
+# Jyuren formulasiga ko‘ra kapillyar qancha ingichka bo‘lsa, suyuqlik qanday ko‘tariladi?
++ Shuncha baland
+- Shuncha past
+- Umuman ko‘tarilmaydi
+- Radiusga bog‘liq emas
+- Faqat gidrofob naychada baland
+= h = 2σ·cosθ / (ρ·g·r).
+
+# Ho‘llovchi suyuqlik ingichka naychada qanday menisk hosil qiladi?
++ Botiq
+- Qavariq
+- Tekis
+- Menisk hosil qilmaydi
+- Qavariq va pastga tushadi
+= Suyuqlik yuqoriga ko‘tariladi.
+
+# Kapillyar hodisalarga asoslangan jarayonlarni ko‘rsating.
++ Barmoqdan qonni shisha kapillyarga olish
++ Doka bog‘lamning yara ajralmasini so‘rishi
++ Qog‘oz xromatografiyasida erituvchining ko‘tarilishi
+- Gemodializda ultrafiltratsiya
+- Kriometriya
+- Elektroliz
+= Gidrofil tolalar orasidagi kapillyarlar.
+
+# Jamen effekti nima?
++ Tomirdagi havo pufagi menisklari qarama-qarshi bosim hosil qilib, qon oqimini to‘sishi
+- Qonning tomir devorini ho‘llamasligi
+- Kapillyarda qonning tez ko‘tarilishi
+- Sirt faol moddalarning qonda to‘planishi
+- Eritrotsitlarning tomir devoriga yopishib, kapillyarlarda tromb hosil qilishi va qon oqimining sekinlashishi
+= Gaz emboliyasi; tizimdagi havo chiqariladi.
+
+// ===== SFM va SNM =====
+# Sirt faol moddalarni ko‘rsating.
++ Spirtlar
++ Sovunlar
++ O‘t kislotalari
++ Fosfolipidlar
+- Natriy xlorid
+- Kaliy nitrat
+- Glyukoza
+- Saxaroza
+= Sirt tarangligini pasaytiradi.
+
+# Sirt nofaol moddalarni ko‘rsating.
++ NaCl
++ KNO₃
++ Anorganik kislotalar
+- Sovunlar
+- Spirtlar
+- Fosfolipidlar
+= Sirt tarangligini biroz oshiradi, manfiy adsorbsiya.
+
+# Sirtga befarq moddalarni ko‘rsating.
++ Glyukoza
++ Saxaroza
+- Natriy dodetsilsulfat
+- Moy kislota
+= Sirt tarangligini deyarli o‘zgartirmaydi.
+
+# Sirt faol moddalar qanday tuzilishga ega?
++ Difil (amfifil)
+- Faqat gidrofil
+- Faqat gidrofob
+- Ion kristall panjarali
+- Metall bog‘li
+= Qutbli va qutbsiz qismlar.
+
+# Dyuklo–Traube qoidasiga ko‘ra radikal bitta CH₂ ga uzayganda sirt faollik qanday o‘zgaradi?
++ 3–3,5 marta ortadi
+- 3–3,5 marta kamayadi
+- O‘zgarmaydi
+- 10 marta ortadi
+- 2 marta kamayadi
+= Chumoli < sirka < propion < moy kislota.
+
+# Gomologik qatorda qaysi kislota eng sirt faol?
++ Moy kislota
+- Chumoli kislota
+- Sirka kislota
+- Propion kislota
+- Ularning faolligi bir xil
+= Radikal eng uzun.
+
+# O‘pka surfaktantining asosiy komponenti qaysi?
++ Dipalmitoilfosfatidilxolin
+- Xolesterin
+- Albumin
+- Glyukoza
+- Natriy xlorid
+= Fosfolipid va oqsillar aralashmasi.
+
+# Laplas qonuniga ko‘ra alveolani yopishtiruvchi bosim qanday ifodalanadi?
++ P = 2σ / r
+- P = σ · r
+- P = r / 2σ
+- P = σ / ρgh
+- P = 2r / σ
+= Surfaktant σ ni pasaytiradi.
+
+# Surfaktant yetishmovchiligi qaysi holatga olib keladi?
++ Chala tug‘ilgan chaqaloqlarda respirator distress-sindrom
+- Kattalarda bronxial astma va surunkali obstruktiv bronxit xuruji
+- Pnevmotoraks
+- O‘pka emboliyasi
+- Kesson kasalligi
+= Davolash — traxeyaga surfaktant yuboriladi.
+
+# SFM turlari va misollarini moslang: qaysilari to‘g‘ri?
++ Anion faol — sovunlar
++ Kation faol — benzalkoniy xlorid
++ Ionlanmaydigan — polisorbatlar (tvinlar)
++ Amfoter — letsitin
+- Anion faol — miramistin
+- Kation faol — natriy dodetsilsulfat
+- Ionlanmaydigan — o‘t kislotalari tuzlari
+- Amfoter — setilpiridiniy xlorid
+= Turi qutbli guruhga bog‘liq.
+
+# Kation faol moddalar qayerda ishlatiladi?
++ Antiseptiklar
++ Konservantlar
+- Yog‘larni emulsiyalovchi yuvish vositalari
+- Liposomalar asosi
+= Mikrob membranasini buzadi.
+
+# Kation faol moddalar nima uchun antiseptik?
++ Mikroblarning manfiy zaryadli membranasiga adsorbsiyalanib, uni buzadi
+- Mikroblarning DNK sini to‘g‘ridan-to‘g‘ri oksidlab, uning replikatsiyasini butunlay to‘xtatadi
+- Mikroblar ichida suvni muzlatadi
+- Mikroblarning ribosomalarini bloklaydi
+- Muhitning pH ini 14 gacha ko‘taradi
+= Benzalkoniy xlorid, xlorgeksidin.
+
+# Kation faol antiseptik sovun bilan birga ishlatilsa nima bo‘ladi?
++ Antiseptik faolsizlanadi
+- Antiseptik ta’siri keskin kuchayadi
+- Teri kuyadi
+- Ko‘pik hosil bo‘lmaydi va boshqa o‘zgarish yo‘q
+- Zaharli gaz ajraladi
+= Qarama-qarshi zaryadli ionlar bog‘lanadi.
+
+# Yuvish ta’sirida nima sodir bo‘ladi?
++ Sirt tarangligi pasayadi
++ Ho‘llanish yaxshilanadi
++ Yog‘ mitsellalar ichiga o‘tadi
+- Yog‘ kimyoviy parchalanib, suvga aylanadi
+- Kir zarrachalari musbat zaryadlanib cho‘kadi
+- Suvning sirt tarangligi keskin oshadi
+= SFM gidrofob qismi bilan yog‘ga, gidrofil qismi bilan suvga yo‘naladi.
+
+// ===== Adsorbsiya turlari =====
+# Sorbsiyaga oid tushunchalarni moslang: qaysilari to‘g‘ri?
++ Adsorbsiya — modda sirtda to‘planadi
++ Absorbsiya — modda sorbentning butun hajmiga singadi
++ Desorbsiya — adsorbsiyalangan modda sirtdan ajraladi
+- Absorbsiya — modda faqat sirtda to‘planadi
+- Desorbsiya — modda hajmga singadi
+- Adsorbsiya — kimyoviy bog‘ doimo uziladi
+= Sorbent yutadi, sorbat yutiladi.
+
+# Suvning CO₂ ni yutishi qanday jarayon?
++ Absorbsiya
+- Adsorbsiya
+- Desorbsiya
+- Xemosorbsiya
+- Xromatografiya
+= Butun hajmga singadi.
+
+# Fizik adsorbsiya va xemosorbsiyani moslang: qaysilari to‘g‘ri?
++ Fizik adsorbsiya — van-der-Vaals kuchlari, qaytar
++ Xemosorbsiya — kimyoviy bog‘, ko‘pincha qaytmas
++ Xemosorbsiya issiqligi — ≈ 40–400 kJ/mol
+- Fizik adsorbsiya — kimyoviy bog‘, qaytmas
+- Xemosorbsiya — van-der-Vaals kuchlari
+- Fizik adsorbsiya issiqligi — ≈ 400–1000 kJ/mol
+= Fizik adsorbsiya issiqligi ≈ 10–40 kJ/mol.
+
+# CaO ning CO₂ ni yutishi qanday jarayon?
++ Xemosorbsiya
+- Fizik adsorbsiya
+- Absorbsiya
+- Desorbsiya
+- Kapillyar kondensatsiya
+= Kimyoviy bog‘ hosil bo‘ladi.
+
+# Harorat oshganda adsorbsiya qanday o‘zgaradi?
++ Kamayadi
+- Ortadi
+- O‘zgarmaydi
+- Nolga tushib, keyin ortadi
+- Faqat xemosorbsiya kamayadi, fizik adsorbsiya cheksiz ortadi
+= Adsorbsiya ekzotermik.
+
+# 1 g faollashtirilgan ko‘mirning g‘ovaklari yuzasi qancha?
++ 500–1500 m²
+- 1–5 m²
+- 10–50 sm²
+- 50 000 m²
+- 1 mm²
+= Adsorbsiya solishtirma sirtga bog‘liq.
+
+// ===== Gibbs tenglamasi =====
+# Gibbs adsorbsiya tenglamasi qanday ifodalanadi?
++ Γ = −(C / RT)·(dσ / dC)
+- Γ = (C₀ − C)·V / m
+- Γ = Γ∞·K·C / (1 + K·C)
+- Γ = K·C^(1/n)
+- Γ = 2σ / r
+= Harakatchan sirt uchun.
+
+# SFM uchun Gibbs adsorbsiyasi qanday?
++ Musbat, modda sirtda to‘planadi
+- Manfiy, modda sirtdan ichkariga ketadi
+- Nolga teng
+- Faqat qattiq sirtda musbat
+- Faqat qizdirilganda musbat
+= dσ / dC manfiy.
+
+# Sirt nofaol moddalar uchun adsorbsiya qanday?
++ Manfiy adsorbsiya
+- Musbat adsorbsiya
+- Xemosorbsiya
+- Polimolekulyar adsorbsiya
+- Ion almashinish adsorbsiyasi
+= Modda sirtdan ichkariga ketadi.
+
+# Konsentratsiya ortganda sirtdagi SFM molekulalari qanday joylashadi?
++ Tik turib, zich monomolekulyar qavat hosil qiladi
+- Tartibsiz holda yotib, sirtda ko‘p qavatli siyrak plyonka hosil qiladi
+- Sirtdan butunlay chiqib ketadi
+- Gorizontal yotib, siyrak joylashadi
+- Kristall panjara hosil qiladi
+= "Palisad"; membrana lipid qavatining asosi.
+
+// ===== Lengmyur, Freyndlix, BET =====
+# Lengmyur nazariyasining asosiy holatlarini ko‘rsating.
++ Adsorbsiya faol markazlarda boradi
++ Har bir markaz bitta molekulani ushlaydi
++ Sirt to‘lganda monomolekulyar qavat hosil bo‘ladi
+- Adsorbsiya cheksiz ko‘p qavat bo‘lib boradi
+- Har bir markaz bir necha molekulani ushlaydi
+- Adsorbsiya haroratga bog‘liq emas
+= Γ = Γ∞·K·C / (1 + K·C).
+
+# Lengmyur tenglamasiga ko‘ra kichik konsentratsiyada adsorbsiya qanday?
++ Konsentratsiyaga proporsional
+- Maksimal qiymatga teng
+- Nolga teng
+- Konsentratsiyaga teskari proporsional
+- Konsentratsiyaning kvadratiga proporsional
+= Γ ≈ Γ∞·K·C.
+
+# Lengmyur tenglamasiga ko‘ra katta konsentratsiyada nima kuzatiladi?
++ Sirt to‘yinadi, Γ ≈ Γ∞
+- Adsorbsiya cheksiz ortadi
+- Adsorbsiya nolga tushadi
+- Desorbsiya boshlanib, Γ manfiy bo‘ladi
+- Adsorbsiya konsentratsiyaga to‘g‘ri proporsional qoladi
+= Monomolekulyar qavat to‘lgan.
+
+@ t07_izoterma
+# Rasmning chap qismidagi egri chiziq nimani ko‘rsatadi?
++ Lengmyur adsorbsiya izotermasini
+- Titrlash egri chizig‘ini
+- Konduktometrik titrlashni
+- Reaksiya tezligining haroratga bog‘liqligini
+- Freyndlixning chiziqli logarifmik grafigini
+= Katta konsentratsiyada Γ∞ ga yaqinlashadi.
+
+@ t07_izoterma
+# Rasmdagi Freyndlix grafigidan qaysi kattaliklar topiladi?
++ lgK (kesma)
++ 1/n (og‘ish)
+- Γ∞
+- Faollanish energiyasi
+= lg(x / m) = lgK + (1/n)·lgC.
+
+@ t07_izoterma
+# Rasmga ko‘ra Freyndlix tenglamasining logarifmik ko‘rinishi qanday grafik beradi?
++ To‘g‘ri chiziq
+- Giperbola
+- Parabola
+- Sinusoida
+- Gorizontal chiziq
+= Og‘ish 1/n ga teng.
+
+# Freyndlix tenglamasi qanday ifodalanadi?
++ x / m = K·C^(1/n)
+- x / m = K·C / (1 + K·C)
+- x / m = (C₀ − C)·V
+- x / m = −C·dσ / dC
+- x / m = 2σ / r
+= Empirik tenglama, o‘rtacha konsentratsiyalar uchun.
+
+# Qattiq sorbentda adsorbsiya miqdori qanday hisoblanadi?
++ Γ = (C₀ − C)·V / m
+- Γ = (C − C₀)·m / V
+- Γ = C₀·C / m
+- Γ = V / (C₀·m)
+- Γ = C₀ + C
+= C₀ — boshlang‘ich, C — muvozanat konsentratsiya.
+
+# 0,1 mol/l eritmaning 100 ml iga 2 g sorbent solindi, muvozanatda 0,06 mol/l qoldi. Adsorbsiya qancha?
++ 2 mmol/g
+- 0,2 mmol/g
+- 4 mmol/g
+- 20 mmol/g
+- 6 mmol/g
+= (0,1 − 0,06)·0,1 / 2 = 0,002 mol/g.
+
+# BET nazariyasi nimani tasvirlaydi?
++ Polimolekulyar (ko‘p qavatli) adsorbsiyani
+- Monomolekulyar adsorbsiyani
+- Elektrolitlar adsorbsiyasini
+- Harakatchan sirtda adsorbsiyani
+- Ion almashinishni
+= Solishtirma sirt yuzasini aniqlashda ishlatiladi.
+
+# Faollashtirilgan ko‘mir zaharlanishda qanday beriladi?
++ Kattalarga ≈ 50 g suspenziya holida, iloji boricha 1 soat ichida
+- Faqat 1–2 tabletka, zaharlanishdan kamida 24 soat o‘tgandan keyin, quruq holda
+- Faqat vena ichiga
+- Faqat ingalyatsiya bilan
+- 1 kg, quruq kukun holida
+= Taxminan 1 g/kg.
+
+# Faollashtirilgan ko‘mir qaysi moddalarni yaxshi bog‘laydi?
++ Paratsetamol
++ Antidepressantlar
++ Alkaloidlar
++ Bakteriya toksinlari
+- Etanol
+- Litiy
+- Temir
+- Kuchli kislotalar
+= Katta, qutbsiz yoki kam qutbli molekulalar.
+
+# Faollashtirilgan ko‘mir qaysi moddalarni deyarli bog‘lamaydi?
++ Spirtlar
++ Metallar ionlari (temir, litiy)
++ Kuchli kislota va ishqorlar
+- Fenobarbital
+- Glikozidlar
+- Zamburug‘ zaharlari
+= Etanol, metanol, etilenglikol.
+
+// ===== Ion almashinish =====
+# Panet–Fayans qoidasiga ko‘ra kristall sirtida qaysi ionlar tanlab adsorbsiyalanadi?
++ Panjaraga kiradigan yoki u bilan izomorf ionlar
+- Faqat eritmadagi eng kichik radiusli va eng harakatchan ionlar
+- Faqat eng ko‘p zaryadli ionlar
+- Faqat kationlar
+- Faqat erituvchi molekulalari
+= Kolloid zarracha zaryadi shunday hosil bo‘ladi.
+
+# AgI kristallari KI ortiqcha bo‘lgan eritmada qaysi ionni adsorbsiyalaydi?
++ I⁻
+- Ag⁺
+- K⁺
+- NO₃⁻
+- H⁺
+= Panjaraga kiradigan ion.
+
+# Ion almashinish adsorbsiyasi nima?
++ Sorbent o‘z ionini berib, ekvivalent miqdorda boshqa ionni oladi
+- Sorbent eritmadagi ionlarni hech narsa bermasdan, butun hajmi bilan yutib oladi
+- Sorbent ionlarni oksidlaydi
+- Ionlar sorbentda kristallanadi
+- Sorbent eritmaga erib ketadi
+= Ionitlar: kationitlar va anionitlar.
+
+# Ionitlar va ularning almashtiradigan ionlarini moslang: qaysilari to‘g‘ri?
++ Kationit (R−SO₃H) — kationlarni
++ Anionit (R−N(CH₃)₃⁺OH⁻) — anionlarni
+- Kationit — anionlarni
+- Anionit — kationlarni
+= Suvni tuzlardan tozalashda.
+
+# Sorbentlar va ularning qo‘llanishini moslang: qaysilari to‘g‘ri?
++ Natriy polistirolsulfonat — giperkaliyemiya
++ Kolestiramin — giperxolesterinemiya
++ Sevelamer — giperfosfatemiya
++ Smektit — diareya
+- Kolestiramin — giperkaliyemiya
+- Sevelamer — giperxolesterinemiya
+- Natriy polistirolsulfonat — giperfosfatemiya
+- Smektit — gipokalsiyemiya
+= Turli mexanizmlar.
+
+# Natriy polistirolsulfonat qanday ta’sir qiladi?
++ Ichakda Na⁺ ni K⁺ ga almashtiradi
+- O‘t kislotalarini bog‘laydi
+- Fosfatlarni bog‘laydi
+- Bakteriya toksinlarini fizik adsorbsiyalaydi
+- Qonni sorbent kolonnadan o‘tkazadi
+= Kationit.
+
+# Kolestiramin qanday ta’sir qiladi?
++ Anionit sifatida o‘t kislotalarini bog‘laydi
+- Kationit sifatida kaliyni bog‘laydi
+- Fosfatlarni bog‘laydi
+- Kislorodni adsorbsiyalaydi
+- Temirni xelatlaydi
+= Giperxolesterinemiya, qichishishda.
+
+# Gemosorbsiya nima?
++ Qonni sorbent kolonnadan o‘tkazish
+- Qonni yarim o‘tkazgich membrana orqali dializ qilish
+- Qonga sorbent yuborish
+- Qonni sentrifugalash
+- Qonni sovitish
+= Og‘ir zaharlanish, jigar yetishmovchiligida.
+
+// ===== Xromatografiya =====
+# Xromatografiya nimaga asoslangan?
++ Komponentlarning harakatsiz va harakatchan fazalar orasida turlicha taqsimlanishiga
+- Komponentlarning har xil haroratda qaynashiga
+- Komponentlarning turli massada cho‘kishiga
+- Komponentlarning elektr maydonida turlicha tezlikda harakatlanishi va tokni turlicha o‘tkazishiga
+- Komponentlarning bir xil tezlikda harakatlanishiga
+= Tanlab adsorbsiya.
+
+# Xromatografiyani kim va qachon kashf etgan?
++ M.S. Svet, 1903-yil
+- A. Verner, 1893-yil
+- I. Lengmyur, 1916-yil
+- J. Gibbs, 1878-yil
+- D.I. Mendeleyev, 1869-yil
+= O‘simlik pigmentlarini bo‘r kolonkasida ajratgan.
+
+# Ajratish mexanizmiga ko‘ra xromatografiya turlarini ko‘rsating.
++ Adsorbsion
++ Ion almashinuvchi
++ Gel-filtratsion
++ Affin
+- Gaz xromatografiyasi
+- Qog‘oz xromatografiyasi
+- Kolonkali
+- Yupqa qatlam
+= Taqsimlovchi ham.
+
+# Gel-filtratsion xromatografiya moddalarni nima bo‘yicha ajratadi?
++ Molekula o‘lchami bo‘yicha
+- Zaryadi bo‘yicha
+- O‘ziga xos bog‘lanish bo‘yicha
+- Rangi bo‘yicha
+- Qaynash harorati bo‘yicha
+= Oqsillarni tozalashda.
+
+# Rf koeffitsienti qanday hisoblanadi?
++ Modda dog‘igacha masofani erituvchi frontigacha masofaga bo‘lib
+- Erituvchi frontigacha masofani modda dog‘igacha masofaga bo‘lib
+- Ikki masofani qo‘shib
+- Modda dog‘igacha masofani vaqtga bo‘lib
+- Dog‘ diametrini plastinka uzunligiga bo‘lib
+= Rf = l / L, ma’lum sharoitda doimiy.
+
+# Dog‘ start chizig‘idan 3 sm, erituvchi fronti 10 sm ga ko‘tarilgan bo‘lsa, Rf qancha?
++ 0,3
+- 3,3
+- 0,7
+- 13
+- 30
+= 3 / 10.
+
+@ t07_xromat
+# Rasmda qanday xromatogramma tasvirlangan?
++ Barg pigmentlarining xromatogrammasi
+- Aminokislotalar xromatogrammasi
+- Qon oqsillari elektroforegrammasi
+- Siydik tuzlari kristallari
+- Lipidlar emulsiyasi
+= M.S. Svet tajribasining zamonaviy ko‘rinishi.
+
+@ t07_xromat
+# Rasmdagi xromatogrammada qaysi pigmentlar ajralgan?
++ Karotinoidlar
++ Xlorofill a
++ Xlorofill b
+- Gemoglobin
+- Bilirubin
+- Melanin
+= Har biri har xil masofaga ko‘tarilgan.
+
+@ t07_xromat
+# Rasmdagi pigmentlar nima uchun turli balandlikda joylashgan?
++ Ularning Rf qiymatlari har xil
+- Ularning rangi har xil bo‘lgani uchun erituvchi ularni tanlaydi
+- Ular turli vaqtda tomizilgan
+- Plastinka notekis kesilgan
+- Ular turli haroratda qizdirilgan
+= Fazalar orasida turlicha taqsimlanadi.
+
+# Klinik xromatografiya usullari va qo‘llanishini moslang: qaysilari to‘g‘ri?
++ YuSSX — glikirlangan gemoglobin (HbA1c)
++ Gaz xromatografiyasi — qondagi etanol
++ Affin xromatografiya — antitelolarni tozalash
++ Yupqa qatlam — fenilketonuriya skriningi
+- Gaz xromatografiyasi — HbA1c
+- YuSSX — faqat gazlarni ajratish
+- Affin xromatografiya — qondagi etanol
+- Yupqa qatlam — vaksinalarni sanoatda tozalash
+= Xromato-mass-spektrometriya — neonatal skrining.
+
+# Kolonkali xromatografiyada modda qanday aniqlanadi?
++ Ushlanish vaqti bo‘yicha
+- Kolonka rangi bo‘yicha
+- Kolonka massasi bo‘yicha
+- Erituvchi hidi bo‘yicha
+- Kolonka harorati bo‘yicha
+= Miqdori cho‘qqi yuzasi bo‘yicha topiladi.
+
+# Xromato-mass-spektrometriya qayerda ishlatiladi?
++ Sud toksikologiyasi
++ Doping-nazorat
++ Neonatal skrining
+- Qon guruhini aniqlash
+- Rentgen tasvir olish
+- Arterial bosimni o‘lchash
+= Moddalarni massa spektri bo‘yicha identifikatsiya qiladi.
+
+# Aminokislota analizatori qaysi xromatografiyaga asoslangan?
++ Ion almashinuvchi
+- Gel-filtratsion
+- Affin
+- Gaz
+- Qog‘oz
+= Ningidrin bilan miqdoran aniqlanadi.
+
+# Affin xromatografiya nimaga asoslangan?
++ O‘ziga xos bog‘lanishga
+- Molekula o‘lchamiga
+- Zaryad ishorasiga
+- Qaynash haroratiga
+- Moddalarning rangiga
+= Kolonkadagi antigenga mos antitelo ushlanadi.
+
+// ===== Adsorbsion sifat reaksiyalari =====
+# Fayans usulida ekvivalent nuqtadan keyin cho‘kma nima uchun pushti rangga bo‘yaladi?
++ AgCl Ag⁺ ni adsorbsiyalab musbat zaryadlanadi va flyuorestsein anionini tortadi
+- AgCl Cl⁻ ni adsorbsiyalab manfiy zaryadlanadi va indikatorni itaradi
+- Flyuorestsein kumush bilan qizil kompleks hosil qiladi va cho‘kadi
+- Eritma pH i keskin ishqoriy bo‘lib qoladi
+- AgCl yorug‘likda parchalanib, metall kumush ajraladi
+= Panet–Fayans qoidasi.
+
+# Ekvivalent nuqtagacha AgCl cho‘kmasi qaysi ionni adsorbsiyalaydi?
++ Cl⁻
+- Ag⁺
+- NO₃⁻
+- Na⁺
+- H⁺
+= Ortiqcha aniqlanadigan ion.
+
+# Adsorbsiyaga asoslangan reaksiyalar va ularning ishlatilishini moslang: qaysilari to‘g‘ri?
++ Titan sarig‘i — Mg²⁺ ni aniqlash
++ Alizarin — Al³⁺ ni aniqlash
++ Kraxmal — yodni aniqlash
++ Kongo qizil — amiloidozni tashxislash
+- Alizarin — Mg²⁺ ni aniqlash
+- Kongo qizil — yodni aniqlash
+- Titan sarig‘i — amiloidozni tashxislash
+- Kraxmal — Al³⁺ ni aniqlash
+= Bo‘yoq cho‘kma yoki tola sirtiga adsorbsiyalanadi.
+
+# Kraxmal bilan yod qanday ko‘k rang beradi?
++ Yod molekulalari amiloza spirali ichiga joylashadi
+- Yod kraxmalni oksidlab, ko‘k gaz hosil qiladi
+- Kraxmal yodni yodidga qaytaradi
+- Yod kraxmal bilan kovalent bog‘ hosil qiladi va cho‘kadi
+- Kraxmal eritmasi yod ta’sirida qaynaydi
+= Ko‘k adsorbsion kompleks.
+
+# Kongo qizil bilan bo‘yalgan amiloid qutblangan nurda qanday rangda ko‘rinadi?
++ Olma-yashil
+- Qizil-to‘q sariq
+- Ko‘k-binafsha
+- Oq
+- Qora
+= β-tuzilmalarga tartibli adsorbsiya.
+
+# Gram bo‘yicha bo‘yashda gram-musbat bakteriyalarda bo‘yoq nima uchun saqlanadi?
++ Gensian binafsha–yod kompleksi qalin peptidoglikan devorda ushlanadi
+- Bo‘yoq bakteriya DNK si bilan kovalent bog‘lanadi
+- Gram-musbat bakteriyalar hujayra devori lipidlardan iborat bo‘lib, spirtda erimaydi va bo‘yoqni yutadi
+- Ular faqat fuksinni yutadi
+- Ularning devori lipidlardan iborat
+= Spirt bilan yuvilmaydi.
+
+// ===== Ko‘nikmalar =====
+# Xromatografiyada start chizig‘i nima bilan chiziladi?
++ Oddiy qalam bilan
+- Sharikli ruchka bilan
+- Flomaster bilan
+- Bo‘yoq bilan
+- Yod eritmasi bilan
+= Plastinka pastidan 1,5–2 sm balandlikda.
+
+# Rangsiz aminokislotalar dog‘ini ochish uchun qaysi reaktiv ishlatiladi?
++ Ningidrin
+- Kraxmal
+- Fenolftalein
+- Kongo qizil
+- Murreksid
+= Purpur rang beradi.
+
+# Fayans usulida qaysi indikatorlar ishlatiladi?
++ Flyuorestsein
++ Eozin
+- Fenolftalein
+- Metiloranj
+= Adsorbsion indikatorlar.
+
+# Fayans usulida qanday muhit bo‘lishi kerak?
++ Neytral yoki kuchsiz kislotali
+- Kuchli ishqoriy
+- Kuchli kislotali (pH 1)
+- Faqat suvsiz organik erituvchi
+- Muhitning ahamiyati yo‘q
+= Flyuorestsein anioni hosil bo‘lishi uchun.

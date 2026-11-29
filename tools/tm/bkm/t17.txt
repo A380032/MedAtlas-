@@ -1,0 +1,816 @@
+// BKM 17-mavzu: Translyatsiya. Genlar ekspressiyasining boshqarilishi
+
+// ===== Genetik kod =====
+# Genetik kodda jami nechta kodon bor?
++ 64
+- 20
+- 61
+- 16
+- 128
+= 4³ = 64.
+
+# Stop-kodonlarni ko‘rsating.
++ UAA
++ UAG
++ UGA
+- AUG
+- UGG
+- GUG
+= Aminokislotani kodlamaydi.
+
+# Start-kodon qaysi va u qaysi aminokislotani kodlaydi?
++ AUG — metionin
+- UAA — metionin
+- AUG — triptofan
+- UGG — metionin
+- GUG — valin (eukariotlarda asosiy start)
+= O‘qish ramkasini belgilaydi.
+
+# Genetik kod xossasi va mazmuni bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Aynigan — bitta aminokislotani bir necha kodon kodlaydi
++ Bir ma’noli — har bir kodon faqat bitta aminokislotani kodlaydi
++ Universal — barcha organizmlarda deyarli bir xil
+- Aynigan — har bir kodon bir nechta aminokislotani kodlaydi
+- Bir ma’noli — har aminokislotaga bitta kodon
+- Universal — har bir turda o‘z kodi bor
+= Triplet, vergulsiz, ustma-ust tushmaydigan.
+
+# Faqat bitta kodon bilan kodlanadigan aminokislotalarni ko‘rsating.
++ Metionin
++ Triptofan
+- Leytsin
+- Serin
+= Aynishning istisnolari.
+
+# Oltita kodon bilan kodlanadigan aminokislotalarni ko‘rsating.
++ Leytsin
++ Serin
++ Arginin
+- Metionin
+- Triptofan
+- Gistidin
+= Eng ko‘p kodonli.
+
+# Genetik kodning “vergulsiz” xossasi nimani bildiradi?
++ Kodonlar orasida ajratuvchi belgilar yo‘q
+- Har bir nukleotid ikki kodonga kiradi
+- Bitta kodon bir nechta aminokislotani kodlaydi va o‘qish ramkasi tasodifiy
+- Kodonlar faqat stop-kodon bilan ajratiladi
+- Kodonlar ikki nukleotidli
+= Ramka start-kodondan belgilanadi.
+
+# Mitoxondriyada genetik kodning farqi qaysi?
++ UGA — triptofan
+- AUG — stop
+- UAA — metionin
+- UGG — stop
+- Kodonlar ikki nukleotidli
+= Universallikdan kichik chetlanish.
+
+# Tebranish (wobble) gipotezasi nimani tushuntiradi?
++ 61 kodonni ≈ 40 xil tRNK o‘qiy olishini
+- Stop-kodonlar sonini
+- Ribosoma tuzilishini
+- Kodonlarning bir-biri bilan ustma-ust tushib, ikki marta o‘qilishini
+- Kepning vazifasini
+= 3-nukleotid juftlashishi erkinroq.
+
+# Inozin antikodonda qaysi nukleotidlar bilan juftlasha oladi?
++ U
++ C
++ A
+- G
+- T
+- I
+= Wobble juftlashish.
+
+# Selenotsistein qaysi kodon bilan kodlanadi?
++ UGA (maxsus kontekstda)
+- AUG
+- UAA
+- UGG
+- UAG (har doim)
+= 21-aminokislota.
+
+// ===== Komponentlar =====
+# tRNK tuzilishi bo‘yicha to‘g‘ri ma’lumotlarni ko‘rsating.
++ Ikkilamchi tuzilish — “beda bargi”
++ Uchlamchi tuzilish — L-shakl
++ 3’-uchida CCA
+- Ikkilamchi tuzilish — qo‘sh spiral
+- 5’-uchida poli(A)
+- Kep tutadi
+= Antikodon halqasi.
+
+# Aminoatsil-tRNK-sintetazalar vazifalarini ko‘rsating.
++ Aminokislotani faollashtiradi
++ Uni tegishli tRNK ga biriktiradi
++ Xato biriktirilgan aminokislotani gidrolizlaydi
+- Peptid bog‘ini hosil qiladi
+- Ribosomani translokatsiya qiladi
+- Stop-kodonni taniydi
+= Translyatsiya aniqligining asosiy kafolati.
+
+# Aminokislota faollanishiga qancha makroergik bog‘ sarflanadi?
++ 2
+- 1
+- 4
+- 0
+- 6
+= ATF → AMF + PPᵢ.
+
+# Ribosomalar bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Prokariotlar — 70S (30S va 50S subbirliklar)
++ Eukariotlar — 80S (40S + 60S)
+- Prokariotlar — 80S (40S + 60S)
+- Eukariotlar — 70S (30S + 50S)
+= Mitoxondriyada 70S tipidagi ribosomalar.
+
+# Subbirlik va rRNK bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ 40S — 18S rRNK
++ 60S — 28S, 5,8S, 5S rRNK
++ 30S — 16S rRNK
+- 40S — 28S rRNK
+- 60S — 18S rRNK
+- 30S — 23S rRNK
+= 50S — 23S, 5S rRNK.
+
+# Ribosoma faol markazlari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ A — yangi kelgan aminoatsil-tRNK
++ P — peptidil-tRNK
++ E — chiqish
+- A — peptidil-tRNK
+- P — chiqish
+- E — aminoatsil-tRNK
+= Uch markaz.
+
+# Oqsil sintezi uchun zarur energiya manbalari bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ ATF — aminokislotalar faollashuvi
++ GTF — initsiatsiya, elongatsiya, terminatsiya
+- ATF — translokatsiya
+- GTF — aminokislotalar faollashuvi
+= Mg²⁺, K⁺ ham zarur.
+
+// ===== Bosqichlar =====
+@ p179_34
+# Rasmga ko‘ra aminokislotalar faollanishi qayerda boradi?
++ Sitozolda
+- Yadroda
+- Mitoxondriyada
+- Lizosomada
+- Golji apparatida
+= Aminoatsil-tRNK-sintetaza.
+
+@ p179_34
+# Rasmga ko‘ra translyatsiya bosqichlarining to‘g‘ri ketma-ketligi qaysi?
++ Faollanish → initsiatsiya → elongatsiya → terminatsiya
+- Initsiatsiya → faollanish → terminatsiya → elongatsiya
+- Elongatsiya → initsiatsiya → faollanish → terminatsiya
+- Terminatsiya → elongatsiya → initsiatsiya → faollanish
+- Faollanish → elongatsiya → initsiatsiya → terminatsiya
+= So‘ng posttranslyatsion modifikatsiya.
+
+@ p179_34
+# Rasmga ko‘ra elongatsiya qadamlarini ko‘rsating.
++ Aminoatsil-tRNK A-markazga keladi
++ Peptidiltransferaza reaksiyasi
++ Translokatsiya
+- Kepga bog‘lanish
+- Stop-kodonni tanish
+- Skanerlash
+= Har bir kodon uchun takrorlanadi.
+
+@ p179_34
+# Rasmga ko‘ra posttranslyatsion modifikatsiyalarni ko‘rsating.
++ Taxlanish
++ Proteoliz
++ Glikozillanish
+- Splaysing
+- Poliadenillanish
+- Kep qo‘shilishi
+= Fosforlanish, gidroksillanish ham.
+
+# Eukariotlarda initsiatsiyada mRNK kepini taniydigan omil qaysi?
++ eIF4E
+- eIF2
+- eEF1α
+- eEF2
+- eRF1
+= Skanerlash boshlanadi.
+
+# Eukariot initsiatsiyasi xususiyatlarini ko‘rsating.
++ 40S subbirlik kepga bog‘lanadi
++ Birinchi AUG gacha skanerlanadi
++ Initsiator — Met-tRNKᵢ
+- Shayn–Dalgarno ketma-ketligi taniladi
+- Initsiator — formilmetionin-tRNK
+- 60S subbirlik birinchi bog‘lanadi
+= Kozak ketma-ketligi.
+
+# Prokariot va eukariot initsiatsiyasi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Prokariotlar — formilmetionin-tRNK, Shayn–Dalgarno
++ Eukariotlar — Met-tRNKᵢ, kepga bog‘liq skanerlash
+- Prokariotlar — kepga bog‘liq skanerlash
+- Eukariotlar — formilmetionin-tRNK va 16S rRNK orqali Shayn–Dalgarno tanish
+= 16S rRNK Shayn–Dalgarnoni taniydi.
+
+# Initsiatsiya kompleksi hosil bo‘lganda Met-tRNKᵢ qaysi markazda joylashadi?
++ P
+- A
+- E
+- Peptidiltransferaza markazida
+- Kepda
+= Keyingi aminoatsil-tRNK A ga keladi.
+
+# Elongatsiya omillari va vazifasi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ eEF1α-GTF — aminoatsil-tRNK ni A-markazga olib keladi
++ eEF2-GTF — translokatsiya
+- eEF1α — translokatsiya
+- eEF2 — aminoatsil-tRNK ni A-markazga olib keladi va kodonni tekshiradi
+= Difteriya toksini eEF2 ni inaktivlaydi.
+
+# Peptidiltransferaza faolligi qaysi molekulaga xos?
++ 28S rRNK
+- 18S rRNK
+- eEF2
+- tRNK
+- mRNK
+= Ribozim; prokariotlarda 23S rRNK.
+
+# Peptidiltransferaza nimani katalizlaydi?
++ Peptidni A-markazdagi aminokislotaning amin guruhiga ko‘chirish
+- Aminokislotani tRNK ga biriktirish
+- Ribosomani mRNK bo‘ylab bitta kodonga siljitib, bo‘sh tRNK ni E-markazga chiqarish
+- Stop-kodonni tanish va relizing-omillarni bog‘lash
+- Kepni tanish
+= Peptid bog‘i hosil bo‘ladi.
+
+# Translokatsiyada nima sodir bo‘ladi?
++ Ribosoma bitta kodonga siljiydi
++ Peptidil-tRNK P-markazga o‘tadi
++ Bo‘sh tRNK E-markazga o‘tadi
+- Aminokislota faollanadi
+- Peptid bog‘i uziladi
+- 60S subbirlik ajraladi
+= eEF2-GTF.
+
+# Har bir peptid bog‘i hosil bo‘lishiga jami qancha makroergik bog‘ sarflanadi?
++ 4
+- 1
+- 2
+- 6
+- 10
+= Faollashuvda 2, elongatsiyada 2 GTF.
+
+# Polisoma nima?
++ Bitta mRNK ni bir vaqtda o‘qiyotgan ko‘plab ribosomalar
+- Bitta ribosomaga bir vaqtda bog‘langan bir nechta turli mRNK molekulalari
+- Ribosomaning katta subbirligi
+- Proteasomalar majmuasi
+- Lizosomalar to‘plami
+= Sintez samaradorligi oshadi.
+
+# Terminatsiya xususiyatlarini ko‘rsating.
++ A-markazga stop-kodon keladi
++ Relizing-omillar bog‘lanadi
++ Peptid suvga ko‘chiriladi
+- Stop-kodonga tRNK bog‘lanadi
+- Peptid yangi aminokislotaga ko‘chiriladi
+- GTF sarflanmaydi
+= Ribosoma subbirliklarga ajraladi.
+
+# Eukariot relizing-omillarini ko‘rsating.
++ eRF1
++ eRF3
+- eIF4E
+- eEF2
+= GTF ishtirokida.
+
+// ===== Posttranslyatsion =====
+# Shaperonlarni ko‘rsating.
++ Hsp70
++ Hsp60 (shaperoninlar)
+- Ubikvitin
+- Proteasoma
+= Noto‘g‘ri taxlanishning oldini oladi.
+
+# Noto‘g‘ri taxlangan oqsillar qanday parchalanadi?
++ Ubikvitin–proteasoma tizimi orqali
+- Ribosomada qayta tarjima qilinib
+- Yadroda DNK ga qo‘shilib
+- Mitoxondriyada oksidlanib
+- Golji apparatida glikozillanib, hujayradan tashqariga sekretsiya qilinib
+= Ubikvitin — parchalash belgisi.
+
+# Taxlanish buzilishi bilan bog‘liq kasalliklarni ko‘rsating.
++ Prion kasalliklari
++ Altsgeymer kasalligi
++ Mukovistsidoz (ΔF508)
+- Gemofiliya A
+- Fenilketonuriya
+- Lesh–Nixan sindromi
+= Parkinson (α-sinuklein) ham.
+
+# Kasallik va agregatsiyalanuvchi oqsil bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Altsgeymer — β-amiloid
++ Parkinson — α-sinuklein (Levi tanachalari)
+- Altsgeymer — α-sinuklein
+- Parkinson — β-amiloid
+= Proteinopatiyalar.
+
+# Sekretor oqsillarni donador ERga yo‘naltiruvchi zarracha qaysi?
++ SRP
+- SSB
+- ORC
+- CAP
+- IRP
+= N-uchidagi signal peptidni taniydi.
+
+# Lizosoma fermentlari lizosomaga qaysi belgi orqali yo‘naltiriladi?
++ Mannoza-6-fosfat
+- Glyukoza-6-fosfat
+- Ubikvitin
+- Signal peptid (N-uchida, ER uchun)
+- 7-Metilguanozin
+= Belgi yo‘qligi — I-hujayra kasalligi.
+
+# I-hujayra kasalligi sababi nima?
++ Mannoza-6-fosfat belgisi yo‘qligi
+- Ubikvitinning yo‘qligi
+- Kollagen molekulalarida prolin va lizin gidroksillanmasligi
+- Protrombin karboksillanmasligi
+- Gistonlar atsetillanmasligi
+= Lizosoma fermentlari hujayradan chiqib ketadi.
+
+# Modifikatsiya va misol bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Qisman proteoliz — proinsulin → insulin
++ γ-Karboksillanish — protrombin
++ Gidroksillanish — kollagen
++ Lipidlanish — Ras oqsillari
+- Qisman proteoliz — kollagen gidroksillanishi
+- γ-Karboksillanish — gistonlar
+- Gidroksillanish — protrombin
+- Lipidlanish — immunoglobulinlar disulfid bog‘lari
+= Atsetillanish — gistonlar.
+
+# Modifikatsiya va zarur vitamin bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Prolin va lizin gidroksillanishi — C vitamini
++ Glutamat γ-karboksillanishi — K vitamini
+- Prolin gidroksillanishi — K vitamini
+- Glutamat qoldiqlarining γ-karboksillanishi — C vitamini (askorbat)
+= Singa va qon ketishi.
+
+# Fosforlanadigan aminokislota qoldiqlarini ko‘rsating.
++ Serin
++ Treonin
++ Tirozin
+- Glitsin
+- Alanin
+- Leytsin
+= Kinazalar ta’sirida.
+
+# Disulfid bog‘lari tutuvchi oqsillarni ko‘rsating.
++ Insulin
++ Immunoglobulinlar
+- Gistonlar
+- Ras oqsillari
+= Sistein qoldiqlari orasida.
+
+// ===== Ingibitorlar =====
+# Antibiotik va ribosoma subbirligi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Streptomitsin — 30S
++ Tetratsiklin — 30S
++ Xloramfenikol — 50S
++ Eritromitsin — 50S
+- Streptomitsin — 50S
+- Tetratsiklin — 80S
+- Xloramfenikol — 30S
+- Eritromitsin — 30S
+= Linezolid — 50S.
+
+# Antibiotik va ta’sir mexanizmi bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Tetratsiklin — aminoatsil-tRNK ning A-markazga bog‘lanishini to‘sadi
++ Xloramfenikol — peptidiltransferazani ingibirlaydi
++ Eritromitsin — translokatsiyani to‘sadi
+- Tetratsiklin — translokatsiyani to‘sadi
+- Xloramfenikol — kodni noto‘g‘ri o‘qitadi
+- Eritromitsin — peptidiltransferazani ingibirlaydi
+= Aminoglikozidlar initsiatsiyani buzadi.
+
+# Aminoglikozidlarning ta’sir mexanizmi nima?
++ Initsiatsiyani buzadi, kodni noto‘g‘ri o‘qitadi
+- Peptidiltransferazani ingibirlaydi
+- Translokatsiyani to‘sadi
+- eEF2 ni ADF-ribozillaydi
+- Aminoatsil-tRNK analogi sifatida zanjirni muddatidan oldin uzadi
+= 30S ga bog‘lanadi.
+
+# Puromitsinning ta’sir mexanizmi nima?
++ Aminoatsil-tRNK analogi sifatida zanjirni muddatidan oldin uzadi
+- 30S subbirlikka bog‘lanadi
+- eEF2 ni inaktivlaydi
+- 28S rRNK dan adeninni olib tashlaydi
+- Faqat eukariot ribosomalarida peptidiltransferaza markazini qaytmas bog‘lab ingibirlaydi
+= Prokariot va eukariotlarda.
+
+# Difteriya toksini qanday ta’sir qiladi?
++ eEF2 ni ADF-ribozillab inaktivlaydi
+- 30S subbirlikka bog‘lanadi
+- Peptidiltransferazani ingibirlaydi
+- 28S rRNK dan adeninni olib tashlaydi
+- mRNK kepini parchalaydi
+= Translokatsiya to‘xtaydi.
+
+# Ritsin qanday ta’sir qiladi?
++ 28S rRNK dan adeninni olib tashlaydi
+- eEF2 ni ADF-ribozillaydi
+- Tetratsiklin kabi 30S ga bog‘lanadi
+- Aminoatsil-tRNK-sintetazani ingibirlaydi
+- RNK-polimeraza II ni ingibirlaydi
+= N-glikozidaza; shiga toksini ham.
+
+# Odam uchun zaharli oqsil sintezi ingibitorlarini ko‘rsating.
++ Sikloheksimid
++ Ritsin
++ Difteriya toksini
+- Tetratsiklin (terapevtik dozada)
+- Eritromitsin
+- Streptomitsin
+= Eukariot ribosomalariga ta’sir qiladi.
+
+# Antibiotiklarning tanlab ta’siri nimaga asoslangan?
++ 70S va 80S ribosomalar tuzilishidagi farqqa
+- Bakteriyalarda DNK yo‘qligiga
+- Odamda ribosoma yo‘qligiga
+- Bakteriyalarda ATF yo‘qligiga
+- Bakteriya hujayralarida aminoatsil-tRNK-sintetazalarning umuman yo‘qligiga
+= Prokariot ribosomalariga tanlab ta’sir.
+
+# Xloramfenikol nima uchun suyak ko‘migini zararlashi mumkin?
++ Mitoxondriyada 70S tipidagi ribosomalar bor
+- U DNK ni alkillaydi
+- U eritrotsitlarni gemolizlaydi
+- U temir so‘rilishini to‘xtatadi
+- U folat sintezini to‘xtatadi
+= Aplastik anemiya.
+
+# Chaqaloqlarda “kul rang sindromi” qaysi antibiotik bilan bog‘liq?
++ Xloramfenikol
+- Penitsillin
+- Eritromitsin
+- Tetratsiklin
+- Gentamitsin
+= Glukuronidlash yetishmovchiligi.
+
+# Antibiotik va nojo‘ya ta’siri bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Aminoglikozidlar — ototoksiklik
++ Tetratsiklinlar — tishlar rangi o‘zgarishi
++ Xloramfenikol — aplastik anemiya
+- Aminoglikozidlar — tishlar rangi o‘zgarishi
+- Tetratsiklinlar — aplastik anemiya
+- Xloramfenikol — ototoksiklik
+= Mitoxondriya ribosomalari bilan bog‘liq.
+
+// ===== Prokariotlarda boshqarish =====
+# Operon nazariyasini kim yaratgan?
++ Jakob va Mono
+- Uotson va Krik
+- Mezelson va Stal
+- Braunshteyn va Kritsman
+- Krebs va Xenzeleyt
+= 1961-yil.
+
+# Operon nima?
++ Bitta promotor va operator nazoratidagi struktur genlar guruhi
+- Bitta eukariot genining intronlari
+- Ribosoma subbirliklari majmuasi
+- Bir nechta mRNK dan iborat polisoma
+- Eukariot promotoriga bog‘langan umumiy transkripsiya omillari va RNK-polimeraza II kompleksi
+= Polisistron mRNK.
+
+@ p182_35
+# Rasmga ko‘ra laktoza operonining struktur genlarini ko‘rsating.
++ lacZ
++ lacY
++ lacA
+- lacI
+- P (promotor)
+- O (operator)
+= lacI — regulyator gen.
+
+# Struktur gen va kodlaydigan oqsil bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ lacZ — β-galaktozidaza (laktozani parchalaydi)
++ lacY — permeaza
++ lacA — transatsetilaza
+- lacZ — permeaza
+- lacY — transatsetilaza
+- lacA — β-galaktozidaza
+= lacI — repressor.
+
+@ p182_35
+# Rasmga ko‘ra laktoza yo‘q bo‘lganda nima sodir bo‘ladi?
++ Repressor operatorga bog‘lanadi, genlar o‘chiq
+- Repressor promotorga bog‘lanib genlarni yoqadi
+- cAMF–CAP transkripsiyani to‘sadi
+- Allolaktoza repressorni faollashtiradi
+- RNK-polimeraza struktur genlarni tez transkripsiyalaydi
+= RNK-polimeraza o‘tolmaydi.
+
+@ p182_35
+# Rasmga ko‘ra laktoza operonining haqiqiy induktori qaysi?
++ Allolaktoza
+- Glyukoza
+- Triptofan
+- cAMF
+- Galaktoza
+= Repressorni operatordan ajratadi.
+
+@ p182_35
+# Rasmga ko‘ra glyukoza kam bo‘lganda transkripsiyani kuchaytiruvchi kompleks qaysi?
++ cAMF–CAP
+- Repressor–allolaktoza
+- Triptofan–repressor
+- eIF4E–kep
+- SRP–signal peptid
+= Musbat boshqarish.
+
+# Katabolit repressiya nima?
++ Glyukoza bor bo‘lsa laktoza operoni sust ishlashi
+- Laktoza bor bo‘lsa glyukoza so‘rilmasligi
+- Triptofan ko‘p bo‘lsa operon yoqilishi
+- cAMF ko‘payib operon o‘chishi
+- Laktoza ko‘p bo‘lganda lacI geni o‘chib, repressor sintezining butunlay to‘xtashi
+= cAMF kamayadi.
+
+# Triptofan operoni bo‘yicha to‘g‘ri ma’lumotlarni ko‘rsating.
++ Repressiyalanuvchi operon
++ Triptofan korepressor sifatida ishlaydi
+- Induksiyalanuvchi operon
+- Triptofan induktor sifatida repressorni ajratadi
+= Attenuatsiya ham.
+
+// ===== Eukariotlarda boshqarish =====
+# Xromatin darajasida boshqarish bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Gistonlar atsetillanishi — transkripsiya faollashadi
++ DNK metillanishi (CpG) — gen o‘chadi
+- Gistonlar atsetillanishi — gen o‘chadi
+- DNK metillanishi (CpG) — promotor ochilib transkripsiya keskin faollashadi
+= Epigenetik boshqaruv.
+
+# Genomik imprinting bilan bog‘liq sindromlarni ko‘rsating.
++ Prader–Villi
++ Angelman
+- Daun
+- Terner
+= Ota yoki onadan kelgan allelning faolligi.
+
+# Eukariotlarda boshqarishning asosiy darajasi qaysi?
++ Transkripsiya
+- Translyatsiya
+- Replikatsiya
+- Posttranslyatsion
+- Splaysing
+= Transkripsiya omillari.
+
+# Enxanserlarning xususiyati nima?
++ Minglab juft asos uzoqlikda ham transkripsiyani kuchaytiradi
+- Faqat promotor ichida ishlaydi
+- Transkripsiyani to‘xtatadi
+- Oqsilni kodlaydi
+- Splaysingda olinadi
+= Transkripsiya omillari bog‘lanadi.
+
+# Signal va faollashadigan gen bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Gipoksiya → HIF-1 — eritropoetin geni
++ Og‘ir metallar — metallotionein geni
++ cAMF → PKA → CREB — maqsadli genlar
+- Gipoksiya — metallotionein geni
+- Og‘ir metallar — eritropoetin geni
+- cAMF — globin geni o‘chishi
+= Steroidlar — GRE.
+
+# Steroid gormon retseptorlari qanday ta’sir qiladi?
++ Gormon bilan birikib DNK dagi javob elementlariga bog‘lanadi
+- Membranada adenilatsiklazani faollashtiradi
+- Ribosomaga bog‘lanib translyatsiyani to‘sadi
+- mRNK ni bevosita parchalaydi
+- DNK ni metillaydi
+= GRE.
+
+# Gen amplifikatsiyasi misollarini ko‘rsating.
++ O‘smalarda HER2
++ O‘smalarda MYC
++ Metotreksatga chidamlilikda digidrofolatreduktaza geni
+- β-Talassemiyada β-globin
+- Gemofiliyada VIII omil
+- Fenilketonuriyada fenilalaningidroksilaza
+= Gen nusxalari soni oshadi.
+
+# Posttranskripsion boshqarish mexanizmlarini ko‘rsating.
++ Alternativ splaysing
++ mRNK barqarorligi
++ MikroRNK va siRNK
+- Gistonlar atsetillanishi
+- DNK metillanishi
+- Gen amplifikatsiyasi
+= RNK tahriri ham.
+
+# RNK-interferensiya nima?
++ Kichik RNK lar mRNK ni parchalashi yoki translyatsiyani to‘xtatishi
+- DNK ning RNK ga transkripsiyasi
+- RNK ning DNK ga teskari transkripsiyasi
+- Ribosomalarning bir-biriga to‘sqinlik qilishi
+- Ikki xil virusning bir hujayrada raqobatlashuvi
+= siRNK, mikroRNK.
+
+# Translyatsiya darajasida boshqarish misollarini ko‘rsating.
++ eIF2 fosforlanishi
++ Ferritin mRNK sining IRE/IRP orqali boshqarilishi
+- Gistonlar atsetillanishi
+- V(D)J-rekombinatsiya
+= Gem yetishmasligida globin sintezi to‘xtaydi.
+
+# Gem yetishmasligida retikulotsitlarda globin sintezi nima uchun to‘xtaydi?
++ eIF2 fosforlanadi
+- Globin geni metillanadi
+- Globin mRNK si parchalanadi
+- Ribosomalar yo‘qoladi
+- Splaysing buziladi
+= Gem va globin muvozanati.
+
+# Hujayra differensirovkasining asosi nima?
++ Genlarning tanlab ekspressiyasi
+- Har xil hujayralarda genom har xil
+- Genlarning hujayradan yo‘qolishi
+- Mutatsiyalar to‘planishi
+- Ribosomalar sonining farqi
+= Genom barcha somatik hujayralarda bir xil.
+
+# HOX genlari nimani belgilaydi?
++ Tana rejasini
+- Qon guruhini
+- Ko‘z rangini
+- Gemoglobin turini
+- Immunoglobulin sinfini
+= Gomeozis genlari.
+
+# Homila gemoglobinidan kattalar gemoglobiniga o‘tish qanday boradi?
++ γ-globin geni o‘chib, β-globin geni yoqiladi
+- β-globin geni o‘chib, γ-globin geni yoqiladi
+- α-globin geni o‘chadi
+- Gem sintezi to‘xtaydi
+- Globin genlari amplifikatsiyalanadi
+= HbF → HbA.
+
+# O‘roqsimon hujayrali anemiyada gidroksimochevina qanday foyda beradi?
++ HbF miqdorini oshiradi
+- HbS sintezini to‘liq to‘xtatadi
+- Eritrotsitlarni gemolizdan saqlab, HbA ga aylantiradi
+- β-globin genini tuzatadi
+- Temir so‘rilishini oshiradi
+= HbF HbS polimerlanishini kamaytiradi.
+
+// ===== Laboratoriya va masalalar =====
+# mRNK 5’-GCC AUG UUU GGC UGG AAA UAG CC-3’ qanday peptidni kodlaydi?
++ Met–Phe–Gly–Trp–Lys
+- Ala–Met–Phe–Gly–Trp–Lys
+- Met–Phe–Gly–Trp–Lys–Stop–Pro
+- Phe–Gly–Trp–Lys
+- Met–Leu–Gly–Cys–Lys
+= UAG — stop.
+
+# Mutatsiya turi va mazmuni bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Missens — bir aminokislota boshqasiga almashadi
++ Nonsens — stop-kodon paydo bo‘ladi
++ Sinonim — aminokislota o‘zgarmaydi
+- Missens — stop-kodon paydo bo‘ladi
+- Nonsens — aminokislota o‘zgarmaydi
+- Sinonim — o‘qish ramkasi siljiydi
+= Qo‘shilish/yo‘qolish — ramka siljishi.
+
+# O‘roqsimon hujayrali anemiyada β-globin genidagi mutatsiya qanday?
++ 6-kodon GAG → GUG, glutamat → valin
+- 6-kodon GAG → UAG, nonsens
+- 6-kodon GAG → AAG, glutamat → lizin
+- Bitta nukleotid yo‘qolib ramka siljiydi
+- Intron mutatsiyasi
+= Missens mutatsiya — HbS.
+
+# Bitta nukleotidning yo‘qolishi oqsilga qanday ta’sir qiladi?
++ O‘qish ramkasi siljiydi
+- Faqat bitta aminokislota o‘zgaradi
+- Hech qanday ta’sir bo‘lmaydi
+- Oqsil uzunligi bitta aminokislotaga ortadi
+- Faqat sinonim o‘zgarish bo‘ladi
+= Ko‘pincha muddatidan oldin stop-kodon.
+
+# mRNK kodoni 5’-AUG-3’ bo‘lsa, tRNK antikodoni qanday bo‘ladi?
++ 3’-UAC-5’
+- 5’-AUG-3’
+- 3’-AUG-5’
+- 5’-TAC-3’
+- 3’-ATG-5’
+= Komplementar va antiparallel.
+
+// ===== Qo‘shimcha =====
+# Translyatsiya aniqligini ta’minlovchi omillarni ko‘rsating.
++ Aminoatsil-tRNK-sintetazalarning korrektorlik faolligi
++ Kodon va antikodonning komplementar juftlashuvi
++ eEF1α-GTF gidrolizidan oldingi tekshiruv
+- Ribosomaning tasodifiy aminokislota tanlashi
+- Kepning aminokislotalarni tanishi
+- Poli(A)-dumning kodonni o‘qishi
+= Xato ehtimoli juda past.
+
+# Kozak ketma-ketligi nima?
++ AUG atrofidagi initsiatsiyani kuchaytiruvchi ketma-ketlik
+- Prokariot mRNK sidagi ribosoma bog‘lanish joyi
+- Intron chegarasi
+- Poliadenillanish signali
+- Telomer takrori
+= Eukariotlarda.
+
+# Shayn–Dalgarno ketma-ketligini qaysi molekula taniydi?
++ 16S rRNK
+- 18S rRNK
+- 28S rRNK
+- eIF4E
+- tRNK antikodoni
+= Prokariotlarda.
+
+# Eukariot oqsillarining manzili va signal bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ Sekretor oqsillar — N-uchidagi signal peptid
++ Lizosoma fermentlari — mannoza-6-fosfat
+- Sekretor oqsillar — mannoza-6-fosfat
+- Lizosoma fermentlari — yadro lokalizatsiya signali
+= Mitoxondriya va yadro oqsillarining o‘z signallari bor.
+
+# Qisman proteoliz orqali faollashadigan oqsillarni ko‘rsating.
++ Proinsulin
++ Tripsinogen
+- Gistonlar
+- Ras oqsillari
+= Signal peptidning kesilishi ham.
+
+# Ubikvitinlanishning vazifasi nima?
++ Oqsilni proteasomada parchalash uchun belgilash
+- Oqsilni membranaga biriktirish
+- Oqsilni lizosomaga yo‘naltirish
+- Oqsilni glikozillash
+- Oqsilni fosforlash
+= Poliubikvitin zanjiri.
+
+# Linezolid qanday ta’sir qiladi?
++ Initsiatsiya kompleksi hosil bo‘lishini to‘sadi
+- 30S ga bog‘lanib kodni noto‘g‘ri o‘qitadi
+- eEF2 ni ADF-ribozillaydi
+- 28S rRNK ni depurinlaydi
+- Bakterial DNK-girazani ingibirlaydi
+= 50S subbirlikka bog‘lanadi.
+
+# Eukariot ribosomasiga ta’sir qiluvchi moddalarni ko‘rsating.
++ Sikloheksimid (80S peptidiltransferazasi)
++ Ritsin
+- Streptomitsin
+- Linezolid
+= Odam uchun zaharli.
+
+# Laktoza operonida regulyator gen va uning mahsuloti bo‘yicha to‘g‘ri ma’lumotlarni ko‘rsating.
++ lacI — repressor oqsilini kodlaydi
++ Repressor operatorga bog‘lanadi
++ Allolaktoza repressorni nofaollashtiradi
+- lacI — β-galaktozidazani kodlaydi
+- Repressor promotorga bog‘lanib transkripsiyani kuchaytiradi
+- Glyukoza repressorni nofaollashtiradi
+= Induksiyalanuvchi operon.
+
+# Glyukoza ko‘p bo‘lganda laktoza operoni nima uchun sust ishlaydi?
++ cAMF kamayib, cAMF–CAP kompleksi hosil bo‘lmaydi
+- Glyukoza repressor bilan birikib uni operatorga bog‘laydi
+- Glyukoza lacZ genini mutatsiyaga uchratadi
+- Allolaktoza sintezi kuchayadi
+- RNK-polimeraza parchalanadi
+= Katabolit repressiya.
+
+# Gistonlarni deatsetillash qanday ta’sir qiladi?
++ Xromatin zichlashib, transkripsiya susayadi
+- Xromatin bo‘shab, transkripsiya kuchayadi
+- DNK replikatsiyasi tezlashadi
+- Splaysing kuchayadi
+- Translyatsiya kuchayadi
+= Gistondeatsetilazalar.
+
+# Transferrin retseptori mRNK sining barqarorligi qaysi omil bilan boshqariladi?
++ Temir
+- Glyukoza
+- Kalsiy
+- Insulin
+- Triptofan
+= IRE/IRP tizimi.
+
+# Kodon va aminokislota bo‘yicha to‘g‘ri juftliklarni ko‘rsating.
++ AUG — metionin
++ UGG — triptofan
+- UAA — metionin
+- AUG — triptofan
+= UAA — stop.
