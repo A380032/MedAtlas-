@@ -1,0 +1,772 @@
+// TKM topic 6: Fundamentals of electrochemistry. Electrical conductivity. Conductometry. Electrode processes. Potentiometry
+
+// ===== Electrical conductivity =====
+# What carries the current in conductors of the second kind?
++ Ions
+- Electrons
+- Protons and neutrons together
+- Only free electrons, as in metals
+- Photons
+= Electrolyte solutions and melts.
+
+# Indicate the conductors of the first kind.
++ Metals
++ Graphite
+- Electrolyte solutions
+- Blood plasma
+= The current is carried by electrons.
+
+# To which kind of conductor do body tissues belong?
++ The second kind
+- The first kind
+- Semiconductors
+- Insulators
+- Superconductors
+= The current is carried by ions.
+
+# In what unit is specific electrical conductivity measured?
++ S/m
+- S·m²/mol
+- V
+- C/mol
+- Ω
+= Siemens per meter.
+
+# How is molar electrical conductivity expressed?
++ By dividing the specific conductivity by the concentration
+- By multiplying the specific conductivity by the concentration
+- By dividing the concentration by the specific conductivity
+- By dividing the degree of dissociation by the concentration
+- By adding the concentration to the specific conductivity
+= S·m²/mol.
+
+# How does molar electrical conductivity change when a solution is diluted?
++ It increases
+- It decreases
+- It does not change
+- It falls to zero
+- It first increases, then falls sharply to zero
+= It is maximal at infinite dilution (λ∞).
+
+# What does Kohlrausch's law express?
++ At infinite dilution λ equals the sum of the cation and anion mobilities
+- The mass of substance deposited at an electrode is proportional to the quantity of electricity
+- The electrode potential depends on the logarithm of ion concentration
+- The degree of dissociation of a weak electrolyte is directly proportional to its concentration
+- The EMF equals the sum of the cathode and anode potentials
+= λ∞ = λ₊ + λ₋.
+
+# How is the degree of dissociation of a weak electrolyte found from conductivity?
++ By dividing the molar conductivity by λ∞
+- By dividing λ∞ by the molar conductivity
+- By multiplying the molar conductivity by λ∞
+- By multiplying the specific conductivity by the concentration
+- By subtracting λ∞ from the molar conductivity
+= Used together with Ostwald's law.
+
+# Why are H⁺ and OH⁻ ions more mobile than other ions?
++ They move by proton "hopping" (relay mechanism)
+- Because their mass is the largest
+- Because they are not hydrated at all and their charge is larger than that of other ions
+- They move only on metal surfaces
+- They carry electrons with them
+= Along a chain of water molecules.
+
+# Which tissues conduct electric current well?
++ Blood
++ Cerebrospinal fluid
++ Muscle
+- Adipose tissue
+- Bone
+- Dry skin
+= They contain a lot of water and electrolytes.
+
+# Indicate the methods based on tissue conductivity.
++ Bioimpedance analysis
++ Rheography
++ Electrophoresis (drug delivery)
+- Radiography
+- Calorimetry
+- Cryometry
+= Body composition, blood filling, delivery of drug ions.
+
+// ===== Conductometry =====
+# What is conductometry based on?
++ Measuring the electrical conductivity of a solution
+- Measuring the electrode potential
+- Measuring the color intensity of a solution
+- Weighing the substance deposited at an electrode on an analytical balance
+- Measuring the freezing point of a solution
+= Used to determine water purity and salt content.
+
+# What is the advantage of conductometric titration?
++ It is convenient for colored and turbid solutions
+- It works only in colorless solutions
+- The end point is determined by the indicator color
+- It is used only for gases
+- It requires no instrument at all
+= The equivalence point is found from the break point of the graph.
+
+# In the conductometric titration of HCl with NaOH, why does conductivity decrease before the equivalence point?
++ Mobile H⁺ is replaced by less mobile Na⁺
+- All ions in the solution turn into neutral molecules and disappear completely
+- OH⁻ ions accumulate
+- Cl⁻ ions precipitate
+- The solution heats up and resistance increases
+= It is minimal at the equivalence point.
+
+@ t06_kondukt
+# According to the figure, why does conductivity increase after the equivalence point in the titration of HCl?
++ Because of excess mobile OH⁻ ions
+- Because H⁺ ions are formed again
+- Because Na⁺ ions disappear
+- Because the solution has cooled
+- Because Cl⁻ ions have precipitated
+= The graph is V-shaped.
+
+@ t06_kondukt
+# According to the figure, where is the equivalence point located?
++ At the point where the lines intersect (the break point)
+- At the point where the graph begins
+- At the highest point of the graph
+- At the point where the graph ends
+- Where the line is horizontal and remains unchanged
+= 2 mL of NaOH added.
+
+@ t06_kondukt
+# In the figure, what does the initial part of the curve for the weak acid (CH₃COOH) look like?
++ Conductivity is low and increases gradually
+- Conductivity is highest and decreases sharply
+- Conductivity does not change
+- Conductivity remains zero
+- The graph coincides with that of HCl
+= A weak acid is poorly dissociated.
+
+// ===== Electrode potential =====
+# When a metal is immersed in a solution of its own salt, what forms at the boundary?
++ An electrical double layer
+- A layer of crystalline precipitate
+- A layer of gas bubbles
+- A one-way membrane
+- A complex compound
+= An electrode potential arises.
+
+# How is zinc charged in a solution of its own salt?
++ Negatively
+- Positively
+- It is not charged
+- Its charge depends on the color of the solution
+- Positively only when heated
+= It passes into the solution as ions.
+
+# Relative to what is electrode potential measured?
++ The standard hydrogen electrode
+- A silver electrode
+- A copper electrode
+- A zinc electrode
+- A platinum wire without hydrogen
+= The absolute value cannot be measured.
+
+# Indicate the conditions characteristic of the standard hydrogen electrode.
++ E° = 0
++ p(H₂) = 101.3 kPa
++ a(H⁺) = 1 mol/L
+- Temperature 0 K
+- Solution pH 7
+- The electrode is a copper plate
+= Under standard conditions.
+
+# In the Nernst equation, what is F?
++ The Faraday constant, 96,485 C/mol
+- The gas constant, 8.314 J/(mol·K)
+- The Avogadro number
+- The number of electrons
+- The absolute temperature
+= n is the number of electrons.
+
+# At 25 °C, what is the coefficient in the Nernst equation?
++ 0.059 / n
+- 0.59 / n
+- 61 / n
+- 8.314 / n
+- 1 / n
+= E = E° + (0.059 / n)·lg[Meⁿ⁺].
+
+# Match the standard electrode potentials: which pairs are correct?
++ Zn²⁺/Zn — −0.76 V
++ Cu²⁺/Cu — +0.34 V
++ Ag⁺/Ag — +0.80 V
++ 2H⁺/H₂ — 0.00 V
+- Zn²⁺/Zn — +0.34 V
+- Cu²⁺/Cu — −0.44 V
+- Ag⁺/Ag — −3.04 V
+- Li⁺/Li — +1.50 V
+= Li — −3.04 V, Au — +1.50 V.
+
+# How is the electrochemical series of metals constructed?
++ The metals are arranged in order of increasing standard potential
+- The metals are arranged in order of increasing relative atomic mass
+- The metals are arranged by atomic number
+- The metals are arranged by density
+- The metals are arranged by color
+= Active metals come first.
+
+# Which metal is the most active (has the most negative potential)?
++ Lithium
+- Zinc
+- Iron
+- Copper
+- Gold
+= E° = −3.04 V.
+
+// ===== Redox, diffusion and membrane potentials =====
+# On what kind of electrode does a redox potential arise?
++ On an inert (platinum) electrode
+- On an active zinc electrode
+- Only on a calomel electrode
+- On a glass electrode
+- Only on a copper electrode
+= In a solution of the oxidized and reduced forms.
+
+# Which ratio does the Nernst–Peters equation contain?
++ [Ox] / [Red]
+- [H⁺] / [OH⁻]
+- [salt] / [acid]
+- λ / λ∞
+- [K⁺]in / [Na⁺]out
+= E = E° + (0.059 / n)·lg([Ox] / [Red]).
+
+# What is the standard potential of the Fe³⁺/Fe²⁺ couple?
++ +0.77 V
+- −0.44 V
+- +0.34 V
+- −0.76 V
+- +1.50 V
+= A redox couple.
+
+# How is the Gibbs energy of a redox reaction calculated?
++ As the product of the number of electrons, the Faraday constant and ΔE, with a negative sign
+- By dividing the product of the number of electrons and the Faraday constant by ΔE
+- By dividing ΔE by the Faraday constant, without a sign
+- As the product of the gas constant, temperature and ΔE
+- By dividing ΔE by R·T, with a negative sign
+= If ΔE is positive, the reaction proceeds spontaneously.
+
+# In which direction does a redox reaction proceed spontaneously?
++ From the couple with the lower potential to the couple with the higher potential
+- From the couple with the higher potential to the couple with the lower potential
+- When the potentials are equal
+- The direction does not depend on the potential
+- Only when an external current is applied
+= Electrons pass to the couple with the higher potential.
+
+# What causes a diffusion potential?
++ The different mobilities of the ions
+- Active transport of ions by the membrane
+- The metal becoming charged by releasing ions into the solution
+- Connection of an external current source
+- Heating of the solution
+= For example, H⁺ moves ahead of Cl⁻.
+
+# What is the nature of the injury potential in the body?
++ A diffusion potential
+- A redox potential
+- The EMF of a galvanic cell
+- The standard hydrogen potential
+- A thermoelectric potential
+= Between damaged and healthy tissue.
+
+# What causes the membrane potential?
++ The difference in ion concentrations on the two sides of a selectively permeable membrane
+- The temperature difference between the two sides of the membrane
+- Oxidation of metal ions in the membrane and release of electrons to the outside
+- The action of an external electric field
+- Mechanical stretching of the membrane
+= For a single ion it is calculated with the Nernst equation.
+
+# At 37 °C, what is the approximate equilibrium potential of potassium ([K⁺] 4 mmol/L outside, 140 mmol/L inside)?
++ ≈ −94 mV
+- ≈ +60 mV
+- ≈ −70 mV
+- ≈ 0 mV
+- ≈ −30 mV
+= 61·lg(4 / 140).
+
+# What is the approximate actual resting potential of a cell?
++ ≈ −70 mV
+- ≈ −94 mV
+- ≈ +30 mV
+- ≈ 0 mV
+- ≈ −200 mV
+= From the contributions of several ions and the work of Na⁺/K⁺-ATPase.
+
+# What happens at the cell membrane in hyperkalemia?
++ Depolarization
++ Inactivation of sodium channels
++ Impaired cardiac conduction
+- Hyperpolarization
+- An increase in action potential amplitude
+- The potassium equilibrium potential becomes more negative
+= E(K) becomes less negative.
+
+# Indicate the methods based on recording biopotentials.
++ ECG
++ EEG
++ EMG
+- Radiography
+- Ultrasound examination
+- Spirometry
+= Biopotentials of tissues.
+
+# Match the biological redox couples with their E°′: which pairs are correct?
++ NAD⁺/NADH — −0.32 V
++ Fumarate/succinate — +0.03 V
++ Cytochrome c — +0.25 V
++ ½O₂/H₂O — +0.82 V
+- NAD⁺/NADH — +0.82 V
+- ½O₂/H₂O — −0.32 V
+- Cytochrome c — −0.19 V
+- Fumarate/succinate — +0.25 V
+= Pyruvate/lactate — −0.19 V.
+
+# Indicate the reactive oxygen species.
++ Superoxide anion radical
++ Hydrogen peroxide
++ Hydroxyl radical
+- Water
+- Molecular nitrogen
+- Carbon dioxide
+= They form when oxygen is incompletely reduced.
+
+# Which reactive oxygen species is the most dangerous?
++ The hydroxyl radical (·OH)
+- The superoxide anion radical
+- Hydrogen peroxide
+- Molecular oxygen
+- A water molecule
+= It damages lipids, proteins and DNA.
+
+# In the development of which processes does oxidative stress participate?
++ Atherosclerosis
++ Complications of diabetes mellitus
++ Aging
++ Tumors
+- Only bacterial infections
+- Only bone fractures
+- Only congenital heart defects
+- Only vitamin C excess
+= Lipid peroxidation.
+
+# Match the antioxidant defenses with their action: which pairs are correct?
++ Superoxide dismutase — converts superoxide to H₂O₂
++ Catalase — breaks down H₂O₂ into water and oxygen
++ Glutathione peroxidase — reduces H₂O₂ using glutathione
++ Vitamin E — neutralizes lipid radicals in the membrane
+- Catalase — converts superoxide to H₂O₂
+- Vitamin E — binds radicals in the aqueous phase
+- Superoxide dismutase — oxidizes glutathione
+- Glutathione peroxidase — regenerates vitamin E
+= Vitamin C regenerates vitamin E.
+
+# Match the antioxidant enzymes with their metals: which pairs are correct?
++ Superoxide dismutase — Cu, Zn, Mn
++ Catalase — Fe
++ Glutathione peroxidase — Se
+- Catalase — Se
+- Glutathione peroxidase — Fe
+- Superoxide dismutase — Co
+= Metal cofactors.
+
+# What is the antioxidant function of vitamin C?
++ It binds radicals in the aqueous phase and regenerates vitamin E
+- It directly neutralizes lipid radicals in the membrane
+- It breaks down H₂O₂ into water and oxygen
+- It converts superoxide into hydrogen peroxide
+- It oxidizes glutathione
+= Ascorbate.
+
+// ===== Action potential =====
+# At rest, the membrane is mainly permeable to which ion?
++ K⁺
+- Na⁺
+- Ca²⁺
+- Cl⁻ only
+- Mg²⁺
+= The resting potential is close to the potassium potential.
+
+# What does the Goldman–Hodgkin–Katz equation take into account?
++ The contributions of several ions and the membrane permeability to them
+- Only the intracellular and extracellular concentrations of potassium ions
+- Only temperature
+- The mass of substance deposited at the electrode
+- The reaction rate
+= The potential approaches that of the ion with the highest permeability.
+
+# Match the phases of the action potential with ion movement: which pairs are correct?
++ Depolarization — Na⁺ enters the cell
++ Repolarization — K⁺ leaves the cell
++ Hyperpolarization — K⁺ channels close late
+- Depolarization — K⁺ leaves the cell
+- Repolarization — Na⁺ enters the cell
+- Hyperpolarization — Na⁺ channels open
+= At rest K⁺ channels are partly open.
+
+# During depolarization, what value does the membrane potential reach?
++ +30…+40 mV
+- −94 mV
+- −70 mV
+- It does not exceed 0 mV
+- +200 mV
+= It approaches E(Na) ≈ +60 mV.
+
+# Which law does the action potential obey?
++ The all-or-none (threshold) law
+- Van 't Hoff's rule
+- Hess's law
+- Faraday's law
+- Raoult's law
+= If the threshold is reached, a full response occurs.
+
+# What happens in one cycle of Na⁺/K⁺-ATPase?
++ 3 Na⁺ go out, 2 K⁺ come in, 1 ATP is used
+- 2 Na⁺ go out, 3 K⁺ come in, 2 ATP are used
+- 1 Na⁺ goes out, 1 K⁺ comes in, no ATP is used
+- 3 K⁺ go out, 2 Na⁺ come in, 1 ATP is formed
+- Only Ca²⁺ is transported
+= It restores the gradients.
+
+# How do local anesthetics act?
++ They block Na⁺ channels from the inside
+- They open K⁺ channels and cause hyperpolarization
+- They activate Ca²⁺ channels
+- They speed up Na⁺/K⁺-ATPase
+- They enhance acetylcholine release
+= Lidocaine, procaine (novocaine).
+
+# Why is the effect of local anesthetics weaker in acidic inflamed tissue?
++ They are weak bases; in an acidic medium they become ionized and cross membranes poorly
+- They break down completely in an acidic medium
+- Inflamed tissue has no sodium channels at all, and the impulse travels by another route
+- Acid converts them into strong bases
+- Blood flow in an abscess is very fast
+= The un-ionized form crosses the membrane.
+
+# How does hypocalcemia affect excitability?
++ It increases it (tetany)
+- It decreases it (muscle weakness)
+- It has no effect
+- It decreases it only in the heart
+- It decreases it only in smooth muscle
+= The opening threshold of Na⁺ channels falls.
+
+# Indicate the signs characteristic of hypercalcemia.
++ Muscle weakness
++ Constipation
+- Tetany
+- Obstetrician's hand
+= Excitability decreases.
+
+// ===== Galvanic cells and potentiometry =====
+# What energy conversion does a galvanic cell carry out?
++ Chemical energy into electrical energy
+- Electrical energy into chemical energy
+- Heat into light
+- Mechanical energy into chemical energy
+- Light into heat
+= In electrolysis the process is reversed.
+
+# In the Daniell–Jacobi cell, which is the anode and which is the cathode?
++ Anode — Zn, cathode — Cu
+- Anode — Cu, cathode — Zn
+- Both are Zn
+- Anode — Ag, cathode — Au
+- Anode — Pt, cathode — hydrogen electrode
+= Oxidation at the anode, reduction at the cathode.
+
+# What is the EMF of the Daniell–Jacobi cell?
++ 1.10 V
+- 0.42 V
+- 0.34 V
+- 0.76 V
+- 2.20 V
+= 0.34 − (−0.76).
+
+# What process takes place at the anode of a galvanic cell?
++ Oxidation
+- Reduction
+- Neutralization
+- Precipitate formation
+- Hydrolysis
+= Zn − 2e⁻ → Zn²⁺.
+
+# Indicate the reference electrodes.
++ Silver chloride electrode
++ Calomel electrode
+- Glass electrode
+- Ion-selective electrode
+= Their potential is stable.
+
+# What is the approximate potential of the silver chloride electrode?
++ ≈ +0.22 V
+- ≈ +0.80 V
+- ≈ −0.76 V
+- ≈ 0.00 V
+- ≈ +1.10 V
+= In pH meters and ion meters.
+
+# Indicate the indicator electrodes.
++ Glass electrode
++ Ion-selective electrodes
++ Platinum electrode
+- Silver chloride electrode
+- Calomel electrode
+- Standard hydrogen electrode, used only as a reference
+= Their potential depends on the ion being determined.
+
+# To which ion is the glass electrode sensitive?
++ H⁺
+- K⁺
+- Cl⁻
+- Ca²⁺
+- Na⁺
+= pH of blood, gastric juice, urine.
+
+# In direct potentiometry, how is pH calculated?
++ By dividing the potential difference by 0.059
+- By dividing 0.059 by the potential difference
+- By multiplying the potentials by 0.059
+- By multiplying the sum of the potentials by 14
+- By dividing the standard potential by the measured potential
+= pH-metry.
+
+# In potentiometric titration, how is the equivalence point determined?
++ By the sharp jump in potential
+- By the change in indicator color
+- By the appearance of a precipitate
+- By the conductivity minimum
+- By gas evolution
+= In conductometry — the break point.
+
+# Which parameters does a blood gas analyzer measure?
++ pH
++ pO₂ and pCO₂
++ Na⁺, K⁺, Ca²⁺
+- Blood group
+- Red blood cell count
+- Cholesterol
+= In a drop of blood within a few minutes.
+
+# Which method are glucometers based on?
++ Amperometry
+- Conductometry
+- Cryometry
+- Calorimetry
+- Gravimetry
+= The current of the glucose oxidase reaction is measured.
+
+// ===== Electrolysis and corrosion =====
+# What process takes place at the cathode during electrolysis?
++ Reduction
+- Oxidation
+- Neutralization
+- Dissociation
+- Precipitation
+= Oxidation at the anode.
+
+# Which products are formed in the electrolysis of NaCl solution?
++ H₂ and OH⁻ (at the cathode)
++ Cl₂ (at the anode)
+- Metallic sodium (at the cathode)
+- O₂ (at the cathode)
+= Cl₂ with alkali gives NaOCl.
+
+# Which substance formed in NaCl electrolysis is used as a disinfectant?
++ Sodium hypochlorite
+- Sodium bicarbonate
+- Sodium chlorate
+- Hydrogen
+- Sodium sulfate
+= NaOCl.
+
+# What is the formula of Faraday's law?
++ m = M·I·t / (n·F)
+- m = n·F / (M·I·t)
+- m = I·t / M
+- m = F·M / I
+- m = n·I / t
+= F = 96,485 C/mol.
+
+# What is corrosion?
++ Destruction of a metal through interaction with its environment
+- Melting of a metal
+- Change and restoration of a metal's crystal lattice on heating
+- Formation of a protective film on a metal surface
+- Magnetization of a metal
+= Electrochemical or chemical.
+
+# Which metal dissolves in a galvanic couple?
++ The more active metal (anode)
+- The less active metal (cathode)
+- Both dissolve at the same rate
+- Neither metal dissolves
+- Only gold
+= When they are connected through an electrolyte.
+
+# What is done to prevent oral galvanism?
++ Identical or inert alloys are used
+- Prostheses of different metals are deliberately placed together
+- Salivation is reduced
+- The prostheses are heated frequently
+- The prostheses are stored in salt solution
+= Different metals form a galvanic cell through saliva.
+
+# Indicate the implant metals.
++ Titanium
++ Stainless steel
+- Zinc
+- Copper
+= A protective oxide film on the surface (passivation).
+
+# Indicate the advantages of titanium as an implant.
++ A dense TiO₂ film forms on its surface
++ It integrates well with bone tissue
+- It dissolves quickly in the body
+- It conducts electric current well and stimulates nerves
+= Osseointegration.
+
+// ===== Medical electrochemical methods =====
+# Match the electrochemical methods with their applications: which pairs are correct?
++ pH-metry — blood and urine pH
++ Ionometry — blood electrolytes
++ Electrophoresis — blood protein fractions
++ Amperometry — glucometer
+- Electrophoresis — blood pH
+- Amperometry — sweat analysis
+- Ionometry — protein fractions
+- pH-metry — hemoglobin types
+= Conductometry — sweat analysis.
+
+# In the diagnosis of cystic fibrosis, what is measured in sweat?
++ Cl⁻
+- Glucose
+- K⁺
+- Urea
+- Creatinine
+= By conductometry.
+
+# What phenomenon is electrophoresis based on?
++ The movement of charged particles in an electric field
+- The freezing point of a solution
+- The color of a substance
+- The solubility of a gas
+- The mass of a substance
+= Blood proteins and hemoglobin types are separated.
+
+// ===== Biological oxidation =====
+@ t06_nafas
+# According to the figure, in which direction do electrons flow in the respiratory chain?
++ From NAD⁺/NADH toward O₂/H₂O
+- From O₂/H₂O toward NAD⁺/NADH
+- From CoQ toward NADH
+- From cytochrome c toward FMN
+- In a random direction
+= From the lower-potential couple to the higher one.
+
+@ t06_nafas
+# According to the figure, what is ΔE°′ between the first and last couples of the respiratory chain?
++ 1.14 V
+- 0.82 V
+- 0.32 V
+- 0.50 V
+- 2.28 V
+= 0.82 − (−0.32).
+
+@ t06_nafas
+# According to the figure, which couple has the highest potential?
++ O₂/H₂O
+- NAD⁺/NADH
+- CoQ
+- Cytochrome c
+- FMN
+= +0.82 V.
+
+# What is the approximate ΔG°′ when 1 pair of electrons passes from NADH to O₂?
++ ≈ −220 kJ/mol
+- ≈ −30.5 kJ/mol
+- ≈ −2802 kJ/mol
+- ≈ −57 kJ/mol
+- ≈ −1.14 kJ/mol
+= −2·96,485·1.14.
+
+# In practice, how many ATP are synthesized when 1 pair of electrons passes from NADH to O₂?
++ ≈ 2.5 ATP
+- ≈ 7 ATP
+- ≈ 1 ATP
+- ≈ 38 ATP
+- ≈ 10 ATP
+= Theoretically it could be more.
+
+# According to Mitchell's chemiosmotic theory, what is the energy of electron transfer used for?
++ Pumping protons across the inner membrane into the intermembrane space
+- Transferring electrons directly to ADP and phosphate to join them into ATP
+- Moving oxygen out of the mitochondria
+- Transporting glucose into the cytosol
+- Pumping sodium out of the cell
+= A proton gradient is formed.
+
+# What components make up the proton gradient?
++ A pH difference (≈ 0.5–1)
++ A membrane potential (≈ 150–180 mV)
+- A temperature difference
+- A pressure difference
+= Protons return through ATP synthase.
+
+# Match the respiratory chain inhibitors with their site of action: which pairs are correct?
++ Rotenone — complex I
++ Cyanide — complex IV
++ Oligomycin — ATP synthase
+- Cyanide — complex I
+- Rotenone — ATP synthase
+- Oligomycin — complex IV
+= Barbiturates — complex I; CO and H₂S — complex IV.
+
+# How do uncouplers (2,4-dinitrophenol, thermogenin) act?
++ Respiration continues, no ATP is formed, and the energy is converted into heat
+- Respiration stops, while ATP synthesis increases
+- Oxygen is not used at all, and histotoxic hypoxia develops in the tissues
+- Electron transfer from NADH stops
+- The ATP synthase channel closes completely
+= They carry protons across the membrane.
+
+# What is the danger of 2,4-dinitrophenol?
++ It causes uncontrolled hyperthermia
+- It causes hypothermia and bradycardia
+- It only leaves stains on the skin
+- It increases blood clotting
+- It is a safe weight-loss agent
+= Fatal poisonings have been reported.
+
+// ===== Skills =====
+# In a galvanic cell, which electrode is the anode?
++ The electrode with the lower potential
+- The electrode with the higher potential
+- Always the copper electrode
+- Always the hydrogen electrode
+- The electrode with the larger mass
+= Anode (−), cathode (+).
+
+# At 37 °C, what is the Nernst coefficient for a divalent ion?
++ 30.5 mV
+- 61 mV
+- 122 mV
+- 59 mV
+- 15 mV
+= 61 mV for a monovalent ion.
+
+# In a redox reaction, which couple is the oxidizing agent?
++ The couple with the higher potential
+- The couple with the lower potential
+- The couple with zero potential
+- The couple that donates electrons
+- Always NAD⁺/NADH
+= It accepts electrons.

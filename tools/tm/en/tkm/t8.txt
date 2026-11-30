@@ -1,0 +1,752 @@
+// TKM topic 8: Disperse systems
+
+// ===== Definition and classification =====
+# What is a disperse system?
++ A heterogeneous system in which one substance is distributed as fine particles within another
+- A homogeneous solution of two liquids mixed in any proportion
+- A system with a crystal lattice made only of solids, with no interfaces inside it
+- A single-component pure substance
+- Only a mixture of gases
+= Consists of a disperse phase and a dispersion medium.
+
+# How is dispersity expressed?
++ D = 1 / a
+- D = a²
+- D = a · m
+- D = m / V
+- D = 1 / m
+= a is the particle size.
+
+# Match the systems with particle size: which pairs are correct?
++ True solutions — smaller than 1 nm
++ Colloidal solutions — 1–100 nm
++ Coarse disperse systems — larger than 100 nm
+- Colloidal solutions — smaller than 1 nm
+- True solutions — 1–100 nm
+- Coarse disperse systems — 1–100 nm
+= Particle size determines the properties.
+
+# Indicate the properties of colloidal solutions.
++ Tyndall effect
++ Pass through a filter
++ Do not pass through a membrane
+- Pass freely through a membrane
+- Settle quickly
+- Optically completely homogeneous
+= Microheterogeneous systems.
+
+# Indicate the properties typical of coarse disperse systems.
++ Turbid
++ Unstable (settle or separate into layers)
++ Do not pass through a filter
+- Clear and homogeneous
+- Pass freely through a membrane
+- Thermodynamically stable
+= Suspension, emulsion, foam.
+
+# Indicate examples of colloidal solutions.
++ Protein solutions
++ Silver sol
++ Blood plasma
+- NaCl solution
+- Glucose solution
+- BaSO₄ suspension
+= 1–100 nm.
+
+# Match the systems by dispersion medium and phase: which pairs are correct?
++ Liquid in gas — aerosol (fog)
++ Gas in liquid — foam
++ Liquid in liquid — emulsion
++ Liquid in solid — gel
+- Gas in liquid — emulsion
+- Liquid in gas — gel
+- Liquid in liquid — foam
+- Liquid in solid — aerosol
+= Solid in liquid — suspension, sol.
+
+# What kind of disperse system is milk?
++ Emulsion
+- Suspension
+- Foam
+- Gel
+- Aerosol
+= Liquid in liquid.
+
+# Which disperse system does simethicone break down?
++ Intestinal foam
+- A fat emulsion
+- A blood gel
+- A silver sol
+- Tobacco smoke
+= Gas in liquid.
+
+# Indicate the features of lyophilic systems.
++ The particles interact strongly with the solvent
++ They form spontaneously
++ Stable
+- A stabilizer is required
+- Only metal sols
+- Coagulate with small amounts of electrolyte
+= Solutions of proteins and starch.
+
+# Indicate examples of lyophobic systems.
++ Metal sols
++ AgI sol
+- Protein solutions
+- Starch solution
+= Weak interaction; a stabilizer is required.
+
+// ===== Preparation and purification =====
+# Indicate the dispersion methods.
++ Mechanical (colloid mill)
++ Ultrasound
++ Electric arc (Bredig's method)
++ Peptization
+- Solvent replacement
+- Hydrolysis reaction
+- Reduction reaction
+- Exchange reaction
+= Large particles are broken down.
+
+# Indicate the condensation methods.
++ Solvent replacement
++ Hydrolysis reaction
++ Reduction reaction
+- Colloid mill
+- Ultrasound
+- Peptization
+= Molecules and ions combine.
+
+# What is peptization?
++ Converting a precipitate into the colloidal state by an electrolyte or surfactant
+- Colloidal particles sticking together under an electrolyte, enlarging and settling
+- Purifying a sol through a membrane
+- A gel releasing liquid
+- Ions crystallizing and precipitating
+= A dispersion method.
+
+# How is an Fe(OH)₃ sol prepared?
++ By hydrolysis of FeCl₃ in boiling water
+- By dissolving FeCl₃ in cold water
+- By grinding iron with ultrasound
+- By heating an Fe(OH)₃ precipitate
+- By evaporating iron in an electric arc
+= Chemical condensation.
+
+# Indicate the methods for purifying colloidal solutions.
++ Dialysis
++ Electrodialysis
++ Ultrafiltration
+- Coagulation
+- Peptization
+- Sedimentation
+= Low-molecular impurities are removed.
+
+# What remains in the blood during hemodialysis?
++ Proteins
++ Blood cells
+- Urea
+- Creatinine
+= Small molecules pass into the dialysis fluid.
+
+# Which structure is a natural ultrafilter?
++ The renal glomeruli
+- Liver cells
+- Pulmonary alveoli
+- Intestinal villi
+- The gastric mucosa
+= Filtration under pressure.
+
+// ===== Micelle structure =====
+# When excess KI is added to AgNO₃, which ions does the AgI core adsorb?
++ I⁻
+- Ag⁺
+- K⁺
+- NO₃⁻
+- H⁺
+= The Paneth–Fajans rule.
+
+@ t08_mitsella
+# Which are the potential-determining ions in the micelle shown in the figure?
++ I⁻
+- K⁺
+- Ag⁺
+- NO₃⁻
+- OH⁻
+= Adsorbed on the surface of the core.
+
+@ t08_mitsella
+# In which layers of the micelle in the figure are the counterions located?
++ In the adsorption layer
++ In the diffuse layer
+- Only inside the core
+- Only among the potential-determining ions, in the core
+= The counterions are K⁺.
+
+@ t08_mitsella
+# What is the charge of the granule in the figure?
++ Negative
+- Positive
+- Neutral
+- Variable, independent of pH
+- It has no charge because the counterions cover it completely
+= {…}^x−.
+
+@ t08_mitsella
+# In the figure, which potential is determined at the slipping boundary?
++ Electrokinetic (ζ) potential
+- Thermodynamic (φ) potential
+- Standard electrode potential
+- Membrane potential
+- Diffusion potential
+= Between the granule and the diffuse layer.
+
+# Match the parts of the micelle: which pairs are correct?
++ [mAgI] — aggregate (core)
++ nI⁻ — potential-determining ions
++ xK⁺ — counterions of the diffuse layer
+- [mAgI] — diffuse layer
+- nI⁻ — counterions
+- xK⁺ — potential-determining ions
+= (n − x)K⁺ — adsorption layer.
+
+# How are the ζ-potential and sol stability related?
++ The larger the ζ-potential, the more stable the sol
+- The larger the ζ-potential, the less stable the sol
+- They are not related
+- The sol is most stable when the ζ-potential is zero
+- Only the thermodynamic potential matters
+= The particles repel each other more strongly.
+
+# If AgNO₃ is in excess, how is the AgI granule charged?
++ Positively
+- Negatively
+- Neutral
+- Uncharged, and it settles at once
+- The sign of the charge depends on pH
+= The potential-determining ion is Ag⁺.
+
+// ===== Electrokinetic phenomena =====
+# Match the electrokinetic phenomena: which pairs are correct?
++ Electrophoresis — movement of particles in an electric field
++ Electroosmosis — movement of the dispersion medium through a porous barrier
++ Streaming potential — a potential arising when liquid is forced through under pressure
++ Sedimentation potential — a potential arising as particles settle
+- Electrophoresis — movement of liquid through a capillary
+- Electroosmosis — a potential arising as particles settle
+- Sedimentation potential — movement of particles in an electric field
+- Streaming potential — deposition of the disperse phase on an electrode
+= The Dorn effect is the sedimentation potential.
+
+# The rate of electrophoresis is proportional to which quantity?
++ The ζ-potential
+- Inversely, the thermodynamic potential
+- Particle mass
+- Inversely, the solution temperature
+- The number of particles
+= The Helmholtz–Smoluchowski equation.
+
+# If the pH is above the isoelectric point, how is a protein charged?
++ Negatively
+- Positively
+- Neutral
+- Its charge does not depend on pH
+- Doubly positive
+= Positive at low pH.
+
+# Match the serum protein fractions with their share: which pairs are correct?
++ Albumin — 55–65%
++ γ-globulins — 12–20%
++ α₁-globulins — 2–4%
+- Albumin — 12–20%
+- γ-globulins — 55–65%
+- α₁-globulins — 30–40%
+= α₂ 7–10%, β 8–12%.
+
+# Match the fractions with their main proteins: which pairs are correct?
++ α₁-globulins — α₁-antitrypsin
++ α₂-globulins — haptoglobin, ceruloplasmin
++ β-globulins — transferrin
++ γ-globulins — immunoglobulins
+- γ-globulins — transferrin
+- β-globulins — immunoglobulins
+- α₁-globulins — ceruloplasmin
+- α₂-globulins — albumin
+= Separated by electrophoresis.
+
+# What is seen on the electrophoregram in multiple myeloma?
++ A narrow "M-spike" in the γ region
+- A sharp increase in albumin
+- Disappearance of α₁-globulins
+- A broad increase in β-globulins
+- A uniform decrease of all fractions
+= Monoclonal immunoglobulin.
+
+# What is seen on the electrophoregram in nephrotic syndrome?
++ Albumin decreases
++ α₂-globulins increase
+- Albumin increases
+- An M-spike appears in the γ region
+= Protein is lost in the urine.
+
+# How does the electrophoregram change in liver cirrhosis?
++ Albumin decreases and γ-globulins show a broad increase
+- Albumin increases and γ-globulins disappear
+- Only α₁-globulins increase
+- It does not change
+- A narrow M-spike appears in the γ region
+= Albumin synthesis decreases.
+
+# Which fractions increase in acute inflammation?
++ α₁-globulins
++ α₂-globulins
+- Albumin
+- γ-globulins alone
+= Acute-phase proteins.
+
+// ===== Molecular-kinetic and optical properties =====
+# What is Brownian motion?
++ Random movement of colloidal particles caused by impacts of molecules of the medium
+- Directed movement of particles in an external electric field toward the oppositely charged electrode
+- Settling of particles under gravity
+- Movement of liquid through a porous barrier
+- Scattering of light by particles
+= Provides kinetic stability.
+
+# Why is the osmotic pressure of colloidal solutions very low?
++ The number of particles is small
+- The particles are very small and numerous
+- Colloids pass through the membrane
+- Colloids are uncharged
+- Colloids exist only in a gas medium
+= The oncotic pressure of plasma is ≈ 3.5–4 kPa.
+
+# What is an ultracentrifuge used for?
++ To speed up sedimentation and determine the molecular mass of proteins
+- To dialyze a colloidal solution
+- To prepare metal sols by electric arc and grind them with ultrasound
+- To observe the Tyndall effect
+- To liquefy a gel
+= The force of gravity is amplified.
+
+# What is the Tyndall effect?
++ A light beam passed through a colloidal solution is seen from the side as a bright cone
+- A true solution completely absorbs visible light, forming a dark cone, and heats up
+- Movement of particles in an electric field
+- A change in the color of a solution on heating
+- Random movement of particles
+= Not seen in a true solution.
+
+# According to Rayleigh's law, how does scattering depend on wavelength?
++ Inversely proportional to the fourth power of the wavelength
+- Directly proportional to the wavelength
+- Directly proportional to the square of the wavelength
+- It does not depend on the wavelength
+- Directly proportional to the cube of the wavelength
+= Blue light is scattered more strongly.
+
+# With which instruments can colloidal particles be seen?
++ Ultramicroscope
++ Electron microscope
+- An ordinary magnifying glass
+- Directly with the naked eye
+= Not visible with an ordinary light microscope.
+
+# Why does the ESR increase in inflammation?
++ Fibrinogen and globulins increase, and red blood cells stick together in "rouleaux"
+- The number of red blood cells rises sharply and the blood thickens
+- Albumin increases, repels red blood cells from each other and greatly raises their negative charge
+- The negative charge of red blood cells rises sharply
+- The density of blood plasma decreases
+= A sedimentation property.
+
+# Indicate the normal ESR values.
++ Men: 2–10 mm/h
++ Women: 2–15 mm/h
+- Men: 20–40 mm/h
+- Women: 50–70 mm/h
+= Increases in inflammation.
+
+# Indicate the advantages of nanoparticles in medicine.
++ They can enter tissues and cells
++ A drug or antibody can be attached to their surface
++ They accumulate more in tumors
+- They do not pass through any membrane
+- They dissolve only in the stomach
+- They are always nontoxic
+= 1–100 nm.
+
+# Match the nanoparticles with their uses: which pairs are correct?
++ Liposomes — liposomal doxorubicin
++ Lipid nanoparticles — mRNA vaccines
++ Iron oxide nanoparticles — MRI contrast
++ Silver nanoparticles — antibacterial dressings
+- Liposomes — MRI contrast
+- Silver nanoparticles — mRNA vaccines
+- Iron oxide — solvent-free delivery of paclitaxel
+- Lipid nanoparticles — antibacterial coatings
+= Albumin-bound nanoparticles — paclitaxel.
+
+# What structure do liposomes have?
++ Vesicles with a phospholipid bilayer
+- A metallic silver sol
+- A superparamagnetic iron oxide core
+- A drug bound to albumin
+- A network of polysaccharide fibers
+= They reduce drug toxicity.
+
+// ===== Stability and coagulation =====
+# Indicate the factors of aggregative stability.
++ The same charge of the particles (ζ-potential)
++ The solvation (hydration) shell
++ Protective colloids
+- Different charges of the particles
+- An excess of electrolytes
+- High temperature
+= The particles do not stick together.
+
+# What provides kinetic stability?
++ Brownian motion
+- The hydration shell
+- Particles sticking together
+- Adding an electrolyte
+- Coagulation
+= The particles do not settle.
+
+# Indicate the factors that cause coagulation.
++ Temperature
++ Stirring
++ Adding an oppositely charged sol
++ Electrolytes
+- Protective colloids
+- Thickening of the hydration shell
+- An increase in the ζ-potential
+- Peptization
+= The particles stick together and settle.
+
+# What is the coagulation threshold?
++ The lowest electrolyte concentration needed to start coagulation
+- The time when coagulation is fully complete
+- The maximum concentration of the sol
+- The largest particle size
+- The smallest amount of protective colloid needed to stop coagulation completely
+= Expressed in mmol/L.
+
+# According to the Schulze–Hardy rule, which ion causes coagulation?
++ An ion with a charge opposite to that of the granule
+- An ion with the same charge as the granule
+- Only neutral molecules
+- Only singly charged ions
+- Only H⁺ ions
+= The coagulating ion.
+
+# What is the ratio of coagulation thresholds for singly, doubly and triply charged ions?
++ ≈ 730:11:1
+- ≈ 1:2:3
+- ≈ 1:11:730
+- ≈ 3:2:1
+- ≈ 1:1:1
+= Proportional to the sixth power of the charge.
+
+# Which ion is the strongest coagulant for a negatively charged sol?
++ Al³⁺
+- Na⁺
+- Ca²⁺
+- Cl⁻
+- SO₄²⁻
+= Oppositely charged and with the highest charge.
+
+# Which ion is the strongest coagulant for a positively charged sol?
++ PO₄³⁻
+- Cl⁻
+- SO₄²⁻
+- Al³⁺
+- Na⁺
+= A triply charged anion.
+
+# Indicate the protective colloids.
++ Proteins
++ Gelatin
+- Sodium chloride
+- Aluminum sulfate
+= They protect lyophobic sols from coagulation.
+
+# Indicate the protein-protected silver sols.
++ Protargol
++ Collargol
+- Barium sulfate suspension
+- Simethicone
+= Antiseptic preparations.
+
+# If the protective property of blood proteins weakens, what becomes easier?
++ Stone formation
+- Cessation of blood coagulation
+- Hemolysis
+- Hemoglobin synthesis
+- Oxygen transport
+= Calcium phosphate and cholesterol particles are kept in colloidal form.
+
+// ===== Blood as a disperse system =====
+# In blood as a disperse system, what are the dispersion medium and the disperse phase?
++ Medium — plasma; phase — formed elements
+- Medium — red blood cells; phase — plasma
+- Medium — fibrinogen; phase — albumin
+- Medium — water; phase — salts only
+- Medium — platelets; phase — white blood cells
+= Mainly red blood cells.
+
+# What gives the surface of red blood cells its negative charge?
++ Sialic acids
+- Hemoglobin
+- Phosphate ions
+- Cholesterol
+- Glucose
+= ζ ≈ −15 mV.
+
+# Match the types of hemolysis with their causes: which pairs are correct?
++ Osmotic — infusion of a hypotonic solution
++ Chemical — saponins, bile acids
++ Biological — snake venom
++ Immune — incompatible blood transfusion
+- Osmotic — snake venom
+- Chemical — incompatible blood transfusion
+- Immune — distilled water
+- Biological — freezing and thawing
+= Physical — freezing and thawing, shaking.
+
+# Normally, at what NaCl concentration does hemolysis begin?
++ 0.46–0.48%
+- 0.9%
+- 0.32–0.34%
+- 0.1%
+- 1.5%
+= Complete hemolysis at 0.32–0.34%.
+
+# Decreased osmotic resistance is typical of which disease?
++ Hereditary spherocytosis
+- Iron deficiency anemia
+- Thalassemia
+- Polycythemia
+- Hemochromatosis
+= Spherical red cells take up little water before bursting.
+
+# What is agglutination?
++ Particles sticking together under the action of antibodies
+- Red blood cells bursting in a hypotonic medium
+- Conversion of fibrinogen into fibrin
+- A gel releasing liquid
+- Salting out of proteins
+= A specific type of coagulation.
+
+# Which sera are used for blood group typing?
++ Anti-A
++ Anti-B
++ Anti-D
+- Anti-C3
+- Anti-albumin
+- Anti-hemoglobin
+= Agglutination reaction.
+
+# How can blood coagulation be described in terms of disperse systems?
++ Plasma in the sol state turns into a gel
+- A gel turns into a sol
+- An emulsion turns into a foam
+- A suspension turns into a solution
+- Condensation of an aerosol
+= Fibrin forms a three-dimensional network.
+
+# What phenomenon is the shrinking of a blood clot with release of serum?
++ Syneresis
+- Thixotropy
+- Peptization
+- Swelling
+- Solubilization
+= Retraction.
+
+// ===== Coarse disperse systems =====
+# Match the types of emulsions: which pairs are correct?
++ Direct emulsion — oil in water (milk)
++ Inverse emulsion — water in oil (butter)
+- Direct emulsion — water in oil
+- Inverse emulsion — oil in water
+= Emulsifiers stabilize them.
+
+# What is the critical micelle concentration (CMC)?
++ The concentration at which surfactant molecules begin to join into micelles
+- The concentration at which colloidal particles coagulate
+- The concentration at which red blood cells hemolyze
+- The concentration at which a gel liquefies
+- The concentration at which a protein is salted out
+= Above it, micelles form.
+
+# How are the molecules arranged in a surfactant micelle in water?
++ Hydrophobic tails inside, hydrophilic heads outside
+- Hydrophilic heads inside, hydrophobic tails outside
+- Randomly
+- All parts in one plane
+- Only in a chain
+= Fats "dissolve" inside it.
+
+# What is solubilization?
++ The "dissolving" of water-insoluble substances inside micelles
+- A gel releasing liquid
+- Settling of colloidal particles
+- A protein becoming uncharged at the isoelectric point, losing its hydration shell and precipitating
+- Separation of an emulsion into layers
+= Fats, cholesterol.
+
+# Indicate the functions of bile acid salts in the intestine.
++ They emulsify fats into fine droplets
++ In mixed micelles they carry fat digestion products to the site of absorption
+- They directly hydrolyze fats
+- They denature proteins
+= The surface for lipase action increases.
+
+# What condition develops when bile is lacking?
++ Steatorrhea
+- Hemolysis
+- Hypernatremia
+- Hyperkalemia
+- Metabolic alkalosis
+= Fats and fat-soluble vitamins are not absorbed.
+
+# Indicate the stages of an emulsion separating into layers.
++ Creaming
++ Coalescence
+- Peptization
+- Swelling
+= The droplets float up and merge.
+
+# In inhalation therapy, which particle size is best for treatment?
++ 1–5 µm
+- Larger than 10 µm
+- 5–10 µm
+- Smaller than 1 µm
+- 50–100 µm
+= Reaches the small bronchi and bronchioles.
+
+# Where do particles larger than 10 µm mainly deposit?
++ In the nasopharynx and oral cavity
+- In the alveoli
+- In the bronchioles
+- In the trachea alone
+- In the pleural cavity and deep parts of the lung tissue
+= A spacer retains them.
+
+# What are the benefits of a spacer (holding chamber)?
++ The share of the drug reaching the bronchi increases
++ Oral candidiasis decreases
+- The speed of the aerosol increases
+- More large particles land in the mouth
+= Recommended for children and the elderly.
+
+// ===== Solutions of macromolecular compounds and gels =====
+# Indicate how solutions of macromolecular compounds differ from lyophobic sols.
++ They dissolve spontaneously
++ Thermodynamically stable
++ Have high viscosity
+- Coagulate with small amounts of electrolyte
+- Do not form without a stabilizer
+- Their precipitation is always irreversible
+= Solutions of biopolymers.
+
+# Which colloidal properties do solutions of macromolecular compounds have?
++ Slow diffusion
++ Inability to pass through a membrane
++ Tyndall effect
+- Fast diffusion
+- Free passage through a membrane
+- High osmotic pressure
+= The size of the molecules is close to that of colloidal particles.
+
+# What is swelling?
++ An increase in the volume of a macromolecular compound as it takes up solvent
+- A gel contracting and expelling liquid
+- Precipitation of a protein by salt
+- Colloidal particles sticking together
+- Rise of a liquid in a capillary
+= Limited and unlimited.
+
+# How does gelatin change in cold water?
++ Limited swelling — it only swells
+- Unlimited swelling — it dissolves completely
+- It coagulates
+- It is salted out
+- It does not change
+= It dissolves completely in hot water.
+
+# At what pH is swelling minimal?
++ At the isoelectric point
+- At pH 1
+- At pH 14
+- Always at pH 7
+- Swelling does not depend on pH
+= The protein is uncharged.
+
+# What is salting out?
++ A large amount of neutral salt removes the hydration shell of a protein and precipitates it
+- Irreversible denaturation of a protein by small amounts of electrolyte
+- Dissolution of a protein at its isoelectric point
+- Heat coagulation of a protein
+- Acid hydrolysis of a protein
+= Activity is preserved; (NH₄)₂SO₄.
+
+# Indicate examples of gels.
++ Gelatin
++ Agar
++ A blood clot
++ The vitreous body of the eye
+- Milk
+- Fog
+- Foam
+- Silver sol
+= A three-dimensional network holding the solvent.
+
+# What is thixotropy?
++ A gel liquefying when shaken and setting again at rest
+- A gel contracting over time and expelling liquid
+- A macromolecular compound taking up solvent
+- A sol precipitating under an electrolyte
+- Separation of an emulsion into layers
+= Different from syneresis.
+
+# What does the Donnan equilibrium cause?
++ Uneven distribution of small ions on the two sides of a membrane
+- Proteins passing freely through the membrane and distributing small ions evenly
+- Equal distribution of all ions
+- Liquefaction of a gel
+- Agglutination of red blood cells
+= Due to protein ions that cannot cross the membrane.
+
+# According to Poiseuille's law, what does volumetric flow depend on?
++ Directly on the fourth power of the radius, inversely on viscosity
+- Directly on the radius, also directly on viscosity, and not on length
+- Inversely on the square of the radius
+- Only on pressure, not on the radius
+- On the fourth power of viscosity
+= Q = π·r⁴·ΔP / (8·η·l).
+
+# What does blood viscosity mainly depend on?
++ Hematocrit
++ Fibrinogen level
+- Blood glucose
+- Plasma sodium
+= 4–5 times that of water.
+
+# Which risks increase in polycythemia?
++ Thrombosis
++ Stroke
++ Myocardial infarction
+- Bleeding
+- Hemolysis
+- Hypotension
+= Hematocrit 60–65%; viscosity increases.
+
+// ===== Skill =====
+# In the osmotic resistance test, how is the minimal resistance determined?
++ By the highest concentration at which the upper part turns pale pink
+- By the tube in which the sediment has disappeared completely and the solution is clear red
+- By the tube with the lowest concentration
+- By the tube in which the color has not changed
+- By the tube in which the solution boiled
+= The onset of hemolysis.

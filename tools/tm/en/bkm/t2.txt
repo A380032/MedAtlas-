@@ -1,0 +1,793 @@
+// BKM Topic 2: Structure and mechanism of action of enzymes. Kinetics. Regulation of activity
+
+// ===== Structure =====
+# What are enzymes?
++ Biological catalysts
+- Substances that serve only as energy sources
+- Lipids of the cell membrane
+- Vitamins not synthesized in the body
+- Only hormones
+= Almost all of them are proteins.
+
+# What are RNA molecules with catalytic activity called?
++ Ribozymes
+- Isoenzymes
+- Proenzymes (zymogens)
+- Abzymes (antibodies)
+- Apoenzymes
+= Non-protein enzymes.
+
+# Indicate examples of simple enzymes.
++ Pepsin
++ Trypsin
++ Ribonuclease
+- Succinate dehydrogenase (with FAD)
+- Pyruvate dehydrogenase (with TDP)
+- Aminotransferase (with PLP)
+= Consist only of amino acids.
+
+# Indicate the correct pairs for the components of a complex enzyme.
++ Apoenzyme — protein part
++ Cofactor — non-protein part
+- Apoenzyme — non-protein part
+- Cofactor — protein part
+= Holoenzyme = apoenzyme + cofactor.
+
+# Indicate the metal ions used as cofactors.
++ Zn²⁺
++ Mg²⁺
++ Cu²⁺
+- Na⁺ (osmotic only)
+- Cl⁻ (anion only)
+- Ar (inert gas)
+= Also Fe²⁺, Mn²⁺.
+
+# What is a prosthetic group?
++ A coenzyme tightly bound to the apoenzyme
+- A metal ion easily separated from the enzyme
+- An effector in the allosteric site
+- The part of the substrate bound to the active site
+- An enzyme inhibitor
+= FAD in succinate dehydrogenase.
+
+# Indicate the correct pairs of active site part and function.
++ Binding — recognizes and binds the substrate
++ Catalytic — carries out the chemical transformation
+- Binding — carries out the chemical transformation
+- Catalytic — binds the effector
+= The binding part determines specificity.
+
+# When is the active site formed?
++ When the tertiary structure is formed
+- Only in the primary structure
+- When the enzyme is denatured
+- When the substrate is broken down
+- When the enzyme loses its cofactor and is hydrolyzed
+= From amino acid residues located in different parts of the chain.
+
+# Indicate the amino acids frequently found in the catalytic part of the active site.
++ Serine
++ Histidine
++ Cysteine
+- Glycine (the smallest)
+- Alanine (hydrophobic)
+- Leucine (hydrophobic)
+= Also aspartate, glutamate.
+
+# What is the allosteric site?
++ The part that binds effectors
+- The part that binds the substrate
+- The part that carries out the chemical transformation
+- The part where the coenzyme is located
+- The N-terminus of the enzyme molecule
+= Outside the active site.
+
+# Indicate the features of allosteric enzymes.
++ Consist of several subunits
++ Their conformation changes when an effector binds
+- Consist of only one polypeptide chain
+- Effectors bind only to the active site
+= Quaternary structure.
+
+# What are isoenzymes?
++ Different forms catalyzing the same reaction
+- The same enzyme catalyzing different reactions
+- Enzyme inhibitors
+- Enzyme cofactors
+- Inactive enzyme precursors
+= They differ in structure and distribution.
+
+# Indicate the correct pairs of LDH isoenzyme and location.
++ LDH1 (H4) — heart muscle
++ LDH5 (M4) — liver and skeletal muscles
+- LDH1 (H4) — liver
+- LDH5 (M4) — heart muscle
+= Tetramer, 5 isoenzymes.
+
+# Indicate the correct pairs of creatine kinase isoenzyme and organ.
++ MM — skeletal muscle
++ MB — heart
++ BB — brain
+- MM — brain
+- MB — skeletal muscle
+- BB — heart
+= MB rises in myocardial infarction.
+
+// ===== Classification =====
+# How many classes are enzymes divided into?
++ 7
+- 4
+- 5
+- 10
+- 12
+= According to the type of reaction.
+
+# Indicate the correct pairs of enzyme class and reaction type.
++ Oxidoreductases — oxidation–reduction
++ Transferases — group transfer
++ Hydrolases — cleavage of bonds with water
+- Oxidoreductases — group transfer
+- Transferases — intramolecular rearrangement
+- Hydrolases — joining at the expense of ATP
+= Lyases, isomerases, ligases, translocases.
+
+# Indicate the correct pairs of enzyme class and reaction type.
++ Lyases — cleavage of bonds without hydrolysis
++ Isomerases — intramolecular rearrangement
++ Ligases — joining two molecules at the expense of ATP
+- Lyases — joining at the expense of ATP
+- Isomerases — cleavage with water
+- Ligases — intramolecular rearrangement
+= Translocases — transport across a membrane.
+
+# Indicate the correct pairs of enzyme and class.
++ Catalase — oxidoreductase
++ Aminotransferase — transferase
++ Lipase — hydrolase
+- Catalase — hydrolase
+- Aminotransferase — lyase
+- Lipase — isomerase
+= Kinases are transferases.
+
+# Indicate the correct pairs of enzyme and class.
++ Aldolase — lyase
++ Triose phosphate isomerase — isomerase
++ DNA ligase — ligase
+- Aldolase — ligase
+- Triose phosphate isomerase — transferase
+- DNA ligase — hydrolase
+= Na⁺,K⁺-ATPase — translocase.
+
+# Indicate examples of enzymes of the seventh class.
++ Na⁺,K⁺-ATPase
++ ATP synthase
+- Pepsin
+- Aldolase
+= Translocases.
+
+# Which class do decarboxylases belong to?
++ Lyases
+- Transferases
+- Hydrolases
+- Ligases
+- Isomerases
+= Cleavage of bonds without hydrolysis.
+
+# Which class does pyruvate carboxylase belong to?
++ Ligases
+- Lyases
+- Oxidoreductases
+- Hydrolases
+- Translocases
+= At the expense of ATP energy.
+
+# How many numbers does an enzyme code (EC number) consist of?
++ 4
+- 2
+- 3
+- 6
+- 7
+= EC 1.1.1.27 — LDH.
+
+// ===== Mechanism =====
+# How do enzymes accelerate a reaction?
++ They lower the activation energy
+- They shift the reaction equilibrium
+- They change ΔG
+- They raise the temperature
+- They shift the equilibrium by increasing the amount of substrate
+= By 10⁸–10¹² times.
+
+# What does not change under the action of an enzyme?
++ The equilibrium state
++ The overall energy change (ΔG)
+- The reaction rate
+- The activation energy
+= Only the rate changes.
+
+# Indicate the steps of an enzymatic reaction in the correct order.
++ E + S → ES → EP → E + P
+- E + P → EP → ES → E + S
+- ES → E + S → EP → P
+- E → S → P → E
+- EP → E + S → ES → P
+= The enzyme remains unchanged.
+
+# Indicate the correct pairs of substrate–active site fit models.
++ Fischer — "lock and key"
++ Koshland — "induced fit"
+- Fischer — "induced fit"
+- Koshland — "lock and key"
+= The modern view is Koshland's.
+
+# Indicate the chemical mechanisms of catalysis.
++ Acid–base catalysis
++ Covalent catalysis
++ Metal ion catalysis
+- Denaturation of the substrate
+- Raising the temperature
+- Changing ΔG
+= Also bringing the substrates close together (proximity).
+
+// ===== Properties =====
+# Indicate the correct pairs of specificity type and example.
++ Absolute — urease
++ Relative (group) — lipase
++ Stereospecificity — L-amino acid oxidase
+- Absolute — pepsin
+- Relative — arginase
+- Stereospecificity — phosphatases
+= Arginase is also absolute.
+
+# How does the reaction rate change when the temperature rises by 10 °C?
++ It increases 2-fold
+- It increases 10-fold
+- It decreases 2-fold
+- It does not change
+- It increases 100-fold
+= Up to denaturation.
+
+# What is the temperature optimum of human enzymes?
++ 37–40 °C
+- 0–4 °C
+- 60–70 °C
+- 100 °C
+- 20 °C
+= Denaturation above 40–50 °C.
+
+# What happens to enzymes at low temperature?
++ Reversible inactivation
+- Irreversible denaturation
+- A sharp increase in activity
+- Hydrolysis
+- Loss of specificity
+= The basis for storing organs in the cold.
+
+@ p25_3
+# According to the figure, indicate the correct pairs for the pH optimum of pepsin and trypsin.
++ Pepsin — 1.5–2
++ Trypsin — 7.8–8.5
+- Pepsin — 7.8–8.5
+- Trypsin — 1.5–2
+= Salivary amylase — 6.8.
+
+# Indicate the correct pairs of enzyme and pH optimum.
++ Alkaline phosphatase — 9–10
++ Acid phosphatase — 4.5–5.0
++ Salivary amylase — 6.8–7.0
+- Alkaline phosphatase — 4.5–5.0
+- Acid phosphatase — 9–10
+- Salivary amylase — 1.5–2.0
+= Acidic in lysosomes.
+
+# What does the pH optimum of an enzyme depend on?
++ The ionization of groups
+- Only temperature
+- Only the substrate mass
+- Only the color of the cofactor
+- The length and mass of the enzyme molecule
+= It is specific for each enzyme.
+
+// ===== Kinetics =====
+# With excess substrate, how does the reaction rate depend on the amount of enzyme?
++ Directly proportional
+- Inversely proportional
+- It does not depend on it
+- Logarithmically
+- Depends only on Km
+= The basis for determining activity.
+
+@ p26_4
+# According to the figure, what is the shape of the Michaelis–Menten curve?
++ Hyperbolic
+- A straight line
+- Sinusoidal
+- S-shaped (always)
+- A downward parabola
+= It approaches Vmax.
+
+# What is the Michaelis constant (Km)?
++ The substrate concentration at Vmax/2
+- The maximum reaction rate
+- The enzyme concentration
+- The inhibitor concentration
+- The product concentration
+= mol/L.
+
+# How are Km and the affinity of the enzyme for the substrate related?
++ The smaller the Km, the higher the affinity
+- The larger the Km, the higher the affinity
+- Km does not depend on affinity
+- Km depends only on temperature
+- Km depends only on pH
+= Affinity.
+
+# Indicate the correct pairs of hexokinase and glucokinase Km values.
++ Hexokinase — ≈ 0.1 mmol/L
++ Glucokinase — ≈ 10 mmol/L
+- Hexokinase — ≈ 10 mmol/L
+- Glucokinase — ≈ 0.1 mmol/L
+= Glucokinase works in the liver after a meal.
+
+# Which relationship does the Lineweaver–Burk plot express?
++ 1/v as a function of 1/[S]
+- v as a function of [S]
+- v as a function of temperature
+- v as a function of pH
+- [S] as a function of time
+= A double-reciprocal plot.
+
+# Indicate the correct pairs for the axis intercepts of the Lineweaver–Burk plot.
++ y-axis — 1/Vmax
++ x-axis — −1/Km
+- y-axis — −1/Km
+- x-axis — 1/Vmax
+= A straight line.
+
+# Indicate the correct pairs for units of enzyme activity.
++ International unit — 1 µmol of substrate per 1 minute
++ Katal — 1 mol of substrate per 1 second
+- International unit — 1 mol of substrate per 1 second
+- Katal — 1 µmol of substrate per 1 minute
+= 1 U = 16.67 nkat.
+
+# What is specific activity?
++ Activity per 1 mg of protein
+- Activity per 1 L of blood
+- The mass of 1 g of tissue
+- The number of reactions per 1 minute
+- The ratio of Km to Vmax (kinetic coefficient)
+= An indicator of enzyme purity.
+
+// ===== Inhibitors =====
+# Indicate the correct pairs of irreversible inhibitor and target.
++ Organophosphorus compounds — acetylcholinesterase
++ Aspirin — cyclooxygenase
++ Cyanides — cytochrome oxidase
+- Organophosphorus compounds — cyclooxygenase
+- Aspirin — cytochrome oxidase
+- Cyanides — acetylcholinesterase
+= Heavy metals — SH groups.
+
+# What is characteristic of irreversible inhibition?
++ Covalent binding to an active site group
+- Its effect disappears when substrate is increased
+- Reversible binding to the allosteric site
+- An increase in the amount of enzyme
+- Only under the influence of temperature
+= Sarin, chlorophos.
+
+# Indicate the features of competitive inhibition.
++ The inhibitor resembles the substrate
++ Its effect disappears when substrate is increased
++ Km increases, Vmax does not change
+- The inhibitor binds to the allosteric site
+- Vmax decreases, Km does not change
+- Forms a covalent bond
+= Competition for the active site.
+
+# Indicate the features of noncompetitive inhibition.
++ Binds outside the active site
++ Vmax decreases, Km does not change
+- Its effect disappears when substrate is increased
+- Km increases, Vmax does not change
+= The conformation changes.
+
+# Indicate the correct pairs of competitive inhibitor and enzyme.
++ Malonate — succinate dehydrogenase
++ Methotrexate — dihydrofolate reductase
++ Statins — HMG-CoA reductase
+- Malonate — HMG-CoA reductase
+- Methotrexate — succinate dehydrogenase
+- Statins — dihydrofolate reductase
+= Sulfonamides — bacterial folate synthesis.
+
+# Sulfonamides compete with which substance?
++ Para-aminobenzoic acid
+- Glucose
+- Succinate
+- Urea
+- Acetylcholine (at cholinergic synapses)
+= Folate synthesis in bacteria.
+
+@ p26_4
+# According to the figure, where do the Lineweaver–Burk lines intersect with a competitive inhibitor?
++ On the y-axis
+- On the x-axis
+- Below the origin
+- They do not intersect (parallel)
+- At 1/[S] = 2
+= Vmax does not change.
+
+# Indicate the correct pairs of drug and target enzyme.
++ Captopril — angiotensin-converting enzyme
++ Allopurinol — xanthine oxidase
++ Neostigmine — acetylcholinesterase
+- Captopril — xanthine oxidase
+- Allopurinol — acetylcholinesterase
+- Neostigmine — cyclooxygenase
+= Enzyme inhibitors as drugs.
+
+# Why is ethanol given in methanol poisoning?
++ It competes for alcohol dehydrogenase
+- It breaks down methanol directly
+- It binds formaldehyde
+- It enhances renal excretion
+- It activates acetylcholinesterase
+= Formation of toxic formaldehyde slows down.
+
+# Which enzyme inhibitor is used in gout?
++ Allopurinol
+- Captopril
+- Neostigmine
+- Aspirin
+- Methotrexate
+= Xanthine oxidase.
+
+// ===== Regulation =====
+# Indicate the ways of regulating enzyme activity.
++ Change in the amount of enzyme
++ Activation of a proenzyme
++ Covalent modification
++ Allosteric regulation
+- Denaturation of the substrate molecule
+- Change of the enzyme class
+- Removal of the active site
+- Breakdown of vitamins
+= Also compartmentalization.
+
+# Indicate the correct pairs of hormone and induced enzyme.
++ Cortisol — gluconeogenesis enzymes
++ Insulin — glucokinase
+- Cortisol — glucokinase
+- Insulin — gluconeogenesis enzymes
+= Induction of synthesis.
+
+# Indicate the correct pairs of proenzyme and activating factor.
++ Trypsinogen — enteropeptidase
++ Pepsinogen — HCl
+- Trypsinogen — HCl
+- Pepsinogen — enteropeptidase
+= Partial proteolysis.
+
+# Indicate the systems activated by partial proteolysis.
++ Blood clotting factors
++ The complement system
+- Glycogen phosphorylase
+- Protein kinase A
+= Zymogens.
+
+# In covalent modification, which amino acid residues are phosphorylated?
++ Serine
++ Threonine
++ Tyrosine
+- Glycine
+- Alanine
+- Proline
+= Protein kinases.
+
+# How does enzyme activity change upon phosphorylation?
++ Glycogen phosphorylase — becomes active
++ Glycogen synthase — becomes inactive
+- Glycogen phosphorylase — becomes inactive
+- Glycogen synthase — becomes active
+= Covalent modification.
+
+# What is feedback inhibition (retroinhibition)?
++ Inhibition of the key enzyme by the end product of the pathway
+- Activation of the enzyme by the substrate
+- Activation of the enzyme by proteolysis
+- Phosphorylation of the enzyme
+- Induction of enzyme synthesis
+= Negative feedback.
+
+@ p27_5
+# According to the figure, which enzyme does the end product P inhibit?
++ Enzyme 1 (key, allosteric)
+- Enzyme 2
+- Enzyme 3
+- All enzymes equally
+- None; it only binds the substrate
+= Allosteric inhibition.
+
+# How is protein kinase A activated by cAMP?
++ The regulatory subunits dissociate
+- The catalytic subunits are degraded
+- The enzyme is hydrolyzed
+- A phosphate is released
+- Partial proteolysis
+= Protein–protein interaction.
+
+// ===== Medical enzymology =====
+# Indicate the branches of medical enzymology.
++ Enzyme diagnostics
++ Enzymopathology
++ Enzyme therapy
+- Enzyme calorimetry
+- Enzyme geography
+- Enzyme surgery
+= Three branches.
+
+# Why does enzyme activity in blood serum increase when cells are damaged?
++ Because of cytolysis, cellular enzymes are released into the blood
+- Enzymes are newly synthesized in the blood
+- The liver overproduces enzymes
+- The kidneys stop excreting enzymes
+- Enzymes come with food and are absorbed from the intestine into the blood
+= Organ-specific enzymes.
+
+# Indicate examples of enzymopathies.
++ Phenylketonuria
++ Galactosemia
++ G6PD deficiency
+- Influenza
+- Tuberculosis
+- Malaria
+= Inherited enzyme deficiency.
+
+# Indicate the correct pairs of enzyme preparation and its use.
++ Pancreatin — digestive insufficiency
++ Streptokinase — dissolving thrombi
++ Asparaginase — leukemia
+- Pancreatin — leukemia
+- Streptokinase — digestive insufficiency
+- Asparaginase — dissolving thrombi
+= Enzyme therapy.
+
+# Indicate the correct pairs of elevated serum enzyme and disease.
++ ALT — hepatitis
++ CK-MB — myocardial infarction
++ α-Amylase, lipase — acute pancreatitis
+- ALT — acute pancreatitis
+- CK-MB — hepatitis
+- α-Amylase — myocardial infarction
+= Organ specificity.
+
+# Which enzymes rise in cholestasis?
++ Alkaline phosphatase
++ GGT
+- CK-MB
+- Acid phosphatase
+= Biliary tract enzymes.
+
+# Which enzyme rises in prostate cancer?
++ Acid phosphatase
+- Alkaline phosphatase
+- ALT
+- Lipase
+- CK-MM
+= An enzyme of the prostate gland.
+
+# How long after myocardial infarction does CK-MB rise?
++ After 3–6 hours
+- After 3–6 days
+- After 1 week
+- After 1 month
+- After 10 minutes
+= Peaks at 1–2 days.
+
+# Indicate the advantages of immobilized enzymes.
++ They can be used repeatedly
++ More stable
+- Single use
+- Rapidly degraded
+= Glucometer test strips.
+
+// ===== Laboratory =====
+# Indicate the correct pairs of color reaction with iodine in the Wohlgemuth method.
++ Starch — blue
++ Dextrins — violet-red
++ Maltose — no color
+- Starch — no color
+- Dextrins — blue
+- Maltose — violet-red
+= Determination of amylase activity.
+
+# Under what conditions are the test tubes incubated in the Wohlgemuth method?
++ 38 °C, 30 minutes
+- 0 °C, 1 hour
+- 100 °C, 5 minutes
+- 20 °C, 24 hours
+- 56 °C, 10 minutes
+= Then they are cooled.
+
+# If the yellow color is in the tube with a 1:160 dilution, what is the amylase activity?
++ 320
+- 160
+- 80
+- 640
+- 32
+= A = 2 mL × 160.
+
+# What is the normal activity of salivary amylase by Wohlgemuth?
++ 160–320 units
+- 16–64 units
+- 1–2 units
+- 5000 units
+- 1000–2000 units
+= In urine 16–64 units.
+
+# In which disease does urinary amylase (diastase) rise sharply?
++ Acute pancreatitis
+- Hepatitis
+- Myocardial infarction
+- Rickets
+- Prostate cancer
+= Normal 16–64 units.
+
+# Indicate the correct pairs of results in the enzyme specificity experiment.
++ Starch + saliva — Trommer positive
++ Sucrose + saliva — Trommer negative
+- Starch + saliva — Trommer negative
+- Sucrose + saliva — Trommer positive
+= Amylase does not hydrolyze sucrose.
+
+# What is the red precipitate in the Trommer reaction?
++ Cu₂O
+- CuSO₄
+- Cu(OH)₂ (blue)
+- CuO (black)
+- NaCl
+= A reducing sugar is present.
+
+# Indicate the correct pairs for the effect of temperature on amylase activity.
++ 38 °C — starch is rapidly broken down
++ 0 °C — very slowly
++ 100 °C — not broken down
+- 38 °C — not broken down
+- 0 °C — rapidly broken down
+- 100 °C — rapidly broken down
+= Denaturation on boiling.
+
+# Indicate the correct pairs of amylase activator and inhibitor.
++ Activator — Cl⁻ (NaCl)
++ Inhibitor — Cu²⁺ (CuSO₄)
+- Activator — Cu²⁺
+- Inhibitor — Cl⁻
+= Effect of ions.
+
+# How is the De Ritis ratio calculated?
++ AST/ALT
+- ALT/AST
+- CK/LDH
+- Amylase/lipase
+- GGT/alkaline phosphatase
+= Normal 1.33 ± 0.42.
+
+# Indicate the correct pairs of De Ritis ratio and condition.
++ Less than 1 — hepatitis
++ More than 2 — myocardial infarction or alcoholic hepatitis
+- Less than 1 — myocardial infarction
+- More than 2 — viral hepatitis
+= ALT predominates in hepatitis.
+
+# If the Lineweaver–Burk lines intersect on the x-axis, what type of inhibition is it?
++ Noncompetitive
+- Competitive
+- Irreversible covalent
+- Feedback inhibition
+- No inhibition
+= Km unchanged, Vmax decreased.
+
+// ===== Additional =====
+# What is the science that studies enzymes called?
++ Enzymology
+- Endocrinology (the science of hormones)
+- Hematology
+- Immunology
+- Pharmacology
+= Enzyme is a synonym of ferment.
+
+# How is the working name of an enzyme formed?
++ Substrate + reaction type + "-ase"
+- Surname of the discovering scientist + "-in"
+- Only the reaction type, without the substrate
+- Cofactor name + "-ose"
+- Only the class number
+= Lactate dehydrogenase.
+
+# Indicate examples of oxidoreductases.
++ Dehydrogenases
++ Catalase
++ Peroxidase
+- Aminotransferases
+- Phosphatases
+- Mutases
+= Oxidation–reduction.
+
+# Indicate examples of hydrolases.
++ Pepsin
++ Amylase
++ Phosphatases
+- Kinases
+- Aldolase
+- Epimerases
+= With the participation of water.
+
+# Indicate examples of isomerases.
++ Mutases
++ Epimerases
+- Methyltransferases
+- Glutamine synthetase
+= Intramolecular rearrangement.
+
+# Indicate the enzymes with absolute specificity.
++ Urease
++ Arginase
+- Pepsin
+- Lipase
+= Only one substrate.
+
+# In covalent catalysis, with which active site residues does the substrate bind temporarily?
++ Serine or cysteine
+- Glycine or alanine (no side chain)
+- Leucine or valine (hydrophobic)
+- Proline or phenylalanine
+- Methionine or tryptophan
+= Covalent intermediate complex.
+
+# At low substrate concentration, how does the reaction rate depend on it?
++ Directly proportional
+- Inversely proportional
+- It does not depend on it at all
+- Always equal to Vmax
+- Decreases logarithmically
+= As it increases, the rate approaches Vmax.
+
+# Indicate the Michaelis–Menten equation.
++ v = Vmax · [S] / (Km + [S])
+- v = Km · [S] / (Vmax + [S])
+- v = Vmax / [S]
+- v = Km + Vmax · [S]
+- v = [S] / Vmax
+= Hyperbolic relationship.
+
+# Indicate the correct pairs of allosteric effector types.
++ Activator — increases activity
++ Inhibitor — decreases activity
+- Activator — decreases activity
+- Inhibitor — increases activity
+= Binds to the allosteric site.
+
+# Which enzyme do proton pump inhibitors block?
++ H⁺,K⁺-ATPase
+- Na⁺,K⁺-ATPase
+- Cyclooxygenase
+- Xanthine oxidase
+- Acetylcholinesterase
+= Gastric juice acidity decreases.
+
+# Which enzyme inhibitor is used in myasthenia gravis?
++ Neostigmine
+- Allopurinol
+- Captopril
+- Aspirin
+- Statins
+= An acetylcholinesterase inhibitor.
+
+# Which enzymes rise in alcoholism?
++ GGT
++ AST
+- Acid phosphatase (prostate)
+- CK-BB
+= AST/ALT may exceed 2.

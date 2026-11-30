@@ -1,0 +1,816 @@
+// BKM topic 17: Translation. Regulation of gene expression
+
+// ===== Genetic code =====
+# How many codons are there in the genetic code in total?
++ 64
+- 20
+- 61
+- 16
+- 128
+= 4³ = 64.
+
+# Indicate the stop codons.
++ UAA
++ UAG
++ UGA
+- AUG
+- UGG
+- GUG
+= They do not encode an amino acid.
+
+# What is the start codon and which amino acid does it encode?
++ AUG — methionine
+- UAA — methionine
+- AUG — tryptophan
+- UGG — methionine
+- GUG — valine (the main start codon in eukaryotes)
+= It sets the reading frame.
+
+# Indicate the correct pairs of genetic code properties and their meanings.
++ Degenerate — one amino acid is encoded by several codons
++ Unambiguous — each codon encodes only one amino acid
++ Universal — nearly the same in all organisms
+- Degenerate — each codon encodes several amino acids
+- Unambiguous — one codon for each amino acid
+- Universal — each species has its own code
+= Triplet, commaless, nonoverlapping.
+
+# Indicate the amino acids encoded by only one codon.
++ Methionine
++ Tryptophan
+- Leucine
+- Serine
+= Exceptions to degeneracy.
+
+# Indicate the amino acids encoded by six codons.
++ Leucine
++ Serine
++ Arginine
+- Methionine
+- Tryptophan
+- Histidine
+= Those with the most codons.
+
+# What does the "commaless" property of the genetic code mean?
++ There are no separating signals between codons
+- Each nucleotide belongs to two codons
+- One codon encodes several amino acids and the reading frame is random
+- Codons are separated only by stop codons
+- Codons consist of two nucleotides
+= The frame is set from the start codon.
+
+# How does the genetic code differ in mitochondria?
++ UGA — tryptophan
+- AUG — stop
+- UAA — methionine
+- UGG — stop
+- Codons consist of two nucleotides
+= A minor deviation from universality.
+
+# What does the wobble hypothesis explain?
++ That 61 codons can be read by ≈ 40 different tRNAs
+- The number of stop codons
+- The structure of the ribosome
+- That codons overlap each other and are read twice
+- The function of the cap
+= Pairing at the 3rd nucleotide is less strict.
+
+# With which nucleotides can inosine in the anticodon pair?
++ U
++ C
++ A
+- G
+- T
+- I
+= Wobble pairing.
+
+# Which codon encodes selenocysteine?
++ UGA (in a special context)
+- AUG
+- UAA
+- UGG
+- UAG (always)
+= The 21st amino acid.
+
+// ===== Components =====
+# Indicate the correct facts about tRNA structure.
++ Secondary structure — "cloverleaf"
++ Tertiary structure — L-shape
++ CCA at the 3′ end
+- Secondary structure — double helix
+- Poly(A) at the 5′ end
+- Contains a cap
+= Anticodon loop.
+
+# Indicate the functions of aminoacyl-tRNA synthetases.
++ They activate the amino acid
++ They attach it to the corresponding tRNA
++ They hydrolyze a wrongly attached amino acid
+- They form the peptide bond
+- They translocate the ribosome
+- They recognize the stop codon
+= The main guarantee of translation accuracy.
+
+# How many high-energy bonds are used to activate an amino acid?
++ 2
+- 1
+- 4
+- 0
+- 6
+= ATP → AMP + PPᵢ.
+
+# Indicate the correct pairs for ribosomes.
++ Prokaryotes — 70S (30S and 50S subunits)
++ Eukaryotes — 80S (40S + 60S)
+- Prokaryotes — 80S (40S + 60S)
+- Eukaryotes — 70S (30S + 50S)
+= Mitochondria have 70S-type ribosomes.
+
+# Indicate the correct pairs of subunit and rRNA.
++ 40S — 18S rRNA
++ 60S — 28S, 5.8S, 5S rRNA
++ 30S — 16S rRNA
+- 40S — 28S rRNA
+- 60S — 18S rRNA
+- 30S — 23S rRNA
+= 50S — 23S, 5S rRNA.
+
+# Indicate the correct pairs for the active sites of the ribosome.
++ A — the incoming aminoacyl-tRNA
++ P — peptidyl-tRNA
++ E — exit
+- A — peptidyl-tRNA
+- P — exit
+- E — aminoacyl-tRNA
+= Three sites.
+
+# Indicate the correct pairs of energy sources required for protein synthesis.
++ ATP — amino acid activation
++ GTP — initiation, elongation, termination
+- ATP — translocation
+- GTP — amino acid activation
+= Mg²⁺ and K⁺ are also required.
+
+// ===== Stages =====
+@ p179_34
+# According to the figure, where does amino acid activation take place?
++ In the cytosol
+- In the nucleus
+- In the mitochondria
+- In the lysosome
+- In the Golgi apparatus
+= Aminoacyl-tRNA synthetase.
+
+@ p179_34
+# According to the figure, what is the correct sequence of translation stages?
++ Activation → initiation → elongation → termination
+- Initiation → activation → termination → elongation
+- Elongation → initiation → activation → termination
+- Termination → elongation → initiation → activation
+- Activation → elongation → initiation → termination
+= Followed by post-translational modification.
+
+@ p179_34
+# According to the figure, indicate the steps of elongation.
++ Aminoacyl-tRNA enters the A site
++ The peptidyl transferase reaction
++ Translocation
+- Binding to the cap
+- Recognition of the stop codon
+- Scanning
+= Repeated for each codon.
+
+@ p179_34
+# According to the figure, indicate the post-translational modifications.
++ Folding
++ Proteolysis
++ Glycosylation
+- Splicing
+- Polyadenylation
+- Cap addition
+= Phosphorylation and hydroxylation as well.
+
+# Which factor recognizes the mRNA cap during initiation in eukaryotes?
++ eIF4E
+- eIF2
+- eEF1α
+- eEF2
+- eRF1
+= Scanning begins.
+
+# Indicate the features of eukaryotic initiation.
++ The 40S subunit binds to the cap
++ Scanning proceeds to the first AUG
++ The initiator is Met-tRNAᵢ
+- The Shine–Dalgarno sequence is recognized
+- The initiator is formylmethionine-tRNA
+- The 60S subunit binds first
+= Kozak sequence.
+
+# Indicate the correct pairs for prokaryotic and eukaryotic initiation.
++ Prokaryotes — formylmethionine-tRNA, Shine–Dalgarno
++ Eukaryotes — Met-tRNAᵢ, cap-dependent scanning
+- Prokaryotes — cap-dependent scanning
+- Eukaryotes — formylmethionine-tRNA and Shine–Dalgarno recognition by 16S rRNA
+= 16S rRNA recognizes the Shine–Dalgarno sequence.
+
+# When the initiation complex is formed, in which site is Met-tRNAᵢ located?
++ P
+- A
+- E
+- In the peptidyl transferase center
+- On the cap
+= The next aminoacyl-tRNA enters the A site.
+
+# Indicate the correct pairs of elongation factors and their functions.
++ eEF1α-GTP — brings aminoacyl-tRNA to the A site
++ eEF2-GTP — translocation
+- eEF1α — translocation
+- eEF2 — brings aminoacyl-tRNA to the A site and checks the codon
+= Diphtheria toxin inactivates eEF2.
+
+# Which molecule has peptidyl transferase activity?
++ 28S rRNA
+- 18S rRNA
+- eEF2
+- tRNA
+- mRNA
+= A ribozyme; 23S rRNA in prokaryotes.
+
+# What does peptidyl transferase catalyze?
++ Transfer of the peptide to the amino group of the amino acid in the A site
+- Attachment of an amino acid to tRNA
+- Moving the ribosome one codon along the mRNA and releasing the empty tRNA to the E site
+- Recognition of the stop codon and binding of release factors
+- Recognition of the cap
+= A peptide bond is formed.
+
+# What happens during translocation?
++ The ribosome moves by one codon
++ Peptidyl-tRNA moves to the P site
++ The empty tRNA moves to the E site
+- The amino acid is activated
+- The peptide bond is broken
+- The 60S subunit dissociates
+= eEF2-GTP.
+
+# How many high-energy bonds in total are used to form each peptide bond?
++ 4
+- 1
+- 2
+- 6
+- 10
+= 2 for activation, 2 GTP in elongation.
+
+# What is a polysome?
++ Many ribosomes reading one mRNA at the same time
+- Several different mRNA molecules bound to one ribosome at the same time
+- The large subunit of the ribosome
+- A complex of proteasomes
+- A cluster of lysosomes
+= Synthesis efficiency increases.
+
+# Indicate the features of termination.
++ A stop codon enters the A site
++ Release factors bind
++ The peptide is transferred to water
+- A tRNA binds to the stop codon
+- The peptide is transferred to a new amino acid
+- No GTP is used
+= The ribosome dissociates into subunits.
+
+# Indicate the eukaryotic release factors.
++ eRF1
++ eRF3
+- eIF4E
+- eEF2
+= With the participation of GTP.
+
+// ===== Post-translational =====
+# Indicate the chaperones.
++ Hsp70
++ Hsp60 (chaperonins)
+- Ubiquitin
+- Proteasome
+= They prevent misfolding.
+
+# How are misfolded proteins degraded?
++ By the ubiquitin–proteasome system
+- By being retranslated on the ribosome
+- By being incorporated into DNA in the nucleus
+- By being oxidized in mitochondria
+- By being glycosylated in the Golgi apparatus and secreted from the cell
+= Ubiquitin is the degradation tag.
+
+# Indicate the diseases associated with defective folding.
++ Prion diseases
++ Alzheimer disease
++ Cystic fibrosis (ΔF508)
+- Hemophilia A
+- Phenylketonuria
+- Lesch–Nyhan syndrome
+= Parkinson disease (α-synuclein) as well.
+
+# Indicate the correct pairs of disease and aggregating protein.
++ Alzheimer disease — β-amyloid
++ Parkinson disease — α-synuclein (Lewy bodies)
+- Alzheimer disease — α-synuclein
+- Parkinson disease — β-amyloid
+= Proteinopathies.
+
+# Which particle targets secretory proteins to the rough ER?
++ SRP
+- SSB
+- ORC
+- CAP
+- IRP
+= It recognizes the N-terminal signal peptide.
+
+# Which tag targets lysosomal enzymes to the lysosome?
++ Mannose-6-phosphate
+- Glucose-6-phosphate
+- Ubiquitin
+- Signal peptide (N-terminal, for the ER)
+- 7-Methylguanosine
+= Absence of the tag causes I-cell disease.
+
+# What is the cause of I-cell disease?
++ Absence of the mannose-6-phosphate tag
+- Absence of ubiquitin
+- Lack of hydroxylation of proline and lysine in collagen molecules
+- Lack of carboxylation of prothrombin
+- Lack of histone acetylation
+= Lysosomal enzymes are secreted out of the cell.
+
+# Indicate the correct pairs of modification and example.
++ Partial proteolysis — proinsulin → insulin
++ γ-Carboxylation — prothrombin
++ Hydroxylation — collagen
++ Lipidation — Ras proteins
+- Partial proteolysis — hydroxylation of collagen
+- γ-Carboxylation — histones
+- Hydroxylation — prothrombin
+- Lipidation — disulfide bonds of immunoglobulins
+= Acetylation — histones.
+
+# Indicate the correct pairs of modification and required vitamin.
++ Hydroxylation of proline and lysine — vitamin C
++ γ-Carboxylation of glutamate — vitamin K
+- Hydroxylation of proline — vitamin K
+- γ-Carboxylation of glutamate residues — vitamin C (ascorbate)
+= Scurvy and bleeding.
+
+# Indicate the amino acid residues that are phosphorylated.
++ Serine
++ Threonine
++ Tyrosine
+- Glycine
+- Alanine
+- Leucine
+= By the action of kinases.
+
+# Indicate the proteins that contain disulfide bonds.
++ Insulin
++ Immunoglobulins
+- Histones
+- Ras proteins
+= Between cysteine residues.
+
+// ===== Inhibitors =====
+# Indicate the correct pairs of antibiotic and ribosomal subunit.
++ Streptomycin — 30S
++ Tetracycline — 30S
++ Chloramphenicol — 50S
++ Erythromycin — 50S
+- Streptomycin — 50S
+- Tetracycline — 80S
+- Chloramphenicol — 30S
+- Erythromycin — 30S
+= Linezolid — 50S.
+
+# Indicate the correct pairs of antibiotic and mechanism of action.
++ Tetracycline — blocks binding of aminoacyl-tRNA to the A site
++ Chloramphenicol — inhibits peptidyl transferase
++ Erythromycin — blocks translocation
+- Tetracycline — blocks translocation
+- Chloramphenicol — causes misreading of the code
+- Erythromycin — inhibits peptidyl transferase
+= Aminoglycosides disrupt initiation.
+
+# What is the mechanism of action of aminoglycosides?
++ They disrupt initiation and cause misreading of the code
+- They inhibit peptidyl transferase
+- They block translocation
+- They ADP-ribosylate eEF2
+- As an aminoacyl-tRNA analog, they cause premature chain termination
+= They bind to 30S.
+
+# What is the mechanism of action of puromycin?
++ As an aminoacyl-tRNA analog, it causes premature chain termination
+- It binds to the 30S subunit
+- It inactivates eEF2
+- It removes an adenine from 28S rRNA
+- It irreversibly inhibits the peptidyl transferase center only in eukaryotic ribosomes
+= In prokaryotes and eukaryotes.
+
+# How does diphtheria toxin act?
++ It inactivates eEF2 by ADP-ribosylation
+- It binds to the 30S subunit
+- It inhibits peptidyl transferase
+- It removes an adenine from 28S rRNA
+- It degrades the mRNA cap
+= Translocation stops.
+
+# How does ricin act?
++ It removes an adenine from 28S rRNA
+- It ADP-ribosylates eEF2
+- It binds to 30S like tetracycline
+- It inhibits aminoacyl-tRNA synthetase
+- It inhibits RNA polymerase II
+= An N-glycosidase; Shiga toxin as well.
+
+# Indicate the protein synthesis inhibitors that are toxic to humans.
++ Cycloheximide
++ Ricin
++ Diphtheria toxin
+- Tetracycline (at therapeutic doses)
+- Erythromycin
+- Streptomycin
+= They act on eukaryotic ribosomes.
+
+# What is the selective action of antibiotics based on?
++ The structural difference between 70S and 80S ribosomes
+- The absence of DNA in bacteria
+- The absence of ribosomes in humans
+- The absence of ATP in bacteria
+- The complete absence of aminoacyl-tRNA synthetases in bacterial cells
+= Selective action on prokaryotic ribosomes.
+
+# Why can chloramphenicol damage the bone marrow?
++ Mitochondria have 70S-type ribosomes
+- It alkylates DNA
+- It hemolyzes erythrocytes
+- It blocks iron absorption
+- It blocks folate synthesis
+= Aplastic anemia.
+
+# Which antibiotic is associated with "gray baby syndrome" in newborns?
++ Chloramphenicol
+- Penicillin
+- Erythromycin
+- Tetracycline
+- Gentamicin
+= Deficient glucuronidation.
+
+# Indicate the correct pairs of antibiotic and adverse effect.
++ Aminoglycosides — ototoxicity
++ Tetracyclines — tooth discoloration
++ Chloramphenicol — aplastic anemia
+- Aminoglycosides — tooth discoloration
+- Tetracyclines — aplastic anemia
+- Chloramphenicol — ototoxicity
+= Related to mitochondrial ribosomes.
+
+// ===== Regulation in prokaryotes =====
+# Who developed the operon theory?
++ Jacob and Monod
+- Watson and Crick
+- Meselson and Stahl
+- Braunstein and Kritsman
+- Krebs and Henseleit
+= 1961.
+
+# What is an operon?
++ A group of structural genes under the control of one promoter and operator
+- The introns of one eukaryotic gene
+- A complex of ribosomal subunits
+- A polysome made of several mRNAs
+- A complex of general transcription factors and RNA polymerase II bound to a eukaryotic promoter
+= Polycistronic mRNA.
+
+@ p182_35
+# According to the figure, indicate the structural genes of the lactose operon.
++ lacZ
++ lacY
++ lacA
+- lacI
+- P (promoter)
+- O (operator)
+= lacI is the regulatory gene.
+
+# Indicate the correct pairs of structural gene and encoded protein.
++ lacZ — β-galactosidase (breaks down lactose)
++ lacY — permease
++ lacA — transacetylase
+- lacZ — permease
+- lacY — transacetylase
+- lacA — β-galactosidase
+= lacI — repressor.
+
+@ p182_35
+# According to the figure, what happens when lactose is absent?
++ The repressor binds to the operator, the genes are off
+- The repressor binds to the promoter and turns the genes on
+- cAMP–CAP blocks transcription
+- Allolactose activates the repressor
+- RNA polymerase rapidly transcribes the structural genes
+= RNA polymerase cannot pass.
+
+@ p182_35
+# According to the figure, what is the true inducer of the lactose operon?
++ Allolactose
+- Glucose
+- Tryptophan
+- cAMP
+- Galactose
+= It releases the repressor from the operator.
+
+@ p182_35
+# According to the figure, which complex enhances transcription when glucose is low?
++ cAMP–CAP
+- Repressor–allolactose
+- Tryptophan–repressor
+- eIF4E–cap
+- SRP–signal peptide
+= Positive regulation.
+
+# What is catabolite repression?
++ Low activity of the lactose operon when glucose is present
+- Glucose not being absorbed when lactose is present
+- Turning on the operon when tryptophan is abundant
+- Turning off the operon as cAMP rises
+- Complete arrest of repressor synthesis because the lacI gene is switched off when lactose is abundant
+= cAMP decreases.
+
+# Indicate the correct facts about the tryptophan operon.
++ A repressible operon
++ Tryptophan acts as a corepressor
+- An inducible operon
+- Tryptophan acts as an inducer and releases the repressor
+= Attenuation as well.
+
+// ===== Regulation in eukaryotes =====
+# Indicate the correct pairs for regulation at the chromatin level.
++ Histone acetylation — transcription is activated
++ DNA methylation (CpG) — the gene is silenced
+- Histone acetylation — the gene is silenced
+- DNA methylation (CpG) — the promoter opens and transcription is sharply activated
+= Epigenetic regulation.
+
+# Indicate the syndromes associated with genomic imprinting.
++ Prader–Willi
++ Angelman
+- Down
+- Turner
+= Activity of the allele inherited from the father or the mother.
+
+# What is the main level of regulation in eukaryotes?
++ Transcription
+- Translation
+- Replication
+- Post-translational
+- Splicing
+= Transcription factors.
+
+# What is a feature of enhancers?
++ They increase transcription even from thousands of base pairs away
+- They work only within the promoter
+- They stop transcription
+- They encode protein
+- They are removed during splicing
+= Transcription factors bind to them.
+
+# Indicate the correct pairs of signal and activated gene.
++ Hypoxia → HIF-1 — erythropoietin gene
++ Heavy metals — metallothionein gene
++ cAMP → PKA → CREB — target genes
+- Hypoxia — metallothionein gene
+- Heavy metals — erythropoietin gene
+- cAMP — silencing of the globin gene
+= Steroids — GRE.
+
+# How do steroid hormone receptors act?
++ Bound to the hormone, they bind to response elements in DNA
+- They activate adenylate cyclase in the membrane
+- They bind to the ribosome and block translation
+- They directly degrade mRNA
+- They methylate DNA
+= GRE.
+
+# Indicate examples of gene amplification.
++ HER2 in tumors
++ MYC in tumors
++ The dihydrofolate reductase gene in methotrexate resistance
+- β-Globin in β-thalassemia
+- Factor VIII in hemophilia
+- Phenylalanine hydroxylase in phenylketonuria
+= The number of gene copies increases.
+
+# Indicate the mechanisms of post-transcriptional regulation.
++ Alternative splicing
++ mRNA stability
++ MicroRNA and siRNA
+- Histone acetylation
+- DNA methylation
+- Gene amplification
+= RNA editing as well.
+
+# What is RNA interference?
++ Small RNAs degrade mRNA or stop translation
+- Transcription of DNA into RNA
+- Reverse transcription of RNA into DNA
+- Ribosomes interfering with each other
+- Competition of two different viruses in one cell
+= siRNA, microRNA.
+
+# Indicate examples of regulation at the level of translation.
++ Phosphorylation of eIF2
++ Regulation of ferritin mRNA via IRE/IRP
+- Histone acetylation
+- V(D)J recombination
+= In heme deficiency, globin synthesis stops.
+
+# Why does globin synthesis stop in reticulocytes in heme deficiency?
++ eIF2 is phosphorylated
+- The globin gene is methylated
+- Globin mRNA is degraded
+- Ribosomes disappear
+- Splicing is disrupted
+= Balance of heme and globin.
+
+# What is the basis of cell differentiation?
++ Selective expression of genes
+- Different cells have different genomes
+- Loss of genes from the cell
+- Accumulation of mutations
+- Differences in the number of ribosomes
+= The genome is the same in all somatic cells.
+
+# What do HOX genes determine?
++ The body plan
+- The blood group
+- Eye color
+- The type of hemoglobin
+- The immunoglobulin class
+= Homeotic genes.
+
+# How does the switch from fetal hemoglobin to adult hemoglobin occur?
++ The γ-globin gene is turned off and the β-globin gene is turned on
+- The β-globin gene is turned off and the γ-globin gene is turned on
+- The α-globin gene is turned off
+- Heme synthesis stops
+- Globin genes are amplified
+= HbF → HbA.
+
+# How does hydroxyurea help in sickle cell anemia?
++ It increases the amount of HbF
+- It completely stops HbS synthesis
+- It protects erythrocytes from hemolysis and converts HbS to HbA
+- It corrects the β-globin gene
+- It increases iron absorption
+= HbF reduces HbS polymerization.
+
+// ===== Laboratory and problems =====
+# What peptide does the mRNA 5′-GCC AUG UUU GGC UGG AAA UAG CC-3′ encode?
++ Met–Phe–Gly–Trp–Lys
+- Ala–Met–Phe–Gly–Trp–Lys
+- Met–Phe–Gly–Trp–Lys–Stop–Pro
+- Phe–Gly–Trp–Lys
+- Met–Leu–Gly–Cys–Lys
+= UAG is a stop codon.
+
+# Indicate the correct pairs of mutation type and its meaning.
++ Missense — one amino acid is replaced by another
++ Nonsense — a stop codon appears
++ Silent (synonymous) — the amino acid does not change
+- Missense — a stop codon appears
+- Nonsense — the amino acid does not change
+- Silent (synonymous) — the reading frame shifts
+= Insertion/deletion — frameshift.
+
+# What is the mutation in the β-globin gene in sickle cell anemia?
++ Codon 6 GAG → GUG, glutamate → valine
+- Codon 6 GAG → UAG, nonsense
+- Codon 6 GAG → AAG, glutamate → lysine
+- Deletion of one nucleotide with a frameshift
+- An intron mutation
+= A missense mutation — HbS.
+
+# How does the deletion of one nucleotide affect the protein?
++ The reading frame shifts
+- Only one amino acid changes
+- There is no effect
+- The protein becomes one amino acid longer
+- Only a silent change occurs
+= Often a premature stop codon.
+
+# If the mRNA codon is 5′-AUG-3′, what is the tRNA anticodon?
++ 3′-UAC-5′
+- 5′-AUG-3′
+- 3′-AUG-5′
+- 5′-TAC-3′
+- 3′-ATG-5′
+= Complementary and antiparallel.
+
+// ===== Additional =====
+# Indicate the factors that ensure translation accuracy.
++ The proofreading activity of aminoacyl-tRNA synthetases
++ Complementary pairing of codon and anticodon
++ Checking before eEF1α-GTP hydrolysis
+- Random selection of amino acids by the ribosome
+- Recognition of amino acids by the cap
+- Reading of the codon by the poly(A) tail
+= The error rate is very low.
+
+# What is the Kozak sequence?
++ A sequence around AUG that enhances initiation
+- The ribosome-binding site in prokaryotic mRNA
+- An intron boundary
+- The polyadenylation signal
+- A telomeric repeat
+= In eukaryotes.
+
+# Which molecule recognizes the Shine–Dalgarno sequence?
++ 16S rRNA
+- 18S rRNA
+- 28S rRNA
+- eIF4E
+- The tRNA anticodon
+= In prokaryotes.
+
+# Indicate the correct pairs of eukaryotic protein destination and signal.
++ Secretory proteins — N-terminal signal peptide
++ Lysosomal enzymes — mannose-6-phosphate
+- Secretory proteins — mannose-6-phosphate
+- Lysosomal enzymes — nuclear localization signal
+= Mitochondrial and nuclear proteins have their own signals.
+
+# Indicate the proteins activated by partial proteolysis.
++ Proinsulin
++ Trypsinogen
+- Histones
+- Ras proteins
+= Cleavage of the signal peptide as well.
+
+# What is the function of ubiquitination?
++ Tagging a protein for degradation in the proteasome
+- Attaching a protein to the membrane
+- Targeting a protein to the lysosome
+- Glycosylating a protein
+- Phosphorylating a protein
+= A polyubiquitin chain.
+
+# How does linezolid act?
++ It blocks formation of the initiation complex
+- It binds to 30S and causes misreading of the code
+- It ADP-ribosylates eEF2
+- It depurinates 28S rRNA
+- It inhibits bacterial DNA gyrase
+= It binds to the 50S subunit.
+
+# Indicate the agents that act on the eukaryotic ribosome.
++ Cycloheximide (80S peptidyl transferase)
++ Ricin
+- Streptomycin
+- Linezolid
+= Toxic to humans.
+
+# Indicate the correct facts about the regulatory gene of the lactose operon and its product.
++ lacI encodes the repressor protein
++ The repressor binds to the operator
++ Allolactose inactivates the repressor
+- lacI encodes β-galactosidase
+- The repressor binds to the promoter and enhances transcription
+- Glucose inactivates the repressor
+= An inducible operon.
+
+# Why is the lactose operon weakly active when glucose is abundant?
++ cAMP falls and the cAMP–CAP complex does not form
+- Glucose binds to the repressor and attaches it to the operator
+- Glucose mutates the lacZ gene
+- Allolactose synthesis increases
+- RNA polymerase is degraded
+= Catabolite repression.
+
+# What is the effect of histone deacetylation?
++ Chromatin condenses and transcription decreases
+- Chromatin loosens and transcription increases
+- DNA replication speeds up
+- Splicing increases
+- Translation increases
+= Histone deacetylases.
+
+# Which factor regulates the stability of transferrin receptor mRNA?
++ Iron
+- Glucose
+- Calcium
+- Insulin
+- Tryptophan
+= The IRE/IRP system.
+
+# Indicate the correct pairs of codon and amino acid.
++ AUG — methionine
++ UGG — tryptophan
+- UAA — methionine
+- AUG — tryptophan
+= UAA is a stop codon.

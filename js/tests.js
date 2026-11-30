@@ -26,8 +26,10 @@
   function prep(b, user) {
     b.user = !!user;
     b.by = {};
+    const tc = {};   // mavzu ichidagi tartib raqami (oraliq shu mavzu bo'yicha tanlanadi)
     (b.questions || []).forEach((q, i) => {
       q.n = q.n || i + 1;
+      q.tn = tc[q.t] = (tc[q.t] || 0) + 1;
       q._k = hash(A.fold(q.q) + "|" + q.o.map((o) => A.fold(o)).sort().join("|"));
       b.by[q._k] = q;
     });
@@ -121,7 +123,8 @@
       const st = stOf(b.id);
       for (const q of b.questions) {
         if (scope.topics && scope.topics.length && !scope.topics.includes(q.t)) continue;
-        if (banks.length === 1 && (q.n < lo || q.n > hi)) continue;
+        const pos = scope.topics && scope.topics.length === 1 ? q.tn : q.n;   // bitta mavzu — raqam shu mavzu ichida
+        if (banks.length === 1 && (pos < lo || pos > hi)) continue;
         const s = st[q._k];
         if (cfg.src === "new" && s) continue;
         if (cfg.src === "bad" && !(s && s[0] === 0)) continue;
@@ -306,7 +309,11 @@
       const ids = store.get("banks", [curBank().id]).filter((id) => ctx.by[id]);
       banksSel = ids.length ? ids : [curBank().id];
     }
-    const total = () => (banksSel.length === 1 ? ctx.by[banksSel[0]].questions.length : 0);
+    const total = () => {
+      if (banksSel.length !== 1) return 0;
+      const qs = ctx.by[banksSel[0]].questions;
+      return pickTopics.length === 1 ? qs.filter((q) => q.t === pickTopics[0]).length : qs.length;
+    };
     const topicsOf = () => (banksSel.length === 1 ? ctx.by[banksSel[0]].topics.filter((t) => ctx.by[banksSel[0]].questions.some((q) => q.t === t.id)) : []);
 
     const draw = () => {
@@ -317,7 +324,7 @@
         if (!f && !t) return { ok: true };
         const a = f ? Number(f) : 1, z = t ? Number(t) : N;
         if (!Number.isInteger(a) || !Number.isInteger(z) || a < 1 || z < 1) return { ok: false, msg: "Faqat 1 dan boshlab butun son kiriting" };
-        if (a > N || z > N) return { ok: false, msg: `Bu testda jami ${N} ta savol bor. ${N} dan katta raqam kiritib bo‘lmaydi` };
+        if (a > N || z > N) return { ok: false, msg: pickTopics.length === 1 ? `Bu mavzuda jami ${N} ta savol bor. ${N} dan katta raqam kiritib bo‘lmaydi` : `Bu testda jami ${N} ta savol bor. ${N} dan katta raqam kiritib bo‘lmaydi` };
         if (a > z) return { ok: false, msg: "“Dan” raqami “gacha” dan katta bo‘lmasin" };
         return { ok: true };
       })();
@@ -449,7 +456,7 @@
         <button class="btn" id="more" aria-label="Menyu">⋯</button></div>
       <div class="progress tm-bar"><i style="width:${pct(imm() ? done : sess.items.filter((x) => x.sel.length).length, total)}%"></i></div>
       <div class="quiz-card tm-card">
-        <p class="tm-qn">Savol №${qOf(it).n}${multi ? ` · <span class="tm-multi">bir nechta to‘g‘ri javob</span>` : ""}</p>
+        <p class="tm-qn">Savol №${(sess.setup?.topics || []).length === 1 && qOf(it).tn ? qOf(it).tn : qOf(it).n}${multi ? ` · <span class="tm-multi">bir nechta to‘g‘ri javob</span>` : ""}</p>
         <p class="quiz-q">${A.inline(q.q)}</p>${q.img && /^data\/img\/[a-z0-9]+\/[\w.-]+$/i.test(q.img) ? `<figure class="q-img"><img src="${esc(window.I18N.path(q.img))}" alt="" decoding="async" data-zoom></figure>` : ""}
         <div class="tm-opts">${optsHTML}</div>${foot}</div>
       <div class="tm-tools"><button class="tm-chip" id="tLab">Laboratoriya me‘yorlari</button><button class="tm-chip" id="tCalc">Kalkulyator</button></div></div>`;

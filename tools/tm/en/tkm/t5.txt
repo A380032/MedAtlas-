@@ -1,0 +1,780 @@
+// TKM topic 5: Chemical thermodynamics. Determining the heat effect of chemical reactions
+
+// ===== Basic concepts =====
+# What does chemical thermodynamics study?
++ The conversion of energy from one form to another, the direction of processes and the conditions of equilibrium
+- Only the rate and mechanism of reactions
+- Only the electronic structure of substances
+- Only the colligative properties of solutions
+- Only the nomenclature of organic compounds
+= In living organisms this is studied by bioenergetics.
+
+# Match the types of systems with examples: which pairs are correct?
++ Open — a living organism
++ Closed — a sealed flask
++ Isolated — an ideal calorimeter
+- Open — an ideal calorimeter
+- Isolated — a cell
+- Closed — a living organism
+= An open system exchanges matter and energy.
+
+# What does a closed system exchange with its surroundings?
++ Only energy
+- Only matter
+- Both matter and energy
+- Nothing
+- Only non-heat energy and matter
+= For example, a sealed flask.
+
+# Indicate the state functions.
++ Internal energy
++ Enthalpy
++ Entropy
++ Gibbs energy
+- Heat
+- Work
+- The time taken by the process
+- Rate
+= Their value depends only on the initial and final states.
+
+# Why are heat and work not state functions?
++ They depend on the path of the transition
+- They depend only on the initial state
+- They are always equal to zero
+- They exist only in an isolated system
+- They cannot be measured
+= State functions do not depend on the path.
+
+# What is specific heat capacity?
++ The heat needed to raise the temperature of 1 g of a substance by 1 K
+- The heat released on complete combustion of 1 mol of a substance
+- The amount of heat at the melting point of a substance
+- The energy needed to boil 1 L of a solution
+- The internal energy of a substance
+= Measured in J/(g·K).
+
+# What is the specific heat capacity of water?
++ 4.18 J/(g·K)
+- 1.86 J/(g·K)
+- 0.52 J/(g·K)
+- 8.314 J/(g·K)
+- 41.8 J/(g·K)
+= Very high — it keeps body temperature stable.
+
+# How many joules equal 1 calorie?
++ 4.184 J
+- 1 J
+- 8.314 J
+- 1000 J
+- 0.239 J
+= Units of energy.
+
+# Into which types of work is ATP energy converted in the body?
++ Mechanical (muscle)
++ Electrical (nerve impulse)
++ Osmotic (ion transport)
++ Chemical (synthesis)
+- Nuclear energy
+- Radioactive radiation
+- Gravitational energy
+- Magnetic energy
+= The rest is released as heat.
+
+// ===== First law. Enthalpy =====
+# How is the first law of thermodynamics expressed?
++ Q = ΔU + A
+- ΔG = ΔH − T·ΔS
+- S = k·lnW
+- ΔG° = −R·T·lnK
+- v = k·[A]·[B]
+= The law of conservation of energy.
+
+# According to the first law of thermodynamics, what is the heat supplied to a system spent on?
++ Increasing the internal energy
++ Doing work against external forces
+- Reducing the entropy to zero
+- Decreasing the equilibrium constant
+= A = p·ΔV.
+
+# At constant pressure, what does the heat effect of a reaction equal?
++ The change in enthalpy
+- The change in entropy
+- The change in Gibbs energy
+- Twice the change in internal energy
+- The activation energy
+= Qp = ΔH, H = U + pV.
+
+# Which values define standard conditions?
++ 298 K and 101.3 kPa
+- 273 K and 101.3 kPa
+- 310 K and 101.3 kPa
+- 298 K and 1 kPa
+- 373 K and 101.3 kPa
+= Written with the symbol ΔH°.
+
+# What is the sign of the enthalpy change in an exothermic reaction?
++ Negative
+- Positive
+- Zero
+- It always changes with temperature
+- The sign cannot be determined
+= Heat is released.
+
+# Indicate the exothermic processes.
++ Combustion
++ Neutralization
++ Oxidation of glucose
+- Decomposition of CaCO₃
+- Dissolution of NH₄NO₃ in water
+- Melting of ice and evaporation of water
+= ΔH is negative.
+
+# Indicate the endothermic processes.
++ Decomposition of CaCO₃
++ Dissolution of NH₄NO₃ in water
+- Combustion of hydrogen
+- Neutralization of an acid and an alkali
+= ΔH is positive, heat is absorbed.
+
+# What is shown in a thermochemical equation?
++ The heat effect
++ The physical state of the substances
+- The reaction rate and its temperature dependence
+- The name of the catalyst
+= H₂(g) + ½O₂(g) → H₂O(l); ΔH° = −285.8 kJ.
+
+@ t05_entalpiya
+# What kind of reaction does the diagram on the left side of the figure show?
++ Exothermic
+- Endothermic
+- A reaction at equilibrium
+- Uncatalyzed endothermic
+- Photochemical
+= The energy of the products is lower than that of the reactants.
+
+@ t05_entalpiya
+# What is denoted by Eₐ in the figure?
++ Activation energy
+- The heat effect of the reaction
+- Gibbs energy
+- Entropy
+- Internal energy
+= The energy barrier that must be overcome.
+
+@ t05_entalpiya
+# Indicate the features of the endothermic reaction on the right side of the figure.
++ The enthalpy of the products is higher than that of the reactants
++ Heat is absorbed
+- Heat is released
+- The enthalpy of the products is lower
+= ΔH is positive.
+
+// ===== Hess's law =====
+# What does Hess's law state?
++ The heat effect does not depend on the reaction pathway
+- The heat effect is directly proportional to the number of steps
+- The reaction rate depends on temperature
+- The heat effect depends only on the catalyst
+- The heat effect equals zero at each step
+= It depends only on the initial and final states.
+
+# When was Hess's law discovered?
++ In 1840
+- In 1893
+- In 1913
+- In 1785
+- In 1956
+= G.H. Hess.
+
+# How does the heat of combustion of glucose in the body compare with that in a calorimeter?
++ It is the same
+- It is twice as large in the body
+- It is ten times larger in the calorimeter
+- It is zero in the body
+- Heat is absorbed in the body
+= According to Hess's law.
+
+@ t05_gess
+# According to the figure, what is the heat of direct combustion of carbon to CO₂?
++ −393.5 kJ
+- −110.5 kJ
+- −283.0 kJ
+- −504.0 kJ
+- −676.5 kJ
+= ΔH₁ = ΔH₂ + ΔH₃.
+
+@ t05_gess
+# According to the figure, what is the heat of combustion of CO to CO₂?
++ −283.0 kJ
+- −110.5 kJ
+- −393.5 kJ
+- −566.0 kJ
+- −172.5 kJ
+= −393.5 − (−110.5).
+
+@ t05_gess
+# Which law does the figure illustrate?
++ Hess's law
+- Le Chatelier's principle
+- Van 't Hoff's rule
+- The second law of thermodynamics
+- Raoult's law
+= The heat of combustion is the same by both routes.
+
+# According to the first corollary of Hess's law, how is the heat effect calculated?
++ By subtracting the enthalpies of formation of the reactants from those of the products
+- By adding the combustion enthalpies of the products to those of the reactants
+- By dividing the enthalpies of formation of the products by those of the reactants
+- By calculating only the entropy of the products
+- By multiplying the mass of the reactants by the molar mass
+= ΔH°ᵣ = ΣΔH°f(products) − ΣΔH°f(reactants).
+
+# Which substances have a standard enthalpy of formation equal to zero?
++ O₂
++ H₂
++ C (graphite)
+- CO₂
+- H₂O
+- Glucose (C₆H₁₂O₆)
+= Simple substances (elements).
+
+# Which quantities is the second corollary of Hess's law based on?
++ Enthalpies of combustion
+- Entropies of formation
+- Activation energies
+- Heats of dissolution
+- Equilibrium constants
+= Subtract the combustion enthalpies of the products from those of the reactants.
+
+# What does the Lavoisier–Laplace law state?
++ The heat effects of the forward and reverse reactions are equal in magnitude and opposite in sign
+- The heat effect of any reaction is zero
+- The heat effect is proportional to the reaction rate
+- The reverse reaction is always exothermic
+- Entropy always increases
+= A consequence of Hess's law.
+
+# What is the approximate standard enthalpy of oxidation of glucose?
++ −2802.5 kJ/mol
+- −1273.3 kJ/mol
+- −393.5 kJ/mol
+- −1401.3 kJ/mol
+- −285.8 kJ/mol
+= 6·(−393.5) + 6·(−285.8) − (−1273.3).
+
+# Match the nutrients with their energy value: which pairs are correct?
++ Carbohydrates — 17.2 kJ/g (4.1 kcal/g)
++ Proteins — 17.2 kJ/g (4.1 kcal/g)
++ Fats — 38.9 kJ/g (9.3 kcal/g)
++ Ethyl alcohol — 29.7 kJ/g (7.1 kcal/g)
+- Fats — 17.2 kJ/g (4.1 kcal/g)
+- Carbohydrates — 38.9 kJ/g (9.3 kcal/g)
+- Ethyl alcohol — 4.1 kJ/g (1 kcal/g)
+- Proteins — 38.9 kJ/g (9.3 kcal/g)
+= Fats provide the most energy.
+
+# Why is the heat of combustion of protein in a calorimeter greater than in the body?
++ In the body protein is oxidized only to urea
+- In the body protein is oxidized completely to CO₂, H₂O and N₂
+- In the calorimeter protein burns incompletely
+- No energy is released from protein in the body
+- A catalyst is used in the calorimeter
+= Urea carries away energy that could still be released by combustion.
+
+// ===== Second law. Entropy. Gibbs =====
+# What does entropy express?
++ A measure of the disorder of a system
+- The heat capacity of a system
+- The reaction rate
+- The internal energy of a system
+- The store of free energy
+= Boltzmann: S = k·lnW.
+
+# In the Boltzmann equation, what is W?
++ The number of possible microstates
+- The work done
+- The amount of heat
+- The molar mass
+- The rate constant
+= S = k·lnW.
+
+# In which processes does entropy increase?
++ Transition from solid to liquid
++ Transition from liquid to gas
++ Dissolution of a substance
++ Breakdown of molecules
+- Condensation of a gas
+- Crystallization of a liquid
+- Folding of a protein chain
+- Formation of a polymer from monomers
+= The number and motion of particles increase.
+
+# According to the second law of thermodynamics, how does entropy change in spontaneous processes in an isolated system?
++ It increases
+- It decreases
+- It does not change
+- It falls to zero
+- It first decreases, then stays constant
+= ΔS is positive.
+
+# In which direction does heat flow spontaneously?
++ From a hot body to a cold body
+- From a cold body to a hot body
+- Equally in both directions
+- Only between solid bodies
+- Only when work is done
+= One of the formulations of the second law.
+
+# What is the formula for Gibbs free energy?
++ ΔG = ΔH − T·ΔS
+- ΔG = ΔS − T·ΔH
+- ΔG = ΔU + p·ΔV
+- ΔG = ΔH / T
+- ΔG = ΔH·ΔS / T
+= The criterion of direction in closed and open systems.
+
+# If the change in Gibbs energy is negative, what is the process like?
++ It proceeds spontaneously (exergonic)
+- It does not proceed spontaneously (endergonic)
+- It is at equilibrium
+- It does not proceed only with a catalyst
+- It proceeds only at high pressure
+= If positive — endergonic.
+
+# How are ΔG and the equilibrium constant related?
++ ΔG° = −R·T·lnK
+- ΔG° = R·T / K
+- ΔG° = K·R·T
+- ΔG° = lnK / RT
+- ΔG° = −K / RT
+= If K is large, ΔG° is negative.
+
+# If ΔH is negative and ΔS is positive, how does the process proceed?
++ Spontaneously at any temperature
+- Never spontaneously
+- Only at low temperature
+- Only at high temperature
+- It only stays at equilibrium
+= ΔG is always negative.
+
+# When does a process with positive ΔH and positive ΔS proceed spontaneously?
++ At high temperature
+- At low temperature
+- At any temperature
+- Never
+- Only at 0 K
+= For example, melting, denaturation.
+
+# When does protein chain folding (ΔH negative, ΔS negative) proceed spontaneously?
++ At low temperature
+- At high temperature
+- At any temperature
+- Never
+- Only without a catalyst
+= At high temperature denaturation occurs.
+
+# How does a living organism maintain low entropy?
++ By taking in ordered nutrients and releasing disordered products and heat
+- By being an isolated system with no exchange with the surroundings
+- By constantly increasing its internal entropy
+- By taking in only energy, without exchanging matter
+- By not obeying the laws of thermodynamics
+= An open system (I. Prigogine).
+
+// ===== Chemical equilibrium =====
+# What state is chemical equilibrium?
++ The state in which the rates of the forward and reverse reactions are equal
+- The state in which the reaction has stopped completely and the substances remain unchanged
+- The state in which only the forward reaction proceeds
+- The state in which the reactants are completely used up
+- A state that occurs only in the presence of a catalyst
+= Dynamic equilibrium.
+
+# If the equilibrium constant K > 1, what does this indicate?
++ The equilibrium is shifted toward the products
+- The equilibrium is shifted toward the reactants
+- The reaction does not proceed at all
+- The reaction proceeds very slowly
+- The reaction is endothermic
+= ΔG° is negative.
+
+# At 298 K, by how much does every 10-fold increase in K decrease ΔG°?
++ 5.7 kJ/mol
+- 57 kJ/mol
+- 0.57 kJ/mol
+- 30.5 kJ/mol
+- 10 kJ/mol
+= At K = 10, ΔG° ≈ −5.7 kJ/mol.
+
+# What does Le Chatelier's principle state?
++ Equilibrium shifts in the direction that reduces the external influence
+- Equilibrium shifts in the direction that increases the external influence
+- Equilibrium does not depend on external influences
+- A catalyst shifts the equilibrium toward the products
+- Temperature does not affect equilibrium
+= Effects of concentration, temperature, pressure.
+
+# According to Le Chatelier's principle, match the influence with the shift in equilibrium: which pairs are correct?
++ Increasing the concentration of a substance — toward the side that consumes it
++ Continuously removing a product — toward product formation
++ Raising the temperature — toward the endothermic reaction
++ Raising the gas pressure — toward the side with fewer gas molecules
+- Raising the temperature — toward the exothermic reaction
+- Raising the gas pressure — toward the side with more gas molecules
+- Continuously removing a product — toward the reactants
+- Adding a catalyst — toward the products
+= A catalyst does not shift equilibrium.
+
+# In the lungs at high pO₂, which way does the equilibrium Hb + O₂ ⇄ HbO₂ shift?
++ To the right, toward oxyhemoglobin formation
+- To the left, toward deoxyhemoglobin
+- It does not shift
+- Toward carboxyhemoglobin
+- Toward methemoglobin
+= When the concentration increases.
+
+# How does the affinity of hemoglobin for oxygen change during fever?
++ It decreases
+- It increases
+- It does not change
+- It falls to zero
+- It increases only in the lungs
+= With a rise in temperature — toward the endothermic side.
+
+# In carbon monoxide poisoning, how does 100% oxygen act?
++ It shifts the equilibrium HbCO + O₂ ⇄ HbO₂ + CO to the right
+- It fixes CO more firmly on hemoglobin
+- It shifts the equilibrium to the left
+- It makes CO explode with oxygen
+- It does not affect the equilibrium
+= More effective in a hyperbaric chamber.
+
+// ===== Kinetics and catalysis =====
+# What does the fact that sugar stays unchanged for years show?
++ An exergonic reaction can proceed very slowly
+- Glucose oxidation is endergonic
+- Glucose does not react with oxygen at all
+- The entropy of sugar is zero
+- The laws of thermodynamics do not apply to sugar
+= Thermodynamics says nothing about rate.
+
+# According to van 't Hoff's rule, how does the reaction rate change when the temperature rises by 10 °C?
++ It increases 2–4 times
+- It decreases 10 times
+- It does not change
+- It increases 100 times
+- It decreases 2–4 times
+= γ is the temperature coefficient.
+
+# According to the Arrhenius equation, which quantity does the reaction rate depend on strongly?
++ The activation energy
+- The heat effect of the reaction
+- The color of the substances
+- The volume of the vessel
+- The sign of the Gibbs energy
+= k = A·e^(−Eₐ / RT).
+
+# What does a catalyst change?
++ The activation energy
+- The ΔH of the reaction
+- The ΔG of the reaction
+- The position of equilibrium
+- The equilibrium constant
+= It helps reach equilibrium faster.
+
+# Indicate the properties of enzymes.
++ They accelerate reactions 10⁶–10¹² times
++ They have high specificity
++ They work under mild conditions
+- They shift the reaction equilibrium
+- They work only above 100 °C
+- They change the sign of ΔG
+= 37 °C, pH ≈ 7.
+
+# What is the Michaelis constant (Km)?
++ The substrate concentration at which the rate is half-maximal
+- The maximum rate of the enzyme
+- The decomposition energy of the enzyme–substrate complex
+- The time for complete consumption of the substrate
+- The number of enzyme molecules
+= v = Vmax·[S] / (Km + [S]).
+
+# By approximately how much does metabolism increase when body temperature rises by 1 °C?
++ 10–13%
+- 1%
+- 50%
+- 2–4 times
+- It does not change
+= In fever the heart rate and breathing speed up.
+
+# When is artificial cooling (hypothermia) used?
++ In heart surgery
++ To protect the brain after cardiac arrest
+- In high doses to reduce fever
+- To speed up metabolism
+= Metabolism slows down.
+
+// ===== Coupled reactions. ATP =====
+# How are endergonic reactions carried out in the body?
++ By coupling with an exergonic reaction (often ATP hydrolysis)
+- Only when the temperature is raised sharply
+- When a catalyst turns ΔG negative
+- Spontaneously, without any energy source
+- Only under the action of light
+= If the overall ΔG is negative, both proceed.
+
+# What is the standard ΔG°′ of ATP hydrolysis?
++ −30.5 kJ/mol
+- +13.8 kJ/mol
+- −61.9 kJ/mol
+- −2802.5 kJ/mol
+- −5.7 kJ/mol
+= ATP + H₂O → ADP + H₃PO₄.
+
+# What is the overall ΔG°′ of the hexokinase reaction?
++ −16.7 kJ/mol
+- +13.8 kJ/mol
+- −30.5 kJ/mol
+- −44.3 kJ/mol
+- −47.2 kJ/mol
+= −30.5 + 13.8.
+
+# Why is ATP called the energy "currency"?
++ It carries energy from where it is produced to where it is used
+- It stores energy for a long time
+- It is stored in the largest amounts in the body
+- It is used only in mitochondria
+- It never breaks down
+= An amount of ATP close to body mass is resynthesized each day.
+
+# Which compounds are called high-energy (macroergic) compounds?
++ Those that release more than ≈ −30 kJ/mol of energy on hydrolysis
+- Those that absorb energy on hydrolysis
+- Only nitrogen-containing compounds
+- Only fats
+- Compounds that are not hydrolyzed
+= Shown with the sign ∼.
+
+# Indicate the reasons for the high-energy nature of ATP.
++ Repulsion of the negative charges on the phosphate groups
++ Resonance stabilization of the products
++ Better hydration of the products
+- Aromaticity of adenine
+- Optical activity of ribose
+- Low molecular mass
+= Three reasons.
+
+# Which compounds have higher energy than ATP?
++ Phosphoenolpyruvate
++ 1,3-Bisphosphoglycerate
++ Creatine phosphate
+- Glucose 6-phosphate (hexokinase product)
+- Glycerol 3-phosphate
+- Glucose 1-phosphate
+= ATP occupies a middle position in the table.
+
+# Match the high-energy compounds with their ΔG°′: which pairs are correct?
++ Phosphoenolpyruvate — −61.9 kJ/mol
++ Creatine phosphate — −43.1 kJ/mol
++ Glucose 6-phosphate — −13.8 kJ/mol
+- Phosphoenolpyruvate — −13.8 kJ/mol
+- Creatine phosphate — −61.9 kJ/mol
+- Glucose 6-phosphate — −43.1 kJ/mol
+= ATP → ADP — −30.5 kJ/mol.
+
+# What is the function of creatine phosphate?
++ It is an ATP reserve in muscle and regenerates ATP from ADP
+- It supports glycogen synthesis in the liver
+- It conducts nerve impulses
+- It carries oxygen in the blood
+- It excretes H⁺ in the kidney
+= With the participation of creatine kinase.
+
+# For how long does creatine phosphate sustain brief intense exertion?
++ The first ≈ 10 seconds
+- The first 10 minutes
+- The first 1 hour
+- The whole day
+- Less than 1 second
+= Then glycolysis takes over.
+
+# What is the actual ΔG of ATP hydrolysis in the cell?
++ −50 to −60 kJ/mol
+- −30.5 kJ/mol, the same as the standard value
+- −5 to −10 kJ/mol
+- +30 kJ/mol
+- −200 kJ/mol
+= In the cell [ATP] is much higher than [ADP].
+
+// ===== Laboratory work =====
+# What is the heat of neutralization of a strong acid by a strong base?
++ ≈ −57 kJ/mol
+- ≈ −285.8 kJ/mol
+- ≈ −114 kJ/mol
+- ≈ −2802 kJ/mol
+- ≈ −5.7 kJ/mol
+= Only H⁺ + OH⁻ → H₂O takes place.
+
+# Why does the heat of neutralization of a strong acid and base not depend on their nature?
++ Only the formation of water from H⁺ and OH⁻ takes place
+- All strong acids have the same molar mass
+- A calorimeter always gives the same result
+- Neutralization is an endothermic process
+- No salt is formed
+= Strong electrolytes are completely dissociated.
+
+# What equipment is used in a calorimetric experiment?
++ A simple calorimeter
++ A thermometer with 0.1 °C accuracy
++ Measuring cylinders
+- A pH meter
+- A burette
+- A spectrophotometer and a set of cuvettes
+= 1 M HCl and 1 M NaOH solutions.
+
+# If ΔT = 6.7 K and the mass of the solution is 100 g, how much heat is released?
++ ≈ 2800 J
+- ≈ 670 J
+- ≈ 28,000 J
+- ≈ 418 J
+- ≈ 6700 J
+= Q = 4.18·100·6.7.
+
+# If 2800 J is released when 0.05 mol of a substance reacts, what is ΔH?
++ −56 kJ/mol
+- −2.8 kJ/mol
+- −140 kJ/mol
+- −28 kJ/mol
+- −5.6 kJ/mol
+= ΔH = −Q / n.
+
+# Indicate the reasons why the experimental result differs from the theoretical value.
++ Heat absorption by the calorimeter walls
++ Heat loss
+- The nature of the acid
+- The endothermic nature of the reaction
+= The difference is ≈ 2%.
+
+# Which process is used in instant cold packs?
++ Dissolution of NH₄NO₃ in water
+- Oxidation of iron
+- Dissolution of CaCl₂
+- Combustion of hydrogen
+- Neutralization
+= Heat is absorbed.
+
+// ===== Energetics of metabolism =====
+# Approximately what fraction of the energy of nutrient oxidation is converted into ATP?
++ ≈ 40%
+- ≈ 100%
+- ≈ 5%
+- ≈ 90%
+- ≈ 70%
+= The rest is released as heat.
+
+# Under what conditions is basal metabolism determined?
++ At rest
++ On an empty stomach
++ At a comfortable temperature
+- After heavy physical work
+- Immediately after a meal
+- In a cold room
+= The minimum energy needed to sustain life.
+
+# Approximately what is the basal metabolism of adults per day?
++ 1600–1800 kcal
+- 3500–4500 kcal
+- 500–700 kcal
+- 7000–8000 kcal
+- 100–200 kcal
+= ≈ 7000 kJ.
+
+# What is the daily energy expenditure during heavy physical work?
++ 3500–4500 kcal
+- 1600–1800 kcal
+- 2500–2800 kcal
+- 800–1000 kcal
+- 10,000 kcal
+= Mental work — 2500–2800 kcal.
+
+# What is indirect calorimetry based on?
++ O₂ consumption and CO₂ release
+- Direct measurement of the heat released by the body in a chamber
+- The amount of urea in urine
+- Blood glucose
+- Body mass
+= Direct calorimetry — in a special chamber.
+
+# Match the respiratory quotient values: which pairs are correct?
++ Carbohydrates — 1.0
++ Proteins — 0.8
++ Fats — 0.7
+- Carbohydrates — 0.7
+- Fats — 1.0
+- Proteins — 1.2
+= On a mixed diet ≈ 0.85.
+
+# Approximately how much energy is contained in 1 kg of adipose tissue?
++ ≈ 7700 kcal
+- ≈ 900 kcal
+- ≈ 4100 kcal
+- ≈ 77,000 kcal
+- ≈ 1700 kcal
+= Energy balance.
+
+# How do thyroid hormones affect basal metabolism?
++ They increase it
+- They decrease it
+- They have no effect
+- They only stop fat metabolism
+- They decrease it only in children
+= Weight loss in thyrotoxicosis, weight gain in hypothyroidism.
+
+# What does the Mifflin–St Jeor formula calculate?
++ Basal metabolism
+- Plasma osmolality
+- The anion gap
+- Buffer capacity
+- The heat of combustion of glucose
+= From mass, height, age and sex.
+
+# What is the physical activity factor for an inactive (sedentary) person?
++ 1.2
+- 1.55
+- 1.9
+- 2.5
+- 1.0
+= Moderate — 1.55, high — 1.9.
+
+# For which nutrient is the specific dynamic action of food highest?
++ Proteins
+- Carbohydrates
+- Fats
+- Water
+- Mineral salts
+= ≈ 30% for proteins.
+
+# How does thermogenin (UCP1) in brown adipose tissue work?
++ It dissipates the proton gradient without ATP synthesis, converting energy into heat
+- It sharply increases ATP synthesis and supports muscle contraction
+- It converts glucose into fat
+- It enhances oxygen transport
+- It produces heat by shivering
+= Non-shivering thermogenesis in newborns.
+
+// ===== Skills =====
+# When calculating ΔG, what is done to convert ΔS from J/(mol·K) to kJ/(mol·K)?
++ Divide by 1000
+- Multiply by 1000
+- Add 273
+- Multiply by 4.184
+- It is not converted
+= ΔH and ΔS must be in the same units.
+
+# How is the equilibrium temperature found?
++ T = ΔH / ΔS
+- T = ΔS / ΔH
+- T = ΔG / ΔS
+- It is always 298 K
+- T = ΔG + ΔH
+= When ΔG = 0.

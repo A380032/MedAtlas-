@@ -1,0 +1,826 @@
+// BKM topic 18: DNA damage and repair. Apoptosis. Gene therapy
+
+// ===== Causes of damage =====
+# Indicate the spontaneous types of DNA damage.
++ Depurination
++ Deamination of cytosine to uracil
++ Formation of 8-oxoguanine
+- Thymine dimers
+- Double-strand breaks (caused by X-rays)
+- Benzo(a)pyrene adducts
+= Water, reactive oxygen species, replication errors.
+
+# Indicate the correct pairs of damaging agent and type of damage.
++ Ultraviolet radiation — thymine dimers
++ Ionizing radiation — strand breaks
++ Alkylating agents — O⁶-methylguanine
+- Ultraviolet radiation — O⁶-methylguanine
+- Ionizing radiation — thymine dimers
+- Alkylating agents — double-strand breaks
+= Intercalators — frameshift.
+
+# What type of damage does ultraviolet radiation cause?
++ Pyrimidine (thymine) dimers
+- O⁶-methylguanine
+- Frameshift
+- Only double-strand breaks
+- Expansion of trinucleotide repeats
+= Repaired by NER.
+
+# Indicate the chemical carcinogens that form bulky adducts.
++ Benzo(a)pyrene
++ Aflatoxin B₁
+- 5-Bromouracil
+- Acridines
+= They bind to guanine.
+
+# What type of mutation do intercalators cause?
++ Frameshift
+- Thymine dimers
+- Depurination
+- Synonymous substitution
+- Only a double-strand break
+= Acridines, doxorubicin.
+
+# Indicate the biological agents that integrate into DNA and cause gene disruption.
++ Human papillomavirus
++ Hepatitis B virus
++ Retroviruses
+- Ultraviolet radiation (via thymine dimers)
+- Sulfur mustard
+- Aflatoxin B₁
+= Transposons as well.
+
+// ===== Mutations =====
+# What is a mutation?
++ A heritable change in the DNA sequence
+- Temporary denaturation of a protein
+- Degradation of mRNA
+- Histone acetylation and chromatin loosening
+- A nonheritable change in phenotype
+= At the gene, chromosome or genome level.
+
+# Indicate the correct pairs of mutation site and consequence.
++ Germ cells — hereditary diseases
++ Somatic cells — tumors and aging
+- Germ cells — aging only
+- Somatic cells — passed on to offspring
+= Germline and somatic mutations.
+
+# Indicate the correct pairs of mutation level and example.
++ Chromosome — Philadelphia chromosome t(9;22)
++ Genome — Down syndrome (trisomy 21)
+- Chromosome — HbS (point)
+- Genome — cystic fibrosis ΔF508
+= Gene (point) mutations as well.
+
+# Indicate the correct pairs of mutation type and example.
++ Missense — HbS (Glu6Val)
++ In-frame deletion — cystic fibrosis ΔF508
++ Expansion of trinucleotide repeats — Huntington chorea
++ Splicing mutation — β⁺-thalassemia
+- Missense — fragile X syndrome
+- In-frame deletion — HbS (due to the Glu6Val substitution)
+- Trinucleotide expansion — cystic fibrosis
+- Splicing mutation — Huntington chorea
+= Frameshift — Tay–Sachs, Duchenne.
+
+# How does a synonymous (silent) mutation affect the protein?
++ It has no effect
+- The protein becomes shorter
+- All subsequent amino acids change
+- One amino acid is lost
+- A toxic protein is formed and the cell dies
+= Owing to the degeneracy of the code.
+
+# What is the consequence of a nonsense mutation?
++ A truncated, often inactive protein
+- The amino acid does not change
+- Only one amino acid is replaced and activity is preserved
+- The protein becomes longer
+- No mRNA is formed
+= A stop codon appears.
+
+# What kind of mutation is ΔF508 in cystic fibrosis?
++ Loss of 3 nucleotides, one amino acid missing
+- Loss of one nucleotide with a reading frame shift in all subsequent codons
+- A missense substitution
+- A trinucleotide expansion
+- A nonsense mutation
+= Phenylalanine-508 is missing.
+
+# Indicate the diseases associated with expansion of trinucleotide repeats.
++ Huntington chorea
++ Fragile X syndrome
+- Phenylketonuria
+- Hemophilia B
+= (CAG)n and (CGG)n.
+
+# Indicate the correct pairs of substitution types.
++ Transition — a purine is replaced by a purine
++ Transversion — a purine is replaced by a pyrimidine
+- Transition — a purine is replaced by a pyrimidine
+- Transversion — a pyrimidine is replaced by a pyrimidine
+= A↔G is a transition.
+
+# What causes a frameshift?
++ Insertion or deletion of a number of nucleotides that is not a multiple of 3
+- Deletion of 3 nucleotides
+- Replacement of one nucleotide by another with the appearance of a new stop codon
+- Addition of a whole chromosome
+- Retention of an intron
+= All subsequent amino acids change.
+
+// ===== Repair =====
+@ p189_36
+# According to the figure, indicate the correct pairs of damage and repair system.
++ Base alteration — BER
++ Pyrimidine dimers — NER
++ Mismatched bases — MMR
++ Double-strand breaks — homologous recombination or NHEJ
+- Base alteration — NHEJ
+- Pyrimidine dimers — MMR
+- Mismatched bases — BER
+- Double-strand breaks — NER
+= Direct reversal repair also exists.
+
+@ p189_36
+# According to the figure, indicate the correct pairs of repair system defect and disease.
++ NER — xeroderma pigmentosum
++ MMR — Lynch syndrome
++ Homologous recombination — breast and ovarian cancer
+- NER — Lynch syndrome
+- MMR — xeroderma pigmentosum
+- Homologous recombination — MUTYH polyposis
+= BER — MUTYH-associated polyposis.
+
+# What is the feature of O⁶-methylguanine-DNA methyltransferase?
++ It transfers the methyl group to itself ("suicide" enzyme)
+- It cuts the DNA strand on both sides
+- It splits thymine dimers using light
+- It recognizes mismatched bases
+- It joins double-strand breaks together with Ku proteins without homology
+= Direct reversal repair.
+
+# Indicate the correct facts about photolyase.
++ It splits thymine dimers using light
++ It is present in bacteria
+- It is the main repair enzyme in humans
+- It repairs alkylated bases
+= Absent in humans.
+
+# What is the sequence of BER steps?
++ DNA glycosylase → AP endonuclease → DNA polymerase β → ligase
+- AP endonuclease → glycosylase → ligase → polymerase
+- XP proteins → polymerase δ → ligase
+- Recognition by MSH2 and MSH6 → nicking by MLH1 → exonuclease → polymerase δ → ligase
+- Ku proteins → DNA-PK → ligase
+= The damaged base is removed.
+
+# Indicate the types of damage repaired by BER.
++ Uracil
++ 8-Oxoguanine
++ Alkylated bases
+- Thymine dimers
+- Benzo(a)pyrene adducts
+- Double-strand breaks
+= Small base alterations.
+
+# Why does DNA contain thymine instead of uracil?
++ Uracil formed by deamination of cytosine is recognized as "foreign"
+- Thymine forms more hydrogen bonds and makes the helix more stable
+- Uracil is not used by DNA polymerase
+- Thymine synthesis requires no energy
+- Uracil is synthesized only in mitochondria
+= Accuracy of repair.
+
+# Indicate the types of damage repaired by NER.
++ Thymine dimers
++ Benzo(a)pyrene adducts
+- Uracil
+- Mismatched bases
+= Bulky lesions.
+
+# How long is the fragment removed in NER?
++ ≈ 24–32 nucleotides
+- 1
+- ≈ 1000
+- ≈ 3
+- ≈ 200
+= XP proteins cut on both sides.
+
+# Indicate the signs of xeroderma pigmentosum.
++ Skin extremely sensitive to sunlight
++ Numerous freckles
++ Multiple skin cancers at an early age
+- Hemolytic anemia
+- Hyperuricemia
+- Severe intellectual disability and seizures in all patients
+= An NER defect.
+
+# What is the mode of inheritance of xeroderma pigmentosum?
++ Autosomal recessive
+- Autosomal dominant
+- X-linked recessive
+- Mitochondrial
+- Y-linked
+= XP-A … XP-G.
+
+# Indicate the proteins of the MMR system.
++ MSH2
++ MLH1
+- BRCA1
+- Ku70
+= MSH6 and PMS2 as well.
+
+# Indicate the consequences of an MMR defect.
++ Microsatellite instability
++ Lynch syndrome
++ Endometrial cancer
+- Xeroderma pigmentosum
+- Ataxia-telangiectasia and immunodeficiency
+- Fanconi anemia
+= Colorectal cancer.
+
+# Indicate the correct pairs for repair of double-strand breaks.
++ Homologous recombination — sister chromatid template, accurate
++ NHEJ — Ku proteins, error-prone
+- Homologous recombination — Ku proteins, error-prone
+- NHEJ — sister chromatid, accurate
+= Homologous repair in S and G₂ phases.
+
+# Indicate the proteins involved in homologous recombination.
++ BRCA1
++ BRCA2
+- MSH2
+- XP-A
+= Their defect increases the risk of breast cancer.
+
+# Which disease develops when ATM kinase is defective?
++ Ataxia-telangiectasia
+- Xeroderma pigmentosum
+- Lynch syndrome
+- Bloom syndrome
+- Fanconi anemia
+= ATM senses the break.
+
+# What is the feature of SOS repair (translesion synthesis)?
++ Low-fidelity polymerases bypass the damaged site
+- A glycosylase removes the damaged base
+- The sister chromatid is used as a template and the damage is repaired accurately
+- The enzyme transfers the methyl group to itself
+- It joins two ends without homology
+= High likelihood of mutations.
+
+# Indicate the correct pairs of repair defects and diseases.
++ Fanconi anemia — cross-link repair
++ Bloom syndrome — helicase
+- Fanconi anemia — helicase
+- Bloom syndrome — MMR
+= Common feature: predisposition to tumors.
+
+# What is the common clinical feature of repair defects?
++ Predisposition to tumors
+- Hyperammonemia
+- Hyperuricemia
+- Hypoglycemia
+- Obesity
+= Mutations accumulate.
+
+// ===== Genome and polymorphism =====
+# Indicate the mechanisms of genetic variability.
++ Mutations
++ Crossing over
++ Independent assortment of chromosomes
+- Denaturation of proteins
+- Degradation of mRNA
+- Glycogen synthesis
+= Transposons as well.
+
+# What proportion of the human genome codes for proteins?
++ ≈ 1.5%
+- ≈ 50%
+- ≈ 98%
+- ≈ 25%
+- 100%
+= The rest is introns, repeats and regulatory elements.
+
+# How similar are the genomes of two people?
++ ≈ 99.9%
+- ≈ 50%
+- ≈ 75%
+- ≈ 90%
+- 100%
+= The differences are mainly SNPs.
+
+# What is a polymorphism?
++ Gene variants occurring in a population with a frequency of ≥ 1%
+- Only rare disease-causing mutations
+- Somatic gene variants that differ between different cells of one person
+- Loss of a gene
+- A change in the number of chromosomes
+= SNPs, copy number variations.
+
+# Indicate the correct pairs of polymorphic protein and clinical significance.
++ N-acetyltransferase — slow or fast acetylation of isoniazid
++ Pseudocholinesterase — prolonged apnea after succinylcholine
++ α₁-Antitrypsin (PiZZ) — emphysema, liver cirrhosis
+- N-acetyltransferase — apnea after succinylcholine
+- Pseudocholinesterase — emphysema
+- α₁-Antitrypsin — acetylation of isoniazid
+= Pharmacogenetics.
+
+# Indicate the enzymes associated with polymorphism in drug metabolism.
++ CYP2D6
++ CYP2C19
+- Glucokinase
+- Arginase
+= "Fast" and "slow" metabolizers.
+
+# Which system is highly polymorphic and important in transplantation?
++ HLA
+- AB0
+- Rh
+- Hemoglobin
+- Albumin
+= Also predisposition to autoimmune diseases.
+
+# The AB0 blood groups are associated with polymorphism of which protein?
++ Glycosyltransferase variants
+- Hemoglobin variants
+- Albumin variants
+- Immunoglobulin heavy chains
+- Fibrinogen variants
+= The antigens differ in their carbohydrate part.
+
+// ===== Hereditary diseases =====
+# Indicate the correct pairs of mode of inheritance and disease.
++ Autosomal dominant — familial hypercholesterolemia
++ Autosomal recessive — phenylketonuria
++ X-linked — hemophilia A
+- Autosomal dominant — cystic fibrosis
+- Autosomal recessive — Huntington chorea
+- X-linked — Marfan syndrome
+= Mitochondrial — through the mother.
+
+# Indicate the X-linked diseases.
++ Duchenne muscular dystrophy
++ G6PD deficiency
++ Lesch–Nyhan syndrome
+- Phenylketonuria
+- Cystic fibrosis
+- Marfan syndrome
+= Hemophilia A and B as well.
+
+# Indicate the multifactorial diseases.
++ Type 2 diabetes mellitus
++ Atherosclerosis
+- Hemophilia A
+- Phenylketonuria
+= Hypertension as well.
+
+# Indicate the correct pairs of blotting method and detected molecule.
++ Southern blot — DNA
++ Northern blot — RNA
++ Western blot — protein
+- Southern blot — protein
+- Northern blot — DNA
+- Western blot — RNA
+= Hybridization or antibodies.
+
+# What is the principle of the RFLP method?
++ A mutation changes a restriction site, so fragment lengths differ
+- A mutation changes the charge of the protein, so its electrophoretic mobility differs
+- A mutation stops RNA polymerase binding
+- A mutation changes the melting temperature of DNA
+- A mutation binds to a fluorescent probe
+= Diagnosis of sickle cell anemia.
+
+# Which method is used to study the whole exome or genome?
++ Next-generation sequencing
+- RFLP
+- Western blot
+- Biuret reaction
+- Karyotyping
+= The Sanger method is for individual genes.
+
+# Which method detects chromosomal changes with fluorescent probes?
++ FISH
+- PCR
+- ELISA
+- Western blot
+- Northern blot
+= Translocations, deletions.
+
+# Which DNA markers are used in forensic medicine and paternity testing?
++ Microsatellites
+- Exons
+- rRNA genes
+- Mitochondrial tRNAs
+- Histones
+= Genetic fingerprinting.
+
+# Indicate the sources of material for prenatal diagnosis.
++ Chorionic villi
++ Amniocytes
++ Cell-free fetal DNA in maternal blood
+- Maternal urine
+- The father's blood
+- Maternal saliva
+= Invasive and noninvasive methods.
+
+# Skill: indicate the correct pairs of diagnostic situation and method.
++ A single known mutation — PCR or RFLP
++ Many different mutations — gene sequencing
++ Chromosomal changes — karyotype, FISH
+- A single known mutation — whole-genome sequencing is required
+- Many different mutations — karyotype
+- Chromosomal changes — RFLP
+= Trinucleotide expansion — special PCR or Southern blot.
+
+// ===== Apoptosis =====
+# What is apoptosis?
++ Genetically programmed cell death
+- Death of a group of cells due to ischemia
+- Cell division
+- Swelling and bursting of the cell
+- Cell differentiation
+= It requires energy.
+
+# Indicate the physiological roles of apoptosis.
++ Removal of interdigital tissue in embryogenesis
++ Elimination of autoreactive lymphocytes
++ Elimination of tumor cells
+- Enhancing inflammation
+- Releasing cell contents into the tissue
+- Disorderly loss of groups of cells due to ischemia and toxins
+= Tissue homeostasis.
+
+# Indicate the correct pairs for the differences between apoptosis and necrosis.
++ Apoptosis — the cell shrinks, no inflammation
++ Necrosis — the cell swells, inflammation present
+- Apoptosis — the cell swells, the membrane is destroyed
+- Necrosis — requires energy, caspases are active
+= In apoptosis the membrane remains intact.
+
+# Indicate the features typical of apoptosis.
++ Phosphatidylserine moves to the outer leaflet
++ DNA is fragmented in a "ladder" pattern
++ Apoptotic bodies are phagocytosed
+- The membrane is destroyed
+- The cell swells
+- Inflammation develops
+= Caspases are activated.
+
+# Into what fragments is DNA cleaved in apoptosis?
++ Multiples of ≈ 180–200 bp
+- ≈ 1 bp
+- Pieces of random length that give a smear on electrophoresis
+- ≈ 1 million bp
+- Only two pieces
+= Internucleosomal cleavage.
+
+# Indicate the features of caspases.
++ Cysteine in the active site
++ They cleave after aspartate
++ Synthesized as procaspases
+- Serine in the active site
+- They cleave after lysine
+- Synthesized in the active form
+= Cysteine-dependent aspartate-specific proteases.
+
+# Indicate the correct pairs of caspase types.
++ Initiator — 8, 9
++ Effector — 3, 6, 7
+- Initiator — 3, 6, 7
+- Effector — 8, 9
+= Effectors degrade the cytoskeleton.
+
+# Indicate the proteins degraded by effector caspases.
++ Cytoskeletal proteins
++ Nuclear lamins
++ PARP
+- The histone octamer (together with DNA)
+- Enzymes of Bcl-2 synthesis
+- Collagen
+= Caspase-activated DNase is activated.
+
+@ p192_37
+# According to the figure, indicate the signals that trigger the extrinsic pathway of apoptosis.
++ Fas ligand
++ TNF-α
+- DNA damage
+- Oxidative stress
+= Via death receptors.
+
+@ p192_37
+# According to the figure, which is the initiator caspase of the extrinsic pathway?
++ Caspase-8
+- Caspase-9
+- Caspase-3
+- Caspase-6
+- Caspase-1
+= It activates the effector caspases.
+
+@ p192_37
+# According to the figure, what is released from mitochondria in the intrinsic (mitochondrial) pathway?
++ Cytochrome c
+- ATP
+- Caspase-8
+- Bcl-2
+- p53
+= The apoptosome is formed.
+
+@ p192_37
+# According to the figure, which protein is a component of the apoptosome?
++ Apaf-1
+- Fas
+- Bid
+- IAP
+- PARP
+= Caspase-9 is activated.
+
+@ p192_37
+# According to the figure, which protein links the extrinsic and intrinsic pathways?
++ Bid
+- Bcl-2
+- Apaf-1
+- Caspase-3
+- p21
+= Cleaved by caspase-8.
+
+# Indicate the correct pairs for Bcl-2 family proteins.
++ Antiapoptotic — Bcl-2, Bcl-xL
++ Proapoptotic — Bax, Bak, Bad
+- Antiapoptotic — Bax, Bak
+- Proapoptotic — Bcl-2, Bcl-xL
+= They regulate the mitochondrial membrane.
+
+# Indicate the functions of p53.
++ Arrests the cycle in G₁ when DNA is damaged
++ Activates repair
++ Triggers apoptosis if the damage cannot be repaired
+- Directly inhibits caspases
+- Activates telomerase, giving the cell unlimited capacity to divide
+- Enhances Bcl-2
+= "Guardian of the genome".
+
+# Through which protein does p53 arrest the cell cycle?
++ p21
+- Bax
+- Bcl-2
+- Apaf-1
+- Cyclin D
+= A CDK inhibitor.
+
+# What is the function of IAP proteins?
++ They block caspases
+- They activate caspases
+- They release cytochrome c
+- They fragment DNA
+- They activate the Fas receptor
+= Inhibitors of apoptosis.
+
+# Indicate the conditions associated with decreased apoptosis.
++ Follicular lymphoma (excess Bcl-2, t(14;18))
++ Tumors with p53 mutations
++ Autoimmune diseases
+- Alzheimer disease
+- Death of CD4 lymphocytes in AIDS
+- The penumbra in myocardial infarction
+= Tumors, autoimmunity.
+
+# Indicate the conditions associated with increased apoptosis.
++ Neurodegenerative diseases
++ Death of CD4 lymphocytes in AIDS
++ The penumbra zone in stroke
+- Follicular lymphoma
+- Autoimmune diseases
+- Tumors with p53 mutations
+= Alzheimer, Parkinson.
+
+# Indicate the correct pairs of apoptosis detection method and detected feature.
++ Annexin V — phosphatidylserine on the outer leaflet of the membrane
++ TUNEL — DNA break ends
++ DNA electrophoresis — "ladder"
+- Annexin V — DNA break ends
+- TUNEL — phosphatidylserine
+- DNA electrophoresis — caspase-3 activity
+= Caspase-3 — fluorogenic substrate.
+
+# What pattern does DNA electrophoresis give in necrosis?
++ A "smear"
+- A "ladder"
+- One distinct band
+- No bands
+- Two distinct bands
+= Random degradation.
+
+// ===== Cloning and gene therapy =====
+# Indicate the correct pairs of cloning types and their meanings.
++ Molecular cloning — amplifying a gene in a vector
++ Reproductive cloning — somatic cell nuclear transfer
+- Molecular cloning — copying a whole organism
+- Reproductive cloning — inserting a gene into a plasmid
+= Therapeutic cloning — obtaining stem cells.
+
+# How are monoclonal antibodies produced?
++ Using hybridomas
+- By somatic cell nuclear transfer
+- In bacteria using plasmids
+- By activating telomerase
+- By mixing blood from many donors
+= A clone derived from a single cell.
+
+# In which disease was gene therapy first used?
++ Adenosine deaminase deficiency
+- Hemophilia A
+- Cystic fibrosis
+- Phenylketonuria
+- Duchenne muscular dystrophy (complete replacement of the dystrophin gene)
+= 1990.
+
+# Indicate the correct pairs of gene therapy approach and example.
++ Gene editing — CRISPR-Cas9
++ Silencing expression — siRNA, antisense oligonucleotides
++ Cell therapy — CAR-T cells
+- Gene editing — CAR-T cells
+- Silencing expression — gene addition with CRISPR-Cas9
+- Cell therapy — antisense oligonucleotides
+= Gene addition — introducing a normal copy.
+
+# What is the goal of treating sickle cell anemia with CRISPR-Cas9?
++ Increasing HbF via BCL11A
+- Converting HbS to HbA₂
+- Enhancing iron absorption
+- Reducing the number of erythrocytes
+- Silencing the α-globin gene
+= Gene editing.
+
+# What are CAR-T cells?
++ The patient's T lymphocytes carrying an inserted gene for a receptor against a tumor antigen
+- A normal p53 gene introduced into tumor cells with a viral vector
+- Donor B lymphocytes
+- Monoclonal antibodies
+- A viral vector
+= B-cell leukemias.
+
+# Indicate the correct pairs of viral vectors and their features.
++ Retro- and lentiviruses — integration into the genome, risk of insertional mutagenesis
++ AAV — no integration, safer
+- Retroviruses — no integration, safe
+- AAV — high risk of insertional mutagenesis
+= Adenoviruses as well.
+
+# Indicate the nonviral methods of gene delivery.
++ Liposomes
++ Lipid nanoparticles
++ Electroporation
+- Retroviruses
+- Lentiviruses
+- Adeno-associated viruses
+= "Naked" DNA as well.
+
+# Indicate the correct pairs of gene therapy methods.
++ Ex vivo — cells are removed from the body, the gene is introduced, and they are returned
++ In vivo — the vector is introduced directly into the body
+- Ex vivo — the vector goes directly into a blood vessel
+- In vivo — the cells are processed in the laboratory
+= CAR-T is ex vivo.
+
+# Indicate the problems of gene therapy.
++ Immune response
++ Insertional mutagenesis
++ Short duration of expression
+- Very low cost
+- Always permanent expression
+- Complete absence of an immune response and complete safety of the vector
+= Ethical issues as well.
+
+# Modification of which cells is prohibited in gene therapy?
++ Germ cells
+- Hematopoietic stem cells
+- T lymphocytes
+- Liver cells
+- Muscle cells
+= Ethical reasons.
+
+// ===== Laboratory =====
+# Normal …TGG… (Trp) → mutant …TGA…: what type of mutation is this?
++ Nonsense
+- Missense
+- Synonymous
+- Frameshift
+- Trinucleotide expansion
+= UGA is a stop codon.
+
+# Which restriction enzyme is used in RFLP to diagnose sickle cell anemia?
++ MstII
+- EcoRI
+- BamHI
+- HindIII
+- Taq
+= The mutation abolishes the cleavage site.
+
+# Indicate the correct pairs of RFLP (MstII) result and genotype.
++ Normal allele — 1.15 and 0.2 kb
++ Mutant allele — 1.35 kb
+- Normal allele — 1.35 kb
+- Mutant allele — 1.15 and 0.2 kb
+= HbAS shows all three fragments.
+
+// ===== Additional =====
+# How many DNA lesions occur in each cell per day?
++ Tens of thousands
+- Not a single one
+- 1–2
+- Only one during division
+- Billions, most of which remain unrepaired
+= Most of them are repaired.
+
+# Indicate the chromosome-level mutations.
++ Deletion
++ Inversion
++ Translocation
+- Aneuploidy
+- Missense substitution
+- Synonymous substitution
+= Duplication as well.
+
+# Indicate the alkylating carcinogens and cytostatics.
++ Nitrosamines
++ Sulfur mustard
++ Cyclophosphamide
+- Acridines
+- 5-Bromouracil
+- Benzo(a)pyrene
+= They form O⁶-methylguanine.
+
+# What type of mutation does 5-bromouracil cause?
++ Mispairing
+- Thymine dimers
+- Double-strand break
+- Bulky adducts
+- Trinucleotide expansion
+= A base analog.
+
+# In BER, which enzyme recognizes the damaged base and cleaves the N-glycosidic bond?
++ DNA glycosylase
+- AP endonuclease
+- DNA ligase
+- Photolyase
+- Exonuclease
+= An AP site is formed.
+
+# Indicate the proteins involved in the NHEJ system.
++ Ku proteins
++ DNA-PK
+- BRCA2
+- MSH2
+= Fast but error-prone.
+
+# Indicate the hemoglobin variants.
++ HbS
++ HbC
++ HbE
+- HbA₁c (glycated)
+- Myoglobin
+- Ferritin
+= More than 300 variants.
+
+# Indicate the correct pairs for the energy requirement of apoptosis and necrosis.
++ Apoptosis — ATP is required
++ Necrosis — ATP is depleted, not required
+- Apoptosis — ATP is not required
+- Necrosis — a lot of ATP is consumed
+= Apoptosis is an active process.
+
+# Indicate the enzymes that degrade cell contents in necrosis.
++ Lysosomal enzymes
++ Calpains
+- Caspases (initiator)
+- Apaf-1
+= Inflammation develops.
+
+# Indicate the correct pairs of apoptosis pathway and initiator caspase.
++ Extrinsic pathway — caspase-8
++ Intrinsic pathway — caspase-9
+- Extrinsic pathway — caspase-9
+- Intrinsic pathway — caspase-3
+= Both lead to the effector caspases.
+
+# Which pathway transmits survival signals?
++ PI3K/Akt
+- Fas/FasL
+- Caspase-9
+- Bax/Bak
+- Apaf-1
+= Growth factors.
+
+# What type of damage does cyclophosphamide cause?
++ Alkylation of bases
+- Thymine dimers
+- Frameshift
+- Trinucleotide expansion
+- Synonymous substitution without depurination
+= An alkylating cytostatic.

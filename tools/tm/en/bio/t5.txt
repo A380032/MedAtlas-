@@ -1,0 +1,445 @@
+// BIO topic 5: The chromosome theory of heredity. T.H. Morgan. Linked inheritance of genes, crossing over. Sex-linked inheritance
+
+// ===== Chromosome theory =====
+# Who created the chromosome theory of heredity, and on which organism?
++ T.H. Morgan and his students, on the Drosophila fruit fly
+- G. Mendel, on peas
+- W. Sutton and T. Boveri, on the sea urchin and the grasshopper
+- B. McClintock, on maize
+- H. de Vries, on the evening primrose (Oenothera)
+= In 1910–1916; his students were A. Sturtevant, C. Bridges and H. Muller.
+
+# Why is Drosophila a convenient organism for genetic research?
++ One generation takes 10–12 days
++ It has few chromosomes (2n = 8)
++ It has many offspring and diverse traits
+- It has very many chromosomes (2n = 78)
+- Crossing over occurs equally in both sexes
+- One generation takes 1 year
+= It is easy to breed.
+
+# Indicate the main tenets of the chromosome theory.
++ Genes are arranged linearly along the chromosome in a definite order
++ The genes of one chromosome form a linkage group
++ The frequency of crossing over is directly proportional to the distance between genes
+- The number of linkage groups equals the diploid number of chromosomes
+- Each chromosome carries only one gene
+- The frequency of crossing over is inversely proportional to the distance between genes
+= The number of linkage groups equals the haploid number of chromosomes.
+
+# How many linkage groups do humans have?
++ 23 in women, 24 in men
+- 46 in women, 46 in men
+- 24 in women, 23 in men
+- 22 in each sex
+- 23 in women, 23 in men
+= In men, X and Y are counted as separate groups.
+
+# Who showed that the behavior of chromosomes in meiosis matches Mendel's "hereditary factors"?
++ W. Sutton and T. Boveri (1902–1903)
+- C. Stern (1931)
+- H. Creighton and B. McClintock (1931)
+- C. Bridges
+- H. Muller
+= They laid the foundation of the chromosome theory.
+
+# Which scientist–contribution pairs are correct?
++ C. Bridges — proved by means of nondisjunction that genes are located on chromosomes
++ C. Stern — demonstrated the cytological basis of crossing over in Drosophila
++ H. Creighton and B. McClintock — proved the cytological basis of crossing over in maize
+- G. Mendel — discovered linked inheritance of genes
+- T. Boveri — proposed the dosage compensation hypothesis
+- C. Bridges — created the X-inactivation hypothesis
+= The dosage compensation hypothesis — M. Lyon (1961).
+
+// ===== Linked inheritance =====
+@ t05_drozofila
+# In the figure, what ratio is observed in the offspring when an F₁ male (BbVv) is crossed with a recessive female (bbvv)?
++ Two phenotypes resembling the parents in a 1:1 ratio
+- Four phenotypes in a 1:1:1:1 ratio
+- Four phenotypes in a 9:3:3:1 ratio
+- Two phenotypes resembling the parents in a 3:1 ratio
+- Four phenotypes in a 41.5:41.5:8.5:8.5 ratio
+= The B and V genes are completely linked on one chromosome.
+
+@ t05_drozofila
+# Which gene–trait pairs for the Drosophila in the figure are correct?
++ Dominant allele B — gray body
++ Recessive allele v — vestigial (short) wings
+- Recessive allele b — gray body
+- Dominant allele V — vestigial (short) wings
+= b — black body, V — normal wings.
+
+@ t05_toliqsiz
+# In the figure, what ratio is observed in the offspring when an F₁ female (BbVv) is crossed with a recessive male?
++ 41.5% : 41.5% : 8.5% : 8.5%
+- 25% : 25% : 25% : 25% (independent inheritance)
+- 50% : 50%
+- 75% : 25%
+- 45% : 45% : 5% : 5%
+= 83% of flies resemble the parents, 17% are recombinant.
+
+# Why is incomplete linkage observed in the Drosophila F₁ female but complete linkage in the male?
++ Crossing over does not occur in male Drosophila
+- In the female Drosophila the genes are on different chromosomes
+- Meiosis does not occur in male Drosophila
+- The female Drosophila has a single X chromosome
+- In the male the genes are located in the mitochondria
+= In humans, crossing over occurs in both sexes, somewhat more in women.
+
+# Indicate the factors that affect the frequency of crossing over.
++ Age and temperature
++ Ionizing radiation
++ Proximity of the gene to the centromere
+- The organism's blood group
+- Rh factor
+- Eye color
+= Crossing over is rare near the centromere.
+
+# How are the cis and trans configurations of linked genes written?
++ Cis — both dominant alleles on one chromosome; trans — on different chromosomes
+- Cis — the dominant alleles on different chromosomes; trans — on one chromosome
+- Cis — occurs only in homozygotes; trans — only in heterozygotes
+- The cis and trans configurations differ only in the number of alleles
+- Cis — the gene is near the centromere; trans — the gene is near the telomere
+= In the cis configuration, the dominant alleles are on one chromosome.
+
+// ===== Crossing over and the genetic map =====
+@ t05_krossingover
+# At which stage of meiosis does the process shown in the figure take place?
++ Prophase I (pachytene)
+- Metaphase I
+- Anaphase II
+- Interkinesis
+- Telophase II (cytokinesis)
+= Crossing over is the exchange of equal segments between chromatids of homologous chromosomes.
+
+# Indicate the biological significance of crossing over.
++ It breaks up linkage groups
++ It produces new combinations of genes
++ It is a source of combinative variability
+- It halves the number of chromosomes in gametes
+- It corrects gene mutations
+- It ensures the pairing of homologs
+= The pairing of homologs is conjugation (synapsis).
+
+# What is the unit of distance between genes?
++ 1% crossing over = 1 morganid (centimorgan)
+- 1% crossing over = 1 nanometer
+- 1% crossing over = 1000 nucleotide pairs (1 kilobase)
+- 1% crossing over = 1 chromomere
+- 1% crossing over = 1 locus
+= rf (%) = crossover individuals / total offspring × 100.
+
+# What is the maximum value of crossing-over frequency, and what is observed at it?
++ 50%; the genes appear to be inherited independently
+- 100%; the genes are completely linked and no new combinations form
+- 25%; the genes become lethal
+- 75%; the linkage group disappears
+- 17%; it is observed only in Drosophila
+= The greater the distance, the more crossing over.
+
+# In a test cross, 170 of 1000 offspring were crossovers. What is the distance between the genes?
++ 17 morganids
+- 83 morganids
+- 8.5 morganids
+- 1.7 morganids
+- 34 morganids
+= 170 / 1000 × 100 = 17%.
+
+# The distance between genes A and B is 20 cM. If an AB/ab female is crossed with an ab/ab male, what percentage of the offspring will have the Ab/ab genotype?
++ 10%
+- 20%
+- 40%
+- 5%
+- 25%
+= Crossover gametes Ab and aB — 10% each; noncrossover AB and ab — 40% each.
+
+# The distance between A and B is 20 cM. If a female in the trans configuration (Ab/aB) is crossed with an ab/ab male, what percentage of the offspring are AB/ab?
++ 10%
+- 40%
+- 20%
+- 25%
+- 80%
+= In the trans configuration, Ab and aB are noncrossovers (40% each) and AB and ab are crossovers (10% each).
+
+@ t05_xarita
+# According to the genetic map in the figure, A–B is 1.5%, B–C is 3.5% and C–D is 5.0%. What is the A–D distance?
++ 10.0%
+- 5.0%
+- 8.5%
+- 3.5%
+- 6.5%
+= The distance between the outermost genes equals the sum of the other distances.
+
+# A–B = 12%, B–C = 5%, A–C = 7%. In what order are the genes arranged on the chromosome?
++ A — C — B
+- A — B — C
+- B — A — C
+- C — A — B
+- The genes are on different chromosomes
+= The largest distance is between the outermost genes (A and B): 7 + 5 = 12.
+
+# What is a genetic map?
++ A diagram of the order of genes on a chromosome and the relative distances between them
+- A graphic depiction of chromosomes arranged in pairs by size and centromere position
+- A pedigree of family members for a disease
+- A complete list of the DNA nucleotide sequence
+- A table of allele frequencies in a population
+= The graphic depiction of chromosomes is called an idiogram.
+
+# Indicate the correct statements about double crossing over and interference.
++ In double crossing over, the outer genes return to the parental arrangement
++ For this reason, the distance between distant genes is somewhat less than the sum of the short distances
++ The reduction of a second crossover near the first one is called interference
+- Double crossing over occurs only between close genes
+- Interference doubles the frequency of nearby crossing over and lengthens the map
+- The coefficient of coincidence indicates the number of genes
+= Coincidence = observed double crossovers / theoretically expected ones.
+
+# Indicate the first linkage groups identified in humans.
++ The Rh factor and elliptocytosis genes on chromosome 1
++ The ABO blood group and nail–patella syndrome genes on chromosome 9
+- The ABO and Rh genes on the X chromosome
+- The hemophilia, color blindness and Duchenne dystrophy genes together on chromosome 21
+= Linkage is the basis of indirect DNA diagnosis.
+
+# How are genetic and physical maps constructed?
++ Genetic — by studying crossing over in families; physical — by hybridization, FISH and DNA sequencing
+- Genetic — by DNA sequencing and FISH; physical — by studying crossing over in families
+- Both only by measuring chromosomes under the microscope
+- Genetic — by karyotyping; physical — by the twin method
+- Both on the basis of population statistics
+= They are used to find hereditary disease genes and in prenatal diagnosis.
+
+// ===== Sex genetics =====
+# Indicate the correct statements about the homogametic and heterogametic sex.
++ In humans, the female is homogametic (XX)
++ In birds, the female is heterogametic (ZW)
+- In humans, the male is homogametic
+- In birds, the male is heterogametic (ZW)
+= The heterogametic sex produces two types of gametes.
+
+# Which pairs of sex determination type and organisms are correct?
++ XY — mammals, Drosophila
++ ZW — birds, butterflies
++ XO — grasshoppers, dragonflies
++ Haplodiploid — honeybees, ants
+- XO — birds
+- ZW — mammals
+- XY — honeybees
+- Haplodiploid — grasshoppers
+= The ZO type occurs in moths.
+
+# How are males produced in honeybees?
++ From an unfertilized egg, haploid (n)
+- From a fertilized egg, in the diploid (2n) state
+- From a zygote with XY chromosomes
+- From a zygote with ZZ chromosomes
+- From a zygote with XO chromosomes
+= The females are diploid; this is the haplodiploid type.
+
+@ t05_jins
+# In the Drosophila shown in the figure, in what ratio are female and male zygotes formed, and why?
++ 1:1, because the heterogametic male produces two types of gametes
+- 1:1, because the homogametic female produces two types of gametes
+- 3:1, because the X chromosome is dominant
+- 2:1, because zygotes with a Y chromosome die
+- 1:2, because there are more male gametes
+= In humans, too, sex is determined by the father's sperm.
+
+# Which gene determines the development of the male sex in humans?
++ The SRY gene on the Y chromosome
+- The dystrophin gene on the X chromosome
+- A gene on chromosome 21
+- A gene in mitochondrial DNA
+- The androgen receptor gene on the X chromosome
+= That is why 47,XXY has a male phenotype and 45,X a female phenotype.
+
+# Which pairs of a disorder of sex differentiation and its cause are correct?
++ 46,XX male syndrome — the SRY gene has been transferred to the X chromosome
++ Testicular feminization — lack of androgen receptors in 46,XY
+- Testicular feminization — excess of the SRY gene in 46,XX
+- 46,XX male syndrome — lack of androgen receptors and insensitivity to testosterone
+= In such conditions, the karyotype and sex chromatin are examined.
+
+# Which pairs of a level of sex formation in humans and its disorder are correct?
++ Chromosomal sex — Klinefelter syndrome
++ Gonadal sex — gonadal dysgenesis
++ Hormonal sex — congenital adrenal hyperplasia
++ Somatic sex — testicular feminization
+- Chromosomal sex — testicular feminization
+- Hormonal sex — Shereshevsky–Turner syndrome
+- Gonadal sex — congenital adrenal hyperplasia
+- Somatic sex — Klinefelter syndrome
+= Shereshevsky–Turner syndrome is also a disorder of chromosomal sex.
+
+# When is gonadal sex formed in the fetus?
++ At 6–7 weeks of gestation
+- At fertilization
+- At 20–22 weeks of gestation
+- After birth
+- At puberty
+= Under the influence of SRY, the indifferent gonad develops into a testis; without it, into an ovary.
+
+# Indicate the correct statements about dosage compensation (M. Lyon's hypothesis).
++ In female cells, one of the X chromosomes is randomly inactivated
++ The inactive X chromosome becomes a Barr body
++ The female organism is a mosaic for X-linked genes
+- In males, the Y chromosome is inactivated
+- Inactivation occurs only in the paternal X chromosome and is the same in all cells
+- Inactivation begins at puberty
+= Inactivation occurs at about day 16 of the embryo and is passed on to daughter cells.
+
+# Why are tricolor (tortoiseshell) cats almost always female?
++ Random inactivation of one of the X chromosomes and mosaicism for X-linked genes
+- The color genes are located on the Y chromosome
+- The color gene is lethal in males
+- Crossing over is more frequent in females
+- Because the color genes are in mitochondrial DNA and pass only from mother to daughters
+= The color gene is on the X chromosome; only females have two X chromosomes.
+
+// ===== Sex-linked inheritance =====
+# Why is an X-linked recessive allele always expressed in a male?
++ The male is hemizygous for X-linked genes — the Y chromosome has no alleles for them
+- The male has two X chromosomes
+- The Y chromosome epistatically suppresses the dominant allele on the X and unmasks the recessive one
+- Crossing over does not occur in males
+- In males, the recessive allele becomes dominant
+= A male has only one allele for each X-linked gene.
+
+# Indicate the features of X-linked recessive inheritance.
++ Mainly males are affected
++ All daughters of an affected man are carriers
++ 50% of the sons of a carrier mother are affected
+- The disease passes from father to son
+- Women are affected twice as often as men
+- All daughters of an affected father are affected
+= The carrier for an affected son is always the mother.
+
+# Indicate X-linked recessive diseases.
++ Hemophilia A and B
++ Color blindness (daltonism)
++ Duchenne muscular dystrophy
++ G6PD deficiency
+- Vitamin D–resistant rickets
+- Hypertrichosis of the auricle
+- Dark discoloration of tooth enamel
+- Phenylketonuria
+= Vitamin D–resistant rickets and dark enamel are X-linked dominant; hypertrichosis is Y-linked.
+
+# Indicate the features of X-linked dominant inheritance.
++ Women are affected twice as often as men
++ All daughters of an affected father are affected, his sons are healthy
+- Only males are affected
+- The disease passes from the father to all sons and from the mother to no one
+= Example — vitamin D–resistant rickets (hypophosphatemia).
+
+# What are the features and examples of Y-linked (holandric) traits?
++ Only in males, passed from the father to all sons; hypertrichosis of the auricle
+- Mainly in females, passed from mother to daughters; color blindness
+- Equally in both sexes, passed from father to daughters; hemophilia
+- Only in females, passed from the mother to all children via mitochondria; Leber atrophy
+- Dominant in males, recessive in females; baldness
+= Webbing between the toes and some forms of azoospermia are also Y-linked.
+
+@ t05_gemofiliya
+# In the figure, what children can be born from the marriage of a carrier woman (Xᴴ Xʰ) and a healthy man (Xᴴ Y)?
++ A healthy daughter
++ A carrier daughter
++ A healthy son
++ A son with hemophilia
+- A daughter with hemophilia
+- A carrier son
+- A daughter with both X chromosomes affected
+- A son affected through the Y chromosome
+= The probability of each type of child is 25%.
+
+# A healthy woman whose father had hemophilia married a healthy man. What is the probability of an affected child among the sons?
++ 50%
+- 25%
+- 0%
+- 100%
+- 75%
+= The woman received Xʰ from her father and is a carrier; among all children the probability of an affected child is 25%.
+
+# Which statement about the daughters of a carrier woman (Xᴰ Xᵈ) and a healthy man (Xᴰ Y) is correct?
++ 100% of the daughters are phenotypically healthy, 50% are carriers
+- 50% of the daughters are color-blind
+- 100% of the daughters are color-blind
+- 25% of the daughters are color-blind and the remaining 75% are carriers
+- 100% of the daughters are carriers
+= 50% of the sons will be color-blind.
+
+# Indicate the correct statements about the children of a color-blind man and a homozygous healthy woman.
++ All daughters are carriers
++ All sons are healthy
+- 50% of the sons are color-blind
+- 50% of the daughters are color-blind
+= A son receives the Y chromosome from the father.
+
+# A blue-eyed (aa) woman whose father was color-blind married a brown-eyed (Aa) color-blind man. What is the probability of a blue-eyed color-blind daughter?
++ 12.5%
+- 25%
+- 6.25%
+- 50%
+- 37.5%
+= Blue eyes 1/2 × color-blind daughter (XᵈXᵈ) 1/4 = 1/8.
+
+# Deficiency of which clotting factors is associated with hemophilia A and B?
++ A — factor VIII, B — factor IX
+- A — factor IX, B — factor VIII
+- A — fibrinogen, B — prothrombin
+- A — factor VII, B — factor X
+- A — factor XII, B — factor XI
+= Prolonged bleeding from minor injuries and hemarthrosis are typical.
+
+# The spread of hemophilia in European royal families is linked to the descendants of whom?
++ Queen Victoria
+- King Henry VIII Tudor
+- Napoleon Bonaparte
+- Catherine II
+- Louis XIV
+= This is a famous example of X-linked recessive inheritance.
+
+# Which statement about Duchenne muscular dystrophy is correct?
++ An X-linked recessive disease of the dystrophin gene; it begins in boys at 3–5 years of age
+- An autosomal dominant disease; equal in both sexes, begins gradually in adults after age 40
+- A Y-linked disease; passes only from father to son
+- A mitochondrial disease; passes only from mother to daughters
+- An X-linked dominant disease; occurs more often in girls
+= The muscles gradually become weaker.
+
+# Indicate factors that trigger a hemolytic crisis in G6PD deficiency.
++ Primaquine
++ Sulfonamides
++ Eating fava beans (a legume)
+- Milk fortified with ascorbic acid
+- Cold weather
+- Physical exercise
+= Glucose-6-phosphate dehydrogenase deficiency is inherited in an X-linked recessive manner.
+
+# Indicate the correct statements about sex-influenced (sex-limited) traits.
++ They are determined by genes on the autosomes
++ They are expressed differently in the two sexes under the influence of sex hormones
++ Example — baldness: dominant in men, recessive in women
+- They are determined by genes on the X chromosome
+- They pass only via the Y chromosome from the father to all sons
+- Example — hemophilia and color blindness
+= Mammary gland development and beard growth are also such traits.
+
+# Why is an X-linked recessive disease never passed from father to son?
++ The son receives the Y chromosome from the father
+- The father does not have this gene
+- The son receives the X chromosome from the father, but it is inactivated
+- The Y chromosome suppresses the disease gene
+- In males, the X chromosome is lost in meiosis
+= All daughters of an affected father, however, are carriers.
+
+# In sex-linked problems, how is a male's genotype written?
++ XᵃY or XᴬY — with one allele on the X
+- XᵃYᵃ — with an allele on both sex chromosomes
+- Aa — without sex chromosomes
+- XXᵃ — with two X chromosomes
+- Yᴬ — with the Y chromosome only
+= The Y chromosome carries no alleles of X-linked genes.

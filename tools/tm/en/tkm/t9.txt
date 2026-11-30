@@ -1,0 +1,721 @@
+// TKM topic 9: Fundamentals of organic chemistry. Main classes of organic compounds
+
+// ===== Structural theory =====
+# Who created the theory of chemical structure?
++ A.M. Butlerov, 1861
+- D.I. Mendeleev, 1869, together with the periodic law
+- A. Werner, 1893
+- F. Wöhler, 1828
+- C. Pedersen, 1967
+= Atoms are joined in an order according to their valence.
+
+# Indicate the main postulates of Butlerov's theory.
++ Atoms are joined in a definite order according to their valence
++ Properties also depend on structure
++ Atoms influence one another
+- Properties depend only on composition
+- Isomers cannot exist
+- Structure cannot be deduced from properties
+= This is why isomers exist.
+
+# What share of known substances are organic compounds?
++ More than 90%
+- About 10%
+- About half
+- Less than 1%
+- Only biomolecules, i.e. 5%
+= Most biomolecules and drugs.
+
+# Match carbon hybridization with geometry: which pairs are correct?
++ sp³ — tetrahedral, 109.5°
++ sp² — planar, 120°
++ sp — linear, 180°
+- sp³ — linear, 180°
+- sp — tetrahedral, 109.5°
+- sp² — tetrahedral, 90°
+= Alkanes, alkenes, alkynes.
+
+# How is the carbon in benzene and in the carbonyl group hybridized?
++ sp²
+- sp³
+- sp
+- sp³d
+- d²sp³
+= Planar structure, 120°.
+
+// ===== Classification and nomenclature =====
+# Indicate the classification of organic compounds by carbon skeleton.
++ Acyclic
++ Carbocyclic
++ Heterocyclic
+- Polyfunctional
+- Heterofunctional
+- Monofunctional
+= By functional group they are divided into classes.
+
+# What are heterocyclic compounds?
++ Their ring contains an N, O or S atom
+- Their ring consists only of carbon atoms
+- Open-chain
+- With identical functional groups
+- Only metal-containing
+= For example, pyridine, pyrrole.
+
+# Match functional groups with suffixes: which pairs are correct?
++ Carboxylic acid — -oic acid
++ Aldehyde — -al
++ Ketone — -one
++ Alcohol — -ol
+- Aldehyde — -one
+- Ketone — -al
+- Alcohol — -amine
+- Amine — -ol
+= Amine — -amine, thiol — -thiol.
+
+# In IUPAC naming, what is determined first?
++ The senior functional group
+- The shortest chain
+- The mass of the molecule
+- The number of double bonds
+- The first substituent in alphabetical order
+= It enters the name as the suffix.
+
+# What is the IUPAC name of lactic acid?
++ 2-hydroxypropanoic acid
+- 3-oxobutanoic acid
+- 2-aminoethanol
+- 2-hydroxypropane-1,2,3-tricarboxylic acid
+- Propan-2-one
+= CH₃−CH(OH)−COOH.
+
+# What is the IUPAC name of acetoacetic acid?
++ 3-oxobutanoic acid
+- 2-hydroxypropanoic acid
+- Butan-2-one
+- 3-hydroxybutanoic acid
+- 2-oxopropanoic acid
+= CH₃−CO−CH₂−COOH.
+
+# What is the IUPAC name of colamine (ethanolamine)?
++ 2-aminoethanol
+- 2-hydroxypropanoic acid
+- Ethylamine
+- 1-aminopropanol
+- Aminoacetic acid
+= HO−CH₂−CH₂−NH₂.
+
+# Match prefixes with groups: which pairs are correct?
++ Hydroxy- — −OH
++ Amino- — −NH₂
++ Oxo- — >C=O
++ Mercapto- — −SH
+- Hydroxy- — −SH
+- Oxo- — −NH₂
+- Amino- — −OH
+- Mercapto- — >C=O
+= The remaining groups are written as prefixes.
+
+// ===== Isomerism =====
+# Match the types of isomerism with examples: which pairs are correct?
++ Chain isomerism — butane and isobutane
++ Positional isomerism — propan-1-ol and propan-2-ol
++ Interclass isomerism — ethanol and dimethyl ether
++ Geometric — maleic and fumaric acids
+- Chain isomerism — maleic and fumaric acids
+- Optical — butane and isobutane
+- Positional isomerism — ethanol and dimethyl ether
+- Interclass isomerism — L- and D-alanine
+= Optical — L- and D-alanine.
+
+# Indicate examples of tautomerism.
++ Keto-enol tautomerism
++ Lactim-lactam tautomerism
+- Cis-trans isomerism
+- Chain isomerism
+= The isomers interconvert rapidly.
+
+# What kind of isomer is maleic acid?
++ Cis isomer
+- Trans isomer
+- D-enantiomer
+- L-enantiomer
+- Racemate
+= Fumaric acid is trans.
+
+# What is chirality?
++ A molecule cannot be superimposed on its mirror image
+- A molecule has a planar structure
+- The molecule contains a double bond
+- The molecule dissolves well in water
+- The molecule has two identical substituents
+= Like the right and left hands.
+
+# What is an asymmetric (chiral) carbon atom?
++ A carbon with four different substituents
+- A carbon with two identical substituents
+- A carbon forming a double bond
+- An sp-hybridized carbon
+- Any carbon in a ring
+= The cause of chirality.
+
+# Indicate the properties of enantiomers.
++ Mirror images of each other
++ Rotate the plane of polarized light in opposite directions
+- Their physical properties differ sharply (boiling point)
+- Their equimolar mixture is optically active
+= A racemate is not optically active.
+
+# What is a racemate?
++ An optically inactive mixture of equal amounts of enantiomers
+- The pure form of a single enantiomer
+- A mixture of diastereomers
+- A mixture of cis and trans isomers
+- An optically active equilibrium mixture of rapidly interconverting tautomers
+= The rotations cancel each other.
+
+@ t09_alanin
+# Which stereoisomers are shown in the figure?
++ Enantiomers of alanine
+- Diastereomers of alanine
+- Anomers of glucose
+- Maleic and fumaric acids
+- Tautomers of glyceraldehyde
+= L-alanine (S) and D-alanine (R).
+
+@ t09_alanin
+# Which atom is the chiral center in the molecules in the figure?
++ The α-carbon atom
+- The carbon of the carboxyl group
+- The nitrogen atom
+- The carbon of the methyl group
+- The oxygen atom
+= Four different substituents: H, CH₃, NH₂, COOH.
+
+@ t09_alanin
+# According to the figure, how is L-alanine designated in R/S nomenclature?
++ S
+- R
+- E
+- Z
+- D
+= D-alanine is R.
+
+# Relative to what is D/L nomenclature determined?
++ Glyceraldehyde
+- Glucose
+- Alanine
+- Benzene
+- Acetic acid
+= In the Fischer projection, OH or NH₂ on the right means D.
+
+# In a Fischer projection, if the OH at the chiral center is on the left, which isomer is it?
++ L
+- D
+- R
+- S
+- Cis
+= On the right, it is D.
+
+# Which is an example of diastereomers?
++ Glucose and galactose
+- L- and D-alanine
+- L- and D-glyceraldehyde
+- Butane and isobutane
+- Ethanol and dimethyl ether
+= Stereoisomers that are not enantiomers.
+
+# How many stereoisomers does a molecule with n chiral centers have?
++ 2ⁿ
+- n²
+- 2n
+- n + 2
+- n!
+= For example, 4 chiral centers give 16.
+
+# What was the cause of the thalidomide tragedy?
++ One enantiomer of the racemic drug was teratogenic
+- The drug was sold at a very high dose
+- The drug was produced only as a diastereomer
+- The drug contained a heavy-metal impurity
+- The drug was given only to children
+= About 10,000 children were born with limb defects.
+
+# Indicate the drugs produced as the active enantiomer.
++ Levodopa
++ Levothyroxine
++ Esomeprazole
+- Thalidomide racemate
+- Cyclophosphamide
+- Disulfiram
+= Levocetirizine too.
+
+# What are conformations?
++ Different spatial shapes resulting from rotation about a σ-bond
+- Isomers with different functional groups
+- Cis and trans arrangement of substituents relative to a double bond or ring
+- Stereoisomers that are mirror images
+- Rapidly interconverting tautomers
+= They are not isomers.
+
+# Which conformation of ethane has the lowest energy?
++ Staggered
+- Eclipsed
+- Boat
+- Axial
+- Cis
+= The atoms are far apart.
+
+# What is the most stable form of cyclohexane?
++ Chair
+- Boat
+- Planar hexagon
+- Half-chair
+- Envelope
+= No strain.
+
+# Why is glucose the most abundant monosaccharide in nature?
++ In β-D-glucopyranose all the bulky groups are equatorial
+- Glucose has no chiral center
+- Glucose exists only in the boat conformation
+- In glucose all groups are axial
+- Glucose does not form a ring
+= The most stable conformation.
+
+// ===== Electronic effects =====
+# What is characteristic of the inductive effect?
++ It is transmitted along σ-bonds and fades quickly with distance
+- It is transmitted along a conjugated π-system without fading even at a greater distance
+- It is seen only in an aromatic ring
+- It occurs only in ionic bonds
+- It grows stronger with distance
+= The mesomeric effect is transmitted along the π-system.
+
+# Indicate the electron-withdrawing (negative inductive) groups.
++ Cl
++ NO₂
++ COOH
+- CH₃
+- C₂H₅
+- Alkyl groups in general
+= Electronegative atoms and groups.
+
+# Indicate the groups with a positive inductive effect.
++ CH₃
++ C₂H₅
+- F
+- NO₂
+= Alkyl groups donate electrons.
+
+# Indicate the groups that donate electrons to a π-system (positive mesomeric).
++ −OH
++ −NH₂
++ −OR
+- C=O
+- NO₂
+- C≡N
+= Groups with a lone pair.
+
+# According to Hückel's rule, how many π-electrons does an aromatic system have?
++ 4n + 2
+- 4n
+- 2n
+- n + 1
+- 8n
+= Six in benzene.
+
+# Indicate the aromatic compounds.
++ Benzene
++ Pyridine
++ Pyrrole
+- Cyclohexane
+- Ethylene
+- Butane
+= A planar cyclic conjugated system.
+
+# How does conjugation affect a molecule?
++ It lowers its energy and increases its stability
+- It raises the molecule's energy, making it unstable and reactive
+- It makes the molecule linear
+- It converts all bonds to sp³
+- It turns the molecule into a radical
+= A delocalized electron cloud.
+
+// ===== Reaction mechanisms =====
+# What is formed by homolytic cleavage?
++ Free radicals
+- Ions
+- An electrophile and a nucleophile
+- A carbocation and an anion
+- Only molecules
+= Each atom keeps one electron.
+
+# Indicate the electrophiles.
++ H⁺
++ NO₂⁺
++ Carbocation
+- OH⁻
+- NH₃
+- H₂O
+= They lack an electron pair.
+
+# Indicate the nucleophiles.
++ OH⁻
++ Cl⁻
++ NH₃
++ H₂O
+- H⁺
+- NO₂⁺
+- Carbocation
+- BF₃
+= They have a lone pair.
+
+# Match the reaction types with their biological analogues: which pairs are correct?
++ Radical substitution — lipid peroxidation
++ Electrophilic addition — addition of water to fumarate
++ Electrophilic substitution — iodination of tyrosine
++ Nucleophilic addition — glucose changing to its ring form
+- Radical substitution — glucose changing to its ring form
+- Nucleophilic addition — iodination of tyrosine
+- Electrophilic addition — lipid peroxidation
+- Electrophilic substitution — addition of water to fumarate
+= Elimination — formation of aconitate from citric acid.
+
+# What is the characteristic reaction of benzene?
++ Electrophilic substitution
+- Electrophilic addition
+- Radical substitution
+- Nucleophilic addition
+- Elimination
+= For example, nitration.
+
+# What is the characteristic reaction of alkenes?
++ Electrophilic addition
+- Electrophilic substitution
+- Radical substitution
+- Nucleophilic substitution
+- Elimination
+= Markovnikov's rule.
+
+# Indicate the features of the SN2 mechanism.
++ Single-step
++ The configuration is inverted
+- A carbocation is formed
+- Racemization is observed
+= The nucleophile attacks from the opposite side.
+
+# In the SN1 mechanism, what is observed at the chiral center?
++ Racemization
+- Complete retention of configuration
+- Complete inversion of configuration
+- Loss of the chiral center with formation of an aromatic ring
+- Formation of a diastereomer
+= Because the carbocation is planar.
+
+# To which atom of DNA do alkylating anticancer drugs bind?
++ The N7 atom of guanine
+- The methyl group of thymine
+- The C1 atom of deoxyribose
+- The oxygen of the phosphate group
+- The amino group of cytosine
+= They "cross-link" the strands.
+
+# Indicate the alkylating drugs.
++ Cyclophosphamide
++ Chlorambucil
++ Busulfan
+- Levodopa
+- Disulfiram
+- Esomeprazole
+= Strong electrophiles.
+
+// ===== Acidity and basicity =====
+# What determines the strength of an organic acid?
++ The stability of the conjugate base (anion)
+- The mass of the molecule
+- The number of carbon atoms
+- The color of the molecule
+- The melting point
+= The more stable the anion, the stronger the acid.
+
+# Match the compounds with their pKa values: which pairs are correct?
++ Ethanol — ≈ 16
++ Phenol — ≈ 10
++ Acetic acid — 4.76
++ Trichloroacetic acid — ≈ 0.7
+- Ethanol — ≈ 0.7
+- Phenol — ≈ 16
+- Trichloroacetic acid — 4.76
+- Acetic acid — ≈ 10
+= Ethanethiol ≈ 10.6.
+
+# Why is phenol a stronger acid than ethanol?
++ The phenoxide ion is stabilized by conjugation with the benzene ring
+- The phenol molecule is lighter than ethanol, and its hydroxyl group is quickly lost in an acidic medium
+- Phenol has two hydroxyl groups
+- Phenol dissolves well in water
+- Conjugation is stronger in ethanol
+= +M effect.
+
+# Why is trichloroacetic acid stronger than acetic acid?
++ The electron-withdrawing inductive effect of three Cl atoms stabilizes the anion
+- The chlorine atoms bind the proton
+- Chlorine eliminates hydrogen bonds
+- Its molecular mass is large
+- The chlorine atoms donate electrons to the carboxyl group by the mesomeric effect and release the proton
+= pKa ≈ 0.7.
+
+# Which of these forms a salt with an alkali?
++ Phenol
+- Ethanol
+- Diethyl ether
+- Benzene
+- Methane
+= Ethanol is a weaker acid than water.
+
+# Which compound is the strongest base?
++ Methylamine
+- Aniline
+- Ammonia
+- Phenol
+- Acetic acid
+= Aliphatic amines are strong because of the +I effect.
+
+# Why is aniline a very weak base?
++ The lone pair of nitrogen is conjugated with the benzene ring
+- The nitrogen atom has no lone pair at all because it has entered the ring
+- Aniline has many alkyl groups
+- Aniline does not dissolve in water at all
+- Aniline has acidic properties
+= C₆H₅NH₃⁺ pKa ≈ 4.6.
+
+# In poisoning, alkalinization of urine speeds up the excretion of which substances?
++ Salicylates
++ Phenobarbital
+- Alkaloids
+- Amphetamines
+= Weak acids become ionized and are not reabsorbed.
+
+// ===== Oxidation and reduction =====
+# What is oxidation in organic chemistry?
++ Addition of oxygen or removal of hydrogen
+- Addition of hydrogen or removal of oxygen
+- Lengthening of the carbon chain
+- Ring formation
+- Addition of water with no change in the number of oxygens
+= Reduction is the reverse.
+
+# Indicate the hydrogen-carrying coenzymes in the body.
++ NAD⁺
++ NADP⁺
++ FAD
+- ATP
+- CoA
+- Biotin
+= Catalyzed by dehydrogenases.
+
+# What is formed in sequence when a primary alcohol is oxidized?
++ An aldehyde, then a carboxylic acid
+- A ketone, then an alcohol
+- Only a ketone
+- An ether, then an alkene
+- An amine, then an amide
+= CH₃CH₂OH → CH₃CHO → CH₃COOH.
+
+# What is formed when a secondary alcohol is oxidized?
++ A ketone
+- An aldehyde
+- A carboxylic acid
+- An ester
+- An alkene
+= Isopropanol → acetone.
+
+# What is formed when thiols are oxidized?
++ Disulfides
+- Sulfates
+- Thioethers
+- Sulfides and water
+- Sulfonic acids
+= Cysteine → cystine.
+
+# Which enzymes oxidize ethanol in the liver?
++ Alcohol dehydrogenase
++ Aldehyde dehydrogenase
+- Lactate dehydrogenase
+- Carbonic anhydrase
+= Ethanol → acetaldehyde → acetic acid.
+
+# How does disulfiram act?
++ It blocks aldehyde dehydrogenase, causing acetaldehyde to accumulate
+- It activates alcohol dehydrogenase and breaks down ethanol quickly
+- It completely stops the absorption of ethanol into the blood
+- It rapidly converts acetaldehyde to acetic acid
+- It protects the liver from ethanol
+= Used in the treatment of alcoholism.
+
+# What happens in phase I of biotransformation?
++ Cytochrome P450 introduces a polar group into the molecule
+- Glucuronic acid or sulfate is attached, making the substance water-soluble
+- Glutathione is attached
+- The substance is excreted in bile
+- The substance does not change at all
+= Hydroxylation, dealkylation.
+
+# Which substances are attached in phase II of biotransformation?
++ Glucuronic acid
++ Sulfate
++ Glutathione
+- Cytochrome P450
+- Oxygen
+- Hydrogen
+= Conjugation makes the substance water-soluble.
+
+// ===== Hydrocarbons =====
+# Match the classes of hydrocarbons with their characteristic reaction: which pairs are correct?
++ Alkanes — radical substitution
++ Alkenes — electrophilic addition
++ Arenes — electrophilic substitution
+- Alkanes — electrophilic addition
+- Arenes — radical substitution
+- Alkenes — nucleophilic substitution
+= Alkynes — addition.
+
+# What is the general formula of alkanes?
++ CₙH₂ₙ₊₂
+- CₙH₂ₙ
+- C₂ₙHₙ
+- CₙH₂ₙ₋₆
+- CₙHₙ
+= sp³ hybridization.
+
+# The steroid skeleton is built on which hydrocarbon?
++ Cyclopentanoperhydrophenanthrene
+- Benzene
+- Naphthalene
+- Cyclohexane
+- Benzo[a]pyrene
+= A cyclic hydrocarbon.
+
+# Indicate the carcinogenic arenes.
++ Benzene
++ Benzo[a]pyrene
+- Petrolatum
+- Ethylene
+= Benzene causes leukemia; benzo[a]pyrene is in tobacco smoke.
+
+# To which class do petrolatum (Vaseline) and paraffin belong?
++ Alkanes
+- Alkenes
+- Arenes
+- Alcohols
+- Ketones
+= The base of ointments.
+
+# Match the halogenated hydrocarbons with their uses: which pairs are correct?
++ Halothane — formerly for general anesthesia
++ Ethyl chloride — local cooling anesthesia
+- Ethyl chloride — the main agent for general anesthesia
+- Halothane — antiseptic
+= Chloroform is also hepatotoxic.
+
+// ===== Functional classes =====
+# Match the classes with medical examples: which pairs are correct?
++ Alcohols — 70% ethanol (antiseptic)
++ Aldehydes — formalin (tissue fixation)
++ Ketones — acetone (a ketone body)
++ Amines — dopamine, histamine
+- Aldehydes — acetone
+- Ketones — formalin
+- Amines — glycerol
+- Alcohols — histamine
+= Amides — urea, the peptide bond.
+
+# Formalin is a formaldehyde solution of what percentage?
++ 40%
+- 4%
+- 70%
+- 96%
+- 10%
+= For tissue fixation.
+
+# Indicate examples of thiols.
++ Cysteine
++ Glutathione
+- Dopamine
+- Urea
+= Antioxidant, detoxification.
+
+# To which class does acetylsalicylic acid (aspirin) belong?
++ Esters
+- Ethers
+- Amines
+- Ketones
+- Thiols
+= The −COO−R group.
+
+// ===== Crown ethers =====
+# What are crown ethers?
++ Cyclic polyethers with repeating −CH₂−CH₂−O− units
+- Cyclic proteins with repeating peptide bonds that do not bind metals
+- Vesicles with a phospholipid bilayer
+- Amines with an aromatic ring
+- Metal hydroxides
+= C. Pedersen, 1967.
+
+@ t09_kraun
+# Which cation is bound by the crown ether in the figure?
++ K⁺
+- Li⁺
+- Na⁺
+- Ca²⁺
+- Mg²⁺
+= 18-crown-6.
+
+@ t09_kraun
+# In the crown ether in the figure, how many oxygen atoms hold the cation?
++ Six
+- Four
+- Five
+- Two
+- Eight
+= In the cavity of the ring.
+
+# Match crown ethers with the cations they selectively bind: which pairs are correct?
++ 12-crown-4 — Li⁺
++ 15-crown-5 — Na⁺
++ 18-crown-6 — K⁺
+- 12-crown-4 — K⁺
+- 18-crown-6 — Li⁺
+- 15-crown-5 — K⁺
+= The ring cavity matches the size of the cation.
+
+# What is the ionophore property of crown ethers?
++ They carry a cation across a lipid membrane
+- They precipitate the cation in water
+- They selectively bind anions and remove them from the cell
+- They mechanically puncture the membrane
+- They oxidize the cation
+= The complex is hydrophobic on the outside.
+
+# Indicate the natural ionophores.
++ Valinomycin
++ Monensin
+- Benzalkonium chloride
+- Cyclophosphamide
+= They disrupt the ion balance of the bacterial membrane.
+
+# Why are crown ethers not widely used as clinical drugs?
++ They are toxic themselves
+- They do not dissolve in water at all
+- They do not bind any cation
+- They are very cheap
+- They exist only as gases
+= Promising applications are being explored.
+
+// ===== Skill =====
+# Which rule is used to number the chain in IUPAC nomenclature?
++ Numbering starts from the end that gives the senior group the lowest number
+- The chain is always numbered from the left end, regardless of which groups are present
+- The smallest substituent gets number 1
+- Numbering follows alphabetical order
+- The chain is numbered only from the middle
+= The carboxyl and aldehyde carbon is always number 1.

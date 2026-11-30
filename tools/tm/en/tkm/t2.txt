@@ -1,0 +1,827 @@
+// TKM topic 2: Solutions. Colligative properties of solutions. Fundamentals of titrimetric analysis
+
+// ===== Solutions and solubility =====
+# What kind of system is a solution?
++ A homogeneous system of variable composition
+- A heterogeneous system of constant composition
+- Only a pure one-component substance
+- A mixture with a clearly visible phase boundary
+- Only a mixture of solids
+= It consists of two or more components.
+
+# How is solubility defined?
++ The maximum mass of a substance that can dissolve in 100 g of solvent at a given temperature
+- The number of moles of solute in 1 L of solution
+- The number of osmotically active particles in 1 kg of solvent
+- The lowering of solvent vapor pressure above a solution
+- The rate of dissolution of a substance
+= A solution in this state is called saturated.
+
+# How does the solubility of gases in liquids change as temperature rises?
++ It decreases
+- It increases
+- It does not change
+- It first increases, then decreases
+- It changes only when pressure changes
+= For most solids, by contrast, it increases.
+
+# What does Henry's law state?
++ Gas solubility is directly proportional to its partial pressure
+- Gas solubility is directly proportional only to temperature, not to pressure
+- Gas solubility increases in electrolyte solutions
+- The lowering of vapor pressure equals the mole fraction
+- Osmotic pressure is proportional to concentration
+= C = k·p, at constant temperature.
+
+# According to Sechenov's law, what is the solubility of gases in electrolyte solutions?
++ It decreases compared with pure water
+- It increases compared with pure water
+- It is equal to that in pure water
+- It increases only for oxygen
+- It becomes independent of temperature
+= That is why the physical dissolution of O₂ in plasma is low.
+
+# By what mechanism does caisson disease develop?
++ Pressure falls sharply and nitrogen dissolved in the blood is released as bubbles
+- At high pressure, oxygen is released from hemoglobin
+- At depth, carbon dioxide accumulates in the blood
+- In cold water, more nitrogen dissolves in the blood, damages the lungs and narrows the bronchi
+- When pressure rises, red blood cells undergo hemolysis
+= Gas embolism; treatment — hyperbaric chamber.
+
+// ===== Water and body fluids =====
+# Which properties of water make it a good biological solvent and thermoregulator?
++ Strong polarity of the molecule
++ Formation of hydrogen bonds
++ High heat capacity
+- Linear shape of the molecule
+- Very low dielectric constant
+- Low heat of vaporization
+= The molecule is bent (≈ 104.5°), ε ≈ 80.
+
+# What proportion of body mass is intracellular fluid?
++ ≈ 40%
+- ≈ 20%
+- ≈ 5%
+- ≈ 60%
+- ≈ 15%
+= Extracellular fluid ≈ 20%.
+
+# What compartments make up the extracellular fluid?
++ Interstitial fluid (≈ 15%)
++ Blood plasma (≈ 5%)
+- Cell cytoplasm
+- Mitochondrial matrix
+= In total ≈ 20% of body mass.
+
+# Which mechanism maintains the difference in ion composition between blood plasma and the cell interior?
++ Na⁺/K⁺-ATPase
+- Carbonic anhydrase
+- H⁺/K⁺-ATPase
+- Aquaporin channels
+- Oncotic pressure of albumin
+= Sodium outside, potassium inside.
+
+# Which ions are more abundant inside the cell than in blood plasma?
++ K⁺
++ Mg²⁺
++ Organic phosphates
+- Na⁺
+- Cl⁻
+- Ionized Ca²⁺
+= K⁺ 140–150, Mg²⁺ ≈ 15 mmol/L.
+
+# Which ions are more abundant in blood plasma than inside the cell?
++ Na⁺
++ Cl⁻
++ HCO₃⁻
++ Ionized Ca²⁺
+- K⁺
+- Mg²⁺
+- Organic phosphates
+- Protein anions
+= Na⁺ 140, Cl⁻ 103, HCO₃⁻ 24 mmol/L.
+
+# By which routes does water enter the body?
++ Drinking fluids
++ Water in food
++ Metabolic water
+- Evaporation through the skin
+- Feces
+- Exhalation
+= ≈ 1.5 + 0.7 + 0.3 L.
+
+# By which routes does water leave the body?
++ Urine
++ Evaporation through the skin and breathing
++ Feces
+- Metabolic water
+- Water in food
+- Drunk fluid
+= Most leaves in urine (≈ 1.5 L).
+
+# The type of dehydration is determined by which parameter?
++ Plasma sodium
+- Plasma potassium
+- Blood glucose
+- Urine pH
+- Hemoglobin level
+= Isotonic, hypertonic and hypotonic types.
+
+# Indicate the signs characteristic of hypertonic dehydration.
++ Na⁺ > 145 mmol/L
++ Cells become dehydrated
+- Na⁺ < 135 mmol/L
+- Cells swell
+= More water than salt is lost: fever, not drinking water.
+
+// ===== Concentration =====
+# How is mass fraction expressed?
++ The ratio of the mass of solute to the mass of solution
+- The ratio of moles of solute to the volume of solution
+- The ratio of moles of solute to the mass of solvent
+- The ratio of the mass of a substance to the volume of solution (mL)
+- The ratio of moles of one component to the total moles
+= For example, 0.9% NaCl.
+
+# Which concentration is used in cryometry?
++ Molal (mol/kg)
+- Molar (mol/L)
+- Titer (g/mL)
+- Mass fraction (%)
+- Normal (mol-eq/L)
+= It does not depend on temperature; it is relative to the mass of solvent.
+
+# What does titer mean?
++ The mass of substance in 1 mL of solution (g/mL)
+- The moles of substance in 1 L of solution
+- The moles of substance in 1 kg of solvent
+- The number of grams of solute in 100 g of solution
+- The mole fraction
+= T(HCl) = 0.003646 g/mL.
+
+# What is the equivalence number z for sulfuric acid (H₂SO₄)?
++ 2
+- 1
+- 3
+- 4
+- 6
+= The number of exchangeable H⁺ ions.
+
+# What is the equivalence number for Al₂(SO₄)₃?
++ 6
+- 2
+- 3
+- 12
+- 1
+= Metal valence (3) × number of atoms (2).
+
+# How is the molar mass of the equivalent found?
++ By dividing the molar mass by the equivalence number
+- By multiplying the molar mass by the equivalence number
+- By subtracting the equivalence number from the molar mass
+- By dividing mass by volume
+- By dividing the molar concentration by the titer
+= M(eq) = M / z.
+
+# How is normal concentration related to molar concentration?
++ Molar concentration is multiplied by the equivalence number
+- Molar concentration is divided by the equivalence number
+- The equivalence number is added to the molar concentration
+- They are always equal
+- Molar concentration is squared
+= 0.1 M H₂SO₄ = 0.2 N.
+
+# What is the molar concentration of 36.5% HCl (ρ = 1.18 g/mL)?
++ 11.8 mol/L
+- 1.18 mol/L
+- 36.5 mol/L
+- 3.65 mol/L
+- 118 mol/L
+= C = ω·ρ·10 / M = 36.5·1.18·10 / 36.5.
+
+# How many mL of 40% glucose concentrate are needed to prepare 200 mL of a 5% solution?
++ 25 mL
+- 40 mL
+- 50 mL
+- 20 mL
+- 160 mL
+= V₁ = 5·200 / 40; then water is added up to 200 mL.
+
+# Which formula expresses the dilution rule?
++ The product of concentration and volume stays constant
+- The product of the concentrations equals the product of the volumes
+- The ratio of concentration to volume stays constant
+- The sum of concentration and volume stays constant
+- The volume stays constant, only the concentration falls
+= The amount of solute does not change.
+
+# What is the osmolarity of 0.9% NaCl solution?
++ 308 mOsm/L
+- 154 mOsm/L
+- 278 mOsm/L
+- 1000 mOsm/L
+- 2220 mOsm/L
+= 154 mmol/L each of Na⁺ and Cl⁻.
+
+# What is the osmolarity of 5% glucose solution?
++ 278 mOsm/L
+- 308 mOsm/L
+- 2220 mOsm/L
+- 154 mOsm/L
+- 1000 mOsm/L
+= Glucose does not dissociate.
+
+# Indicate the ions contained in Ringer's lactate.
++ Na⁺
++ K⁺
++ Ca²⁺
++ Lactate
+- Glucose
+- HCO₃⁻ (0.5 mmol/mL)
+- Mg²⁺
+- Phosphate
+= Osmolarity ≈ 273 mOsm/L.
+
+# Which rules are followed when giving concentrated KCl solution?
++ It must always be diluted
++ It is given slowly, at no more than 10–20 mmol K⁺ per hour
+- It is given rapidly as an intravenous bolus
+- It is given only intramuscularly, undiluted
+= A bolus causes cardiac arrest.
+
+// ===== Colligative properties =====
+# What do colligative properties depend on?
++ Only on the number of particles
+- Only on the nature of the particles
+- Only on the color of the solvent
+- On the molar mass of the solute
+- On the sign of the particles' charge
+= They do not depend on the chemical nature of the substance.
+
+# Indicate the colligative properties.
++ Lowering of solvent vapor pressure
++ Freezing point depression
++ Boiling point elevation
++ Osmotic pressure
+- Color of the solution
+- Direction of electrical conductivity
+- Optical activity
+- Odor of the solution
+= All depend on the number of particles.
+
+# What does Raoult's first law state?
++ The relative lowering of vapor pressure equals the mole fraction of the solute
+- Freezing point depression is proportional to the molal concentration of the solution
+- Osmotic pressure is proportional to molar concentration
+- Gas solubility is proportional to partial pressure
+- Optical density is proportional to concentration
+= (p₀ − p) / p₀ = χ.
+
+# Raoult's second law underlies which methods?
++ Cryometry
++ Ebulliometry
+- Conductometry
+- Photometry
+= ΔT = K·Cₘ and ΔT = E·Cₘ.
+
+# What is the cryoscopic constant of water?
++ 1.86 K·kg/mol
+- 0.52 K·kg/mol
+- 8.314 K·kg/mol
+- 22.4 K·kg/mol
+- 0.56 K·kg/mol
+= The ebullioscopic constant is 0.52.
+
+# What is the formula of the isotonic coefficient?
++ i = 1 + α(ν − 1)
+- i = α(ν + 1)
+- i = 1 − αν
+- i = ν / α
+- i = α + ν
+= α — degree of dissociation, ν — number of ions.
+
+# What is the approximate isotonic coefficient of NaCl and CaCl₂?
++ NaCl ≈ 2, CaCl₂ ≈ 3
+- NaCl ≈ 1, CaCl₂ ≈ 2
+- NaCl ≈ 3, CaCl₂ ≈ 2
+- 1 for each
+- NaCl ≈ 2, CaCl₂ ≈ 4
+= According to the number of ions formed.
+
+# At what temperature does blood plasma freeze?
++ −0.56 °C
+- −1.86 °C
+- 0 °C
+- −0.052 °C
+- −5.6 °C
+= Osmolality ≈ 0.56 / 1.86 ≈ 0.3 mol/kg.
+
+// ===== Osmosis =====
+# What is osmosis?
++ Passage of solvent through a semipermeable membrane from a dilute to a concentrated solution
+- Passage of solute through a semipermeable membrane from a concentrated to a dilute solution
+- Passage of particles against a concentration gradient using ATP
+- Evaporation of a solvent when heated
+- Dissolution of a gas in a liquid
+= One-way diffusion.
+
+# What is the formula of van 't Hoff's law?
++ π = i·C·R·T
+- π = C·R / T
+- π = i·m·T
+- π = K·Cₘ
+- π = R·T / C
+= C — mol/L, T — kelvin.
+
+# What is the osmotic pressure of blood plasma at 37 °C?
++ 740–780 kPa
+- 3.5–4 kPa
+- 101.3 kPa
+- 7.4–7.8 kPa
+- 7400–7800 kPa
+= 7.3–7.7 atm.
+
+# What is oncotic pressure?
++ The part of osmotic pressure created by plasma proteins
+- The pressure created by sodium in plasma
+- The hydrostatic pressure of blood on the capillary wall produced by heart contraction
+- The total pressure of tissue fluid
+- The pressure inside red blood cells
+= ≈ 3.5–4 kPa; it keeps water in the vessels.
+
+# Indicate the isotonic solutions.
++ 0.9% NaCl
++ 5% glucose
++ Ringer's solution
+- 10% NaCl
+- 0.3% NaCl
+- 40% glucose
+= Red blood cells do not change.
+
+# What happens to red blood cells in a hypotonic solution?
++ Water enters, they swell and burst
+- Water leaves, they shrink
+- They do not change
+- Only their color changes
+- They stick together and settle
+= Hemolysis.
+
+# What phenomenon is seen in red blood cells in a hypertonic solution?
++ Plasmolysis
+- Hemolysis
+- Agglutination
+- Phagocytosis
+- Mitosis
+= Crenation — the cell shrinks.
+
+# Indicate the hypertonic solutions.
++ 10% NaCl
++ 40% glucose
++ 25% MgSO₄
+- Distilled water
+- 0.9% NaCl
+- 0.3% NaCl
+= Osmotic pressure higher than plasma.
+
+# Indicate the medical uses of hypertonic solutions.
++ Cleaning a purulent wound
++ Laxative effect
++ Reducing cerebral edema
+- Thinning the blood by causing hemolysis
+- As the main infusion fluid in dehydration
+- Swelling red blood cells
+= 10% NaCl, 25% MgSO₄, mannitol.
+
+# What is the difference between osmolarity and osmolality?
++ One refers to 1 L of solution, the other to 1 kg of solvent
+- One counts ions, the other only proteins
+- One depends on temperature, the other on pressure
+- One is expressed in kPa, the other in °C
+- There is no difference at all
+= In dilute fluids they are almost equal.
+
+# What is the normal plasma osmolality?
++ 285–295 mOsm/kg
+- 135–145 mOsm/kg
+- 740–780 mOsm/kg
+- 28–30 mOsm/kg
+- 1000–1200 mOsm/kg
+= Osm = 2·[Na⁺] + [glucose] + [urea].
+
+# Which items are included in the formula for estimating plasma osmolality?
++ 2·[Na⁺]
++ Glucose concentration
++ Urea
+- 2·[K⁺]
+- Albumin
+- Hemoglobin
+= All in mmol/L.
+
+# What is tonicity?
++ The effective osmolality created by particles that do not cross the membrane
+- The total number of all osmotically active particles in a solution (permeant and non-permeant)
+- The pressure created only by proteins
+- The freezing point of a solution
+- The force of muscle contraction
+= It determines cell volume.
+
+# Which substances do not contribute to tonicity?
++ Urea
++ Ethanol
+- Sodium chloride
+- Mannitol
+= They cross the membrane freely and equalize quickly.
+
+# How does 5% glucose act in the body?
++ Practically like free water, because glucose enters cells and is used
+- Like a hypertonic solution, it shrinks cells
+- Like an isotonic solution, it always stays in the vessels and holds blood volume for a long time
+- It sharply raises oncotic pressure
+- It accumulates in plasma and raises osmolality
+= Isotonic in the test tube.
+
+# According to Starling forces, what happens at the venous end of a capillary?
++ Oncotic pressure prevails and water returns to the blood
+- Hydrostatic pressure prevails and water leaves for the tissue
+- Water movement stops
+- Proteins leave for the tissue
+- Red blood cells undergo hemolysis
+= At the arterial end, water leaves for the tissue.
+
+# Below what albumin level does edema develop?
++ Below 20–25 g/L
+- Below 50 g/L
+- Below 40 g/L
+- Below 5 g/L
+- Below 80 g/L
+= Oncotic pressure falls.
+
+# Which substances are removed from the blood in hemodialysis?
++ Urea
++ Creatinine
++ Excess potassium ions
+- Proteins
+- Blood cells
+- Albumin
+= Along the concentration gradient.
+
+# How is excess water removed in hemodialysis?
++ By ultrafiltration
+- By osmosis running in the reverse direction
+- By electrophoresis
+- Only in the urine
+- By evaporation
+= Pressure is applied to the membrane.
+
+// ===== Titrimetric analysis =====
+# What is titrimetric analysis based on?
++ Measuring the volume of a reagent of known concentration consumed in the reaction
+- Weighing the mass of a precipitate on a balance
+- Measuring the color intensity of a colored compound solution with a photometer
+- Measuring the freezing point of a solution
+- Observing the flame color
+= It is also called volumetric analysis.
+
+# What is the equivalence point?
++ The moment the reagent has reacted with the analyte in an equivalent amount
+- Any moment when the indicator first changes color but the reaction is not yet complete
+- The moment the solution in the burette runs out
+- The moment the solution begins to boil
+- The moment the reagent begins to be added
+= What is observed in practice is the end point of titration.
+
+# Titrimetric calculation is based on which law?
++ Law of equivalents
+- van 't Hoff's law
+- Henry's law
+- Raoult's law
+- Hess's law
+= Cₙ₁·V₁ = Cₙ₂·V₂.
+
+@ t02_byuretka
+# In the figure, from which vessel is the working solution being added?
++ From a burette
+- From a Mohr pipette
+- From a volumetric flask
+- From a conical flask
+- From a graduated cylinder
+= The burette is clamped to a stand.
+
+@ t02_byuretka
+# Match the vessels in the figure with their function: which pairs are correct?
++ Burette — adding titrant dropwise
++ Conical flask — the solution being titrated
+- Burette — heating and evaporating the solution over a burner
+- Conical flask — storing the titrant
+= The flask is swirled constantly.
+
+# How is the volume read from a burette?
++ At the bottom of the meniscus, with the eye at meniscus level
+- At the top of the meniscus, looking from above
+- At the level of the burette stopcock
+- At the level of the solution in the flask
+- Roughly by eye, without the meniscus
+= To an accuracy of 0.05 mL.
+
+# Indicate the requirements for primary standard substances.
++ Pure
++ Stable
++ Composition exactly matching the formula
+- Absorbs CO₂ from the air
+- Hygroscopic, attracting moisture
+- Volatile
+= The concentration of the working solution is found from an exact weighed portion.
+
+# Which substance is used to standardize a working solution of HCl?
++ Borax (Na₂B₄O₇·10H₂O)
+- Oxalic acid
+- Sodium chloride
+- Potassium permanganate
+- Trilon B
+= For NaOH, oxalic acid.
+
+# Match the titrimetric methods with their working solutions: which pairs are correct?
++ Neutralization — HCl, NaOH
++ Complexometry — Trilon B
++ Argentometry — AgNO₃
+- Permanganatometry — Trilon B
+- Argentometry — NaOH
+- Neutralization — AgNO₃
+= In oxidimetry, KMnO₄, I₂, Na₂S₂O₃.
+
+# Which methods belong to oxidimetry?
++ Permanganatometry
++ Iodometry
+- Argentometry
+- Alkalimetry
+= Based on oxidation–reduction reactions.
+
+// ===== The neutralization method =====
+# What is alkalimetry?
++ Determination of acids with a working solution of alkali
+- Determination of bases with a working solution of acid
+- Determination of metal ions with Trilon B
+- Determination of chlorides with silver nitrate
+- Determination of reducing agents with permanganate
+= Working solution — NaOH, KOH.
+
+# What is the titration jump?
++ A sharp change in pH near the equivalence point
+- Decolorization of the indicator
+- A sharp increase in titrant consumption near the equivalence point
+- Formation of a precipitate
+- Overheating of the solution
+= It is seen on the titration curve.
+
+@ t02_egri
+# According to the figure, in what range is the jump when 0.1 M HCl is titrated with 0.1 M NaOH?
++ From pH 4.3 to 9.7
+- From pH 1 to 4
+- From pH 8.2 to 10
+- From pH 10 to 12.5
+- From pH 3.1 to 4.4
+= At the equivalence point pH = 7.
+
+@ t02_egri
+# According to the figure, what volume of NaOH corresponds to the equivalence point?
++ 20 mL
+- 10 mL
+- 40 mL
+- 15 mL
+- 30 mL
+= 20 mL of 0.1 M HCl was titrated.
+
+@ t02_egri
+# According to the figure, which indicators are suitable for this titration?
++ Phenolphthalein
++ Methyl red
+- Estimation with litmus paper without a sensor
+- By color without any indicator
+= For strong acid + strong base, methyl orange is also suitable.
+
+# Which indicator is chosen when a weak acid is titrated with a strong base?
++ Phenolphthalein
+- Methyl orange
+- Dimethylaminoazobenzene
+- Methyl red
+- No indicator can be chosen
+= Equivalence point pH ≈ 8.7.
+
+# Which indicators are chosen when a weak base is titrated with a strong acid?
++ Methyl orange
++ Methyl red
+- Phenolphthalein
+- Litmus
+= Equivalence point pH ≈ 5.3.
+
+# Why is it difficult to titrate a weak acid with a weak base?
++ There is almost no titration jump
+- The equivalence point is at pH 1
+- Indicators dissolve in such a solution
+- The reaction does not occur at all
+- A precipitate forms
+= It cannot be titrated accurately.
+
+// ===== Titration techniques =====
+# When is back (residual) titration used?
++ When the reaction is slow
++ When the substance is volatile
+- When the reaction is fast and complete
+- When the working solution is very cheap
+= For example, NH₃, CaCO₃.
+
+# Which is an example of replacement (substitution) titration?
++ Titration of the I₂ released in iodometry
+- Direct titration of HCl with NaOH
+- Adding excess acid to NH₃ and titrating the remainder
+- Titration of NaCl with AgNO₃
+- Titration of Ca²⁺ with Trilon B
+= A substance formed in an equivalent amount is titrated.
+
+# Why can a NaOH working solution not be prepared from an exact weighed portion?
++ It absorbs CO₂ from the air
+- It does not dissolve in water
+- Because it is colored
+- Because it is a very weak base
+- Because it is volatile
+= Its concentration is determined against oxalic acid.
+
+# What is done to reduce random error?
++ Titrate at least 3 times and take the mean
+- The glassware is calibrated
+- The result is disregarded
+- Only one titration is performed
+- The indicator is changed
+= It causes scatter in repeated measurements.
+
+# Indicate the causes of systematic error.
++ Incorrectly calibrated glassware
++ Wrongly chosen indicator
+- Spilling the solution
+- Writing down the volume incorrectly
+= It always shifts the result in one direction.
+
+// ===== Indicators =====
+# What are acid–base indicators?
++ Weak organic acids or bases that change color depending on pH
+- Strong inorganic acids
+- Colorless neutral salts
+- Dyes independent of pH
+- Substances independent of pH that form colored complexes with metals
+= HInd ⇄ H⁺ + Ind⁻.
+
+# Over approximately what pH range does an indicator change color?
++ pK(Ind) ± 1
+- pK(Ind) ± 5
+- Only at pH = 7
+- pK(Ind) ± 0.01
+- Evenly over pH 0–14
+= The pH at which the color changes completely is the titration index.
+
+# Match the indicators with their color change ranges: which pairs are correct?
++ Methyl orange — 3.1–4.4
++ Phenolphthalein — 8.2–10.0
++ Litmus — 5.0–8.0
+- Methyl orange — 8.2–10.0
+- Phenolphthalein — 3.1–4.4
+- Methyl red — 8.2–10.0
+= Methyl red — 4.4–6.2.
+
+# What color is phenolphthalein in an alkaline medium?
++ Crimson (raspberry)
+- Colorless
+- Yellow
+- Blue
+- Red-orange
+= Colorless in an acidic medium.
+
+# What is a universal indicator?
++ A mixture of indicators that changes color step by step over pH 1–14
+- A single indicator that detects only strong acids and changes color at pH 1–3
+- A colorless neutral solution
+- A complex compound that detects metals
+- A substance that gives a color only at pH 7
+= Indicator paper is used to determine urine pH.
+
+// ===== Gastric juice acidity =====
+# By which method is gastric juice acidity determined?
++ Titration with NaOH in the presence of two indicators (Michaelis method)
+- Titration with HCl in the presence of one indicator
+- Precipitation with AgNO₃
+- Complexometric titration with Trilon B
+- Oxidimetric titration with potassium permanganate until the solution decolorizes
+= First free HCl, then total acidity.
+
+# Which indicator is used to titrate free HCl?
++ Dimethylaminoazobenzene
+- Phenolphthalein
+- Litmus
+- Methyl red
+- Universal indicator
+= The red color turns orange.
+
+# What is included in total acidity?
++ Free HCl
++ Protein-bound HCl
++ Acid phosphates and organic acids
+- Hydrogen carbonates
+- Ammonia
+- Sodium chloride
+= Determined with phenolphthalein.
+
+# How is bound acidity calculated?
++ Free HCl is subtracted from total acidity
+- Total acidity is added to free HCl
+- Total acidity is divided by two
+- Free HCl is multiplied by 20
+- It is titrated separately with phenolphthalein only
+= Normal value 10–20 t.u.
+
+# When 5 mL of gastric juice is taken, how is acidity calculated?
++ The volume of NaOH consumed is multiplied by 20
+- The volume of NaOH consumed is multiplied by 5
+- The volume of NaOH consumed is divided by 20
+- The volume of NaOH consumed is multiplied by 100
+- The volume consumed is recorded unchanged
+= It is recalculated per 100 mL.
+
+# Match the normal values of gastric juice acidity: which pairs are correct?
++ Total acidity — 40–60 t.u.
++ Free HCl — 20–40 t.u.
++ Bound HCl — 10–20 t.u.
+- Total acidity — 10–20 t.u.
+- Free HCl — 60–80 t.u.
+- Bound HCl — 40–60 t.u.
+= A titration unit is numerically equal to mmol/L.
+
+# In which diseases does achlorhydria occur?
++ Autoimmune atrophic gastritis
++ Vitamin B₁₂ deficiency anemia
+- Zollinger–Ellison syndrome
+- Duodenal ulcer
+= No free HCl.
+
+# In which diseases is a hyperacid state seen?
++ Duodenal ulcer
++ Zollinger–Ellison syndrome
+- Gastric cancer
+- Autoimmune atrophic gastritis
+= Total acidity > 60 t.u.
+
+# What is the fasting pH in the body of the stomach?
++ 1.5–2.0
+- 7.35–7.45
+- 4.0–5.0
+- 6.5–8.5
+- 8.2–10.0
+= Measured by intragastric pH-metry.
+
+# In which cells of the stomach is HCl produced?
++ In parietal (oxyntic) cells
+- In chief cells
+- In accessory (mucous) cells
+- In G cells
+- In enterochromaffin cells
+= In the fundic glands of the stomach.
+
+# Which factors take part in HCl formation in the parietal cell?
++ Carbonic anhydrase
++ H⁺/K⁺-ATPase
++ Cl⁻ channels
+- Na⁺/K⁺-ATPase releasing H⁺ into the lumen
+- Pepsinogen
+- Direct diffusion without gastrin receptors
+= HCO₃⁻ passes into the blood.
+
+# What is the cause of the "alkaline tide" after a meal?
++ HCO₃⁻ passes from parietal cells into the blood
+- HCl is completely neutralized in the stomach
+- Alkalis in food are absorbed into the blood
+- The kidneys retain H⁺
+- The lungs retain CO₂
+= Blood and urine become slightly alkaline.
+
+# How do proton pump inhibitors act?
++ They irreversibly block H⁺/K⁺-ATPase
+- They bind ready-made acid by a neutralization reaction
+- They activate carbonic anhydrase
+- They break down pepsin
+- They block Na⁺/K⁺-ATPase
+= Omeprazole and others.
+
+# Indicate the antacids.
++ Aluminum hydroxide
++ Magnesium hydroxide
+- Omeprazole
+- HCl
+= They bind acid by a neutralization reaction.
+
+// ===== Skills =====
+# How is a burette prepared before titration?
++ It is rinsed with distilled water, then twice with the working solution
+- It is rinsed only with alcohol
+- It is heated in a drying oven
+- It is rinsed with the analyte solution, then heated in a drying oven
+- It is not rinsed
+= The air bubble at the tip is removed.

@@ -1,0 +1,761 @@
+// FZL topic 3: Physiology of nerve fibers and synapses
+
+// ===== Neuron and nerve fiber =====
+# Which processes of a neuron receive information?
++ Dendrites
+- The axon, because it is the longest and unbranched process
+- The axon hillock, because it is the trigger zone
+- The nodes of Ranvier, because channels are densely packed there
+- Schwann cells, because they wrap around the axon
+= The axon transmits information.
+
+# In which part of the neuron is the action potential generated?
++ The axon hillock
+- In the terminal parts of the dendrites, because they receive information
+- In the central part of the neuron body (soma), around the nucleus
+- In the presynaptic terminal, where the neurotransmitter is released
+- Under the myelin sheath, between Schwann cells
+= The initial segment has the lowest threshold (the trigger zone).
+
+# Why is the axon hillock called the trigger zone?
++ It has the lowest threshold
+- It is thickly wrapped in a myelin sheath
+- Vesicles storing the neurotransmitter are concentrated in it
+- It does not receive information directly from the dendrites
+- It has no Na⁺ channels at all
+= This is exactly where the action potential begins.
+
+# Indicate the cells that form the myelin sheath in the periphery and in the CNS.
++ In the periphery — Schwann cells
++ In the CNS — oligodendrocytes
+- In the periphery — astrocytes
+- In the CNS — Schwann cells
+= Myelin is a lipid-rich multilayered sheath.
+
+# What are the nodes of Ranvier?
++ Gaps in the myelin sheath
+- Sites where the axon and dendrite meet
+- Regions around the nucleus in the neuron body
+- Sites where synaptic vesicles accumulate
+- Regions where the nuclei of Schwann cells are located
+= The myelin is interrupted every 1–2 mm.
+
+# Which channels are very densely packed at the nodes of Ranvier?
++ Voltage-gated Na⁺ channels
+- Ligand-gated N-cholinergic receptors
+- Mechanosensitive channels and Ca²⁺-ATPase pumps
+- Connexon (gap junction) channels
+- Only K⁺ "leak" channels
+= That is why APs are generated only at the nodes.
+
+@ p38_10
+# Which structures of a myelinated fiber are shown in the figure?
++ Myelin sheath (Schwann cell)
++ Nodes of Ranvier
++ Axon
+- Synaptic vesicles
+- Postsynaptic membrane
+- Synaptic cleft
+= The distance between nodes is ≈ 1 mm.
+
+@ p38_10
+# Approximately what distance between the nodes of Ranvier is shown in the figure?
++ ≈ 1 mm
+- ≈ 1 µm
+- ≈ 10 cm
+- ≈ 1 nm
+- ≈ 50 mm
+= In the text: the myelin is interrupted every 1–2 mm.
+
+// ===== Erlanger–Gasser classification =====
+# Indicate the correct pairs of a fiber type and its conduction velocity.
++ Aα — 70–120 m/s
++ Aδ — 12–30 m/s
++ C — 0.5–2 m/s
+- Aα — 0.5–2 m/s
+- C — 70–120 m/s
+- B — 70–120 m/s
+= B fibers — 3–15 m/s.
+
+# Which nerve fibers conduct the fastest?
++ Aα
+- C, because being unmyelinated they have low resistance
+- B, because they belong to the autonomic system
+- Aδ, because they carry the pain signal quickly
+- Aγ, because they go to the muscle spindles
+= Up to 120 m/s.
+
+# Indicate the features of C fibers.
++ Unmyelinated
++ Diameter 0.4–1.2 µm
++ They conduct slow pain
+- Velocity 70–120 m/s
+- Motor fibers of skeletal muscles
+- They have a thick myelin sheath
+= Postganglionic sympathetic fibers are also type C.
+
+# To which type do the preganglionic fibers of the autonomic nervous system belong?
++ B
+- Aα, because they are the thickest and fastest
+- Aβ, because they begin at skin receptors
+- C, because all autonomic fibers are unmyelinated
+- Aγ, because they go to the muscle spindles
+= B fibers are thinly myelinated, 3–15 m/s.
+
+# To which type do afferent fibers from skin mechanoreceptors (touch, pressure) belong?
++ Aβ
+- Aα
+- Aγ
+- B
+- C
+= Diameter 5–12 µm, velocity 30–70 m/s.
+
+# To which type do motor fibers going to the muscle spindles belong?
++ Aγ
+- Aα
+- Aβ
+- Aδ
+- B
+= Velocity 15–30 m/s.
+
+# Through which fibers are fast (sharp) pain and slow (aching) pain conducted?
++ Fast pain — Aδ, slow pain — C
+- Fast pain — C, slow pain — Aδ
+- Fast pain — Aα, slow pain — B
+- Fast pain — B, slow pain — Aγ
+- Both are conducted only through C fibers
+= Aδ — myelinated, 12–30 m/s; C — unmyelinated, 0.5–2 m/s.
+
+# What factors does conduction velocity depend on?
++ Fiber diameter
++ Myelin thickness
+- Type of neurotransmitter
+- Size of the neuron body
+= The thicker the fiber and its myelin, the higher the velocity.
+
+# Skill: the distance between two points is 50 mm, the time between the APs is 0.5 ms. What is the fiber type?
++ Aα
+- C, because the velocity is in the range 0.5–2 m/s
+- B, because the velocity is in the range 3–15 m/s
+- Aδ, because the velocity is in the range 12–30 m/s
+- Aγ, because the velocity is in the range 15–30 m/s
+= v = 50 mm / 0.5 ms = 100 m/s — Aα (70–120 m/s).
+
+# How is conduction velocity in a nerve fiber calculated?
++ Distance divided by time (mm/ms = m/s)
+- Time / distance (ms/mm)
+- Distance × time (mm × ms)
+- Amplitude / time (mV/ms)
+- Diameter × distance (µm × mm)
+= The result is compared with the Erlanger–Gasser table.
+
+// ===== Mechanism of conduction =====
+# By what mechanism does excitation spread in a nerve fiber?
++ Through local (circular) currents
+- Through diffusion of the neurotransmitter along the fiber
+- Through sequential work of the Na⁺/K⁺ pump along the fiber
+- Through electrical conduction by the lipids of the myelin sheath
+- Through transport of hormones inside the axon
+= Currents between the excited and neighboring regions depolarize the neighboring region to the CLD.
+
+# How is the inner surface of the excited region charged relative to the neighboring unexcited region?
++ Positively
+- Negatively
+- Neutral
+- Charged the same
+- It alternates
+= This difference generates the local currents.
+
+# How is excitation conducted in an unmyelinated fiber?
++ Continuously
+- Saltatorily, jumping from node to node
+- Only electrotonically, with decrement
+- Through synapses, by means of a neurotransmitter
+- Only in one direction, from the receptor to the center
+= Each neighboring segment is excited in turn; the velocity is low.
+
+# Indicate the features of saltatory conduction.
++ APs are generated only at the nodes of Ranvier
++ The velocity increases up to 50 times
++ Energy is saved
+- Excitation is generated in every segment of the membrane
+- It is characteristic of unmyelinated fibers
+- The Na⁺/K⁺ pump works along the whole membrane
+= Myelin acts as an electrical insulator.
+
+# In saltatory conduction, how many nodes can excitation jump over?
++ Up to 2–3
+- Only one, it never jumps over
+- Up to 50–100
+- It does not jump over nodes; it is generated in the internodes
+- It passes directly only to the last node
+= The safety margin is high.
+
+# Why is energy saved in saltatory conduction?
++ Ion currents and the Na⁺/K⁺ pump work only at the nodes
+- Myelin synthesizes ATP and delivers it to the fiber
+- There are no K⁺ channels at the nodes at all
+- The amplitude of the action potential decreases
+- Neurotransmitter consumption decreases
+= Ion currents are observed only at the nodes.
+
+@ p39_11
+# Which types of conduction of excitation are shown in parts I and II of the figure?
++ I — continuous, II — saltatory
+- I — saltatory, II — continuous
+- I — chemical synapse, II — electrical synapse
+- I — electrotonic, II — decremental
+- Both are continuous conduction
+= II — a myelinated fiber, currents from node to node.
+
+@ p39_11
+# Where are the local currents directed in part II of the figure?
++ To the neighboring nodes of Ranvier
+- To the inner layers of the myelin sheath
+- To every neighboring segment of the membrane
+- Back to the axon hillock
+- To the nucleus of the Schwann cell
+= The part covered with myelin is insulated.
+
+# Indicate the demyelinating diseases.
++ Multiple sclerosis
++ Guillain–Barré syndrome
+- Myasthenia gravis
+- Botulism
+= Saltatory conduction is impaired.
+
+# What changes are observed in demyelination?
++ Impulses slow down or stop
++ Paralysis and sensory disturbances
++ Velocity decreases on ENMG
+- Saltatory conduction becomes faster
+- Synaptic delay shortens
+- Autoantibodies to N-cholinergic receptors are formed
+= Impaired vision is also possible.
+
+// ===== Laws of conduction =====
+# Indicate the laws of conduction of excitation in a nerve.
++ Anatomical and physiological integrity
++ Bilateral conduction
++ Isolated conduction
++ Relative indefatigability
+- Synaptic delay
+- One-way conduction
+- Sensitivity to the neurotransmitter
+- Rapid fatigue
+= Conduction without decrement is also among these laws.
+
+# Local anesthesia is based on which law of conduction in a nerve?
++ Physiological integrity
+- Bilateral conduction, because the impulse goes in both directions
+- Isolated conduction, because each fiber works independently
+- Relative indefatigability, because the nerve works for a long time
+- Conduction without decrement, because the amplitude does not decrease
+= Cooling, procaine (novocaine) and ligation stop conduction.
+
+# If the middle of a fiber is stimulated, how does excitation spread?
++ In both directions
+- Only toward the center (from the receptor to the brain)
+- Only toward the periphery (from the center to the effector)
+- Only transversely to neighboring fibers
+- It does not spread at all
+= The law of bilateral conduction.
+
+# What ensures the one-way direction of excitation in the organism?
++ Synapses
+- The myelin sheath, because it directs the impulse in one direction
+- The nodes of Ranvier, because Na⁺ channels are dense there
+- The axon hillock, because it generates only outgoing signals
+- The nerve fiber diameter, because it changes along its course
+= The nerve fiber itself conducts in both directions.
+
+# What is the significance of isolated conduction?
++ Precise, separate innervation of each muscle and receptor
+- Spread of excitation to neighboring fibers and its amplification
+- The nerve not fatiguing even when stimulated for hours
+- The impulse amplitude not decreasing along the fiber
+- Conduction of excitation by the fiber in both directions
+= Due to the resistance of myelin and tissue fluid.
+
+# What explains the relative indefatigability of a nerve?
++ Little energy is used per impulse
+- The nerve has a very large neurotransmitter store
+- The nerve fiber has no absolute refractory period
+- Nerve fibers are constantly renewed
+- Accommodation never develops in a nerve
+= Proved by Vvedensky's experiment.
+
+# Why does the amplitude of the action potential not decrease along the fiber?
++ The AP is regenerated at every point of the fiber
+- The myelin sheath keeps amplifying the potential
+- The Na⁺/K⁺ pump collects ions along the fiber
+- It summates like a local response
+- The axon hillock keeps sending a constant current
+= The law of conduction without decrement.
+
+// ===== Parabiosis =====
+# Who introduced the concept of parabiosis?
++ N.E. Vvedensky
+- A.A. Ukhtomsky, together with the concept of assimilation of rhythm
+- C. Sherrington, together with the term synapse
+- I.M. Sechenov, together with central inhibition
+- B.F. Verigo, together with cathodal depression
+= In 1901.
+
+# What does the word "parabiosis" mean?
++ Beside life
+- Joining, union
+- The study of nature
+- Constancy of the internal environment
+- Spread of excitation
+= A peculiar state in the damaged part of a nerve.
+
+# Indicate the factors that cause parabiosis.
++ KCl
++ Procaine (novocaine) (a local anesthetic)
++ Ether
+- Ringer's solution
+- Acetylcholine
+- Glucose
+= Cold also causes parabiosis.
+
+# Which property of a nerve mainly decreases in parabiosis?
++ Lability
+- The ability to conduct in both directions
+- The ability of isolated conduction
+- Myelin thickness
+- Fiber diameter
+= Because lability decreases, impulses fall into the refractory period.
+
+# Indicate the correct sequence of the phases of parabiosis.
++ Equalizing → paradoxical → inhibitory
+- Paradoxical → equalizing → inhibitory
+- Inhibitory → paradoxical → equalizing
+- Equalizing → inhibitory → paradoxical
+- Paradoxical → inhibitory → equalizing
+= During recovery the phases pass in reverse order.
+
+# What is observed in the equalizing (provisional) phase of parabiosis?
++ The same response to strong and weak stimuli
+- A larger response to a weak stimulus than to a strong one
+- No response to any stimulus
+- The response to a strong stimulus is larger than normal
+- No response to a weak stimulus, but a response to a strong one
+= The response to a strong stimulus becomes weaker.
+
+# What is the feature of the paradoxical phase?
++ The response to a weak stimulus is larger than to a strong stimulus
+- The responses to strong and weak stimuli become equal
+- There is no response to any stimulus
+- The response to a strong stimulus is even larger than normal
+- There is a response only to a strong stimulus
+= Strong (frequent) impulses deeply inhibit the region.
+
+# What is the mechanism of the inhibitory phase?
++ Persistent depolarization and inactivation of Na⁺ channels
+- Strong hyperpolarization of the membrane and a fall in the CLD
+- Depletion of the neurotransmitter store and desensitization of receptors
+- Destruction of the myelin sheath
+- Complete closure of K⁺ channels
+= Excitation does not pass.
+
+@ p40_12
+# In part B of the figure, the bottom recording (1) shows no response at all. Which phase is this?
++ Inhibitory
+- Equalizing
+- Paradoxical
+- Provisional
+- Normal state
+= There is no response to either strong or weak stimuli.
+
+@ p40_12
+# In the parabiosis experiment in the figure, how is the parabiotic region created?
++ Cotton wool soaked in KCl or procaine (novocaine) is placed on the nerve
+- The nerve is cut completely with scissors
+- Ringer's solution is dripped onto the muscle
+- The anode of a direct current is placed on the nerve for a long time
+- The nerve is tied tightly with a thread
+= The stimulating electrodes are placed above the parabiotic region.
+
+# How did Vvedensky regard parabiosis?
++ As a localized, stationary excitation
+- As irreversible death and necrosis of the nerve
+- As a separate process completely different from inhibition
+- As depletion of the neurotransmitter store in the synapse
+- As destruction of the myelin sheath
+= Inhibition may be a special form of excitation.
+
+# What shows that parabiosis is a reversible process?
++ Function recovers when the agent is removed
+- The phases pass in one direction only
+- The nerve undergoes complete necrosis
+- The muscle does not contract even when stimulated directly
+- The nerve dies after the inhibitory phase
+= After washing, the phases pass in reverse order.
+
+# How do the phases proceed in local anesthesia when procaine (novocaine) is injected?
++ First strong pain impulses are blocked, then all impulses stop
+- First all impulses stop, then only the weak ones pass
+- Only the equalizing phase is observed and it lasts a long time
+- First sensation increases, then it remains unchanged
+- No phases are observed; conduction stops all at once
+= The paradoxical, then the inhibitory phase.
+
+// ===== Synapse structure and classification =====
+# Who introduced the term "synapse"?
++ Charles Sherrington
+- N.E. Vvedensky
+- I.P. Pavlov
+- A. Hodgkin
+- L. Galvani
+= Greek synapsis — joining.
+
+# Indicate the components of any synapse.
++ Presynaptic membrane
++ Synaptic cleft
++ Postsynaptic membrane
+- Node of Ranvier
+- Myelin sheath
+- Axon hillock
+= A synapse is a structure that transmits excitation from one cell to another.
+
+# Indicate the types of synapses by the structures they connect.
++ Axodendritic
++ Axosomatic
++ Axoaxonal
++ Dendrodendritic
+- Cholinergic
+- Adrenergic
+- Excitatory
+- Inhibitory
+= There are separate classifications by neurotransmitter and by effect.
+
+# Indicate examples of peripheral synapses.
++ Neuromuscular
++ Neuroglandular
++ Those in autonomic ganglia
+- Those in the cerebral cortex
+- Those in the gray matter of the spinal cord
+- Those in the cerebellum
+= Central synapses are located in the CNS.
+
+# Indicate the correct pairs of a neurotransmitter and the synapse type.
++ Acetylcholine — cholinergic
++ Norepinephrine (noradrenaline) — adrenergic
++ GABA — GABAergic
+- Acetylcholine — adrenergic
+- Norepinephrine (noradrenaline) — glycinergic
+- Glutamate — cholinergic
+= There are also dopaminergic, serotonergic and peptidergic synapses.
+
+# Indicate the features of electrical synapses.
++ A very narrow cleft (2–4 nm)
++ Connection through connexons
++ Conduction without delay
+- A cleft width of 20–50 nm
+- Conduction via a neurotransmitter
+- Only one-way conduction
+= Excitation passes in both directions.
+
+# Where are electrical synapses found?
++ In cardiac muscle
++ In smooth muscles
++ In some parts of the CNS
+- In the skeletal neuromuscular synapse
+- In skin receptors
+- In autonomic ganglia (mainly)
+= In humans most synapses are chemical.
+
+// ===== Chemical synapse =====
+# What is the width of the synaptic cleft in a chemical synapse?
++ 20–50 nm
+- 2–4 nm
+- 200–500 nm
+- 1–2 mm
+- 0.1–0.5 nm
+= In an electrical synapse it is 2–4 nm.
+
+# What is a quantum?
++ The amount of neurotransmitter in one vesicle
+- The total amount of neurotransmitter released by one impulse
+- The number of receptors on the postsynaptic membrane
+- The width of the synaptic cleft
+- The number of ions passed by one Ca²⁺ channel
+= One quantum of acetylcholine ≈ 5–10 thousand molecules.
+
+# How many molecules does one quantum of acetylcholine contain?
++ ≈ 5–10 thousand
+- ≈ 5–10
+- ≈ 100–300
+- ≈ 1 million
+- ≈ 50
+= 100–300 quanta are released per impulse.
+
+# What are miniature potentials?
++ Small potentials produced by vesicles released spontaneously at rest
+- The potential produced by the release of 100–300 quanta per impulse
+- The action potential generated in a muscle fiber
+- The trigger potential generated at the axon hillock
+- Persistent depolarization in the parabiotic region
+= They are small and do not cause excitation.
+
+# What are the neurotransmitter and the postsynaptic receptor of the neuromuscular synapse?
++ Acetylcholine; N-cholinergic receptor (nicotinic)
+- Norepinephrine; α-adrenergic receptor
+- Acetylcholine; M-cholinergic receptor
+- Glutamate; NMDA receptor
+- GABA; GABA-A receptor
+= The N-cholinergic receptor is a ligand-gated cation channel.
+
+# Entry of which ion is necessary for neurotransmitter release (exocytosis)?
++ Ca²⁺
+- Na⁺, because it depolarizes the terminal
+- K⁺, because it repolarizes the terminal
+- Cl⁻, because it pulls the vesicles to the membrane
+- Mg²⁺, because it increases ATP activity
+= When the AP arrives, voltage-gated Ca²⁺ channels open.
+
+# How many quanta of acetylcholine are released at the neuromuscular synapse per impulse?
++ 100–300
+- 1–2
+- 5–10 thousand
+- 10–20
+- 1 million
+= One quantum ≈ 5–10 thousand molecules.
+
+# Indicate in the correct order the stages of transmission of excitation at the neuromuscular synapse.
++ AP arrives → Ca²⁺ enters → ACh is released → binds to the receptor → EPP → muscle AP
+- Ca²⁺ enters → AP arrives → binds to the receptor → ACh is released → EPP → muscle AP
+- AP arrives → ACh is released → Ca²⁺ enters → EPP → binds to the receptor → muscle AP
+- ACh is released → AP arrives → EPP → Ca²⁺ enters → binds to the receptor → muscle AP
+- AP arrives → binds to the receptor → Ca²⁺ enters → ACh is released → muscle AP → EPP
+= "Arrives–Enters–Releases–Binds–Opens–Breaks down".
+
+# Indicate the properties of the end-plate potential (EPP).
++ Graded
++ It summates
+- It obeys the "all-or-none" principle
+- It spreads without decrement
+= It is like a local response.
+
+# How is acetylcholine inactivated in the synapse?
++ It is broken down by AChE into choline and acetic acid
+- It is taken back up intact into the presynaptic terminal
+- It is oxidized and broken down by the enzyme MAO
+- It is carried away to the liver by the bloodstream
+- It remains bound to the postsynaptic membrane for a long time
+= Within 1–2 ms; the choline is used for the synthesis of new ACh.
+
+# What happens to choline after the breakdown?
++ It returns to the presynaptic terminal and is used for the synthesis of new ACh
+- It accumulates on the postsynaptic membrane and blocks the receptors
+- It is excreted unchanged in the urine
+- It enters the muscle fiber and is converted to glycogen
+- It stays in the synaptic cleft and produces miniature potentials
+= A recycling mechanism.
+
+# What does the safety factor of the neuromuscular synapse mean?
++ The EPP is 3–4 times larger than needed
+- The synapse transmits only every second impulse
+- The synaptic delay is shortened 3–4 times
+- The neurotransmitter is released in an amount of only 3–4 quanta
+- The number of receptors is 3–4 times smaller than needed
+= Normally every motor impulse is certain to excite the muscle fiber.
+
+@ p41_13
+# What happens at stage 2 in the diagram in the figure?
++ Ca²⁺ channels open and Ca²⁺ ions enter the terminal
+- The neurotransmitter diffuses across the synaptic cleft
+- The vesicles release the neurotransmitter by exocytosis
+- The neurotransmitter binds to postsynaptic receptors
+- The neurotransmitter is inactivated by an enzyme
+= Ca²⁺ entry is necessary for exocytosis.
+
+@ p41_13
+# Indicate the routes of neurotransmitter inactivation shown in the figure.
++ Enzymatic breakdown
++ Reuptake
++ Diffusion
+- Accumulation on the postsynaptic membrane
+- Exocytosis
+- Binding to Ca²⁺
+= Stage 7.
+
+@ p41_13
+# According to the diagram in the figure, what kind of process is the excitatory postsynaptic potential (EPSP)?
++ Depolarization
+- Hyperpolarization
+- Repolarization
+- Overshoot
+- After-hyperpolarization
+= The IPSP is hyperpolarization.
+
+@ p42_14
+# Which structures of the neuromuscular synapse are shown in the figure?
++ Acetylcholine vesicles
++ Voltage-gated Ca²⁺ channel
++ Acetylcholinesterase
+- Node of Ranvier
+- Connexon
+- Nucleus of a Schwann cell
+= On the postsynaptic membrane there are ACh-gated cation channels.
+
+// ===== Properties of chemical synapses =====
+# Indicate the properties of chemical synapses.
++ One-way conduction
++ Synaptic delay
++ Low lability
++ Rapid fatigue
+- Bilateral conduction
+- Relative indefatigability
+- Conduction without delay
+- Insensitivity to chemicals
+= Summation and facilitation are also characteristic.
+
+# Why does a chemical synapse conduct excitation in only one direction?
++ The neurotransmitter is released only in the presynaptic terminal
+- There are no Na⁺ channels on the postsynaptic membrane
+- The synaptic cleft widens in only one direction
+- Many receptors are located on the presynaptic membrane
+- The myelin sheath directs the impulse in one direction
+= The receptors are only on the postsynaptic membrane.
+
+# What is the synaptic delay at one synapse?
++ 0.2–0.5 milliseconds
+- 5–10 ms
+- 250–300 ms
+- 0.001 ms
+- 1–2 s
+= Time for the release, diffusion and receptor binding of the neurotransmitter.
+
+# Indicate the causes of rapid fatigue of a synapse.
++ Depletion of the neurotransmitter store
++ Desensitization of receptors
+- Destruction of myelin
+- Closure of the nodes of Ranvier
+= That is why the synapse is the first to fatigue.
+
+# What explains facilitation?
++ Accumulation of Ca²⁺ with successive impulses
+- Depletion of the neurotransmitter store and desensitization of receptors
+- Hyperpolarization of the postsynaptic membrane
+- Activation of the enzyme AChE
+- Closure of Na⁺ channels in the presynaptic terminal
+= Neurotransmitter release increases.
+
+// ===== Pharmacology and clinical aspects =====
+# Indicate the correct pairs of a substance and its site of action.
++ Botulinum toxin — block of ACh release
++ Curare — competitive blockade of N-cholinergic receptors
++ Neostigmine (Proserin) — AChE inhibitor
+- Botulinum toxin — AChE inhibitor
+- Curare — enhances ACh release
+- Neostigmine (Proserin) — competitively blocks N-cholinergic receptors
+= Suxamethonium — depolarizing blockade.
+
+# What kind of paralysis develops in botulism, and why?
++ Flaccid paralysis — ACh is not released
+- Spastic paralysis — ACh is released in excess
+- Flaccid paralysis — AChE is excessively active
+- Spastic paralysis — the receptors are permanently activated
+- There is no paralysis, only convulsions
+= Botulinum toxin blocks ACh release.
+
+# Indicate the competitive N-cholinergic receptor blockers.
++ Tubocurarine
++ Atracurium
+- Suxamethonium
+- Neostigmine (Proserin)
+= They are used for muscle relaxation during anesthesia.
+
+# How does the action of suxamethonium (succinylcholine, Ditilin) proceed?
++ First fibrillation, then muscle relaxation
+- First relaxation, then strong convulsions
+- It only stops ACh release
+- It irreversibly inhibits AChE
+- It increases muscle strength for a long time
+= Depolarizing blockade.
+
+# Indicate the AChE inhibitors.
++ Proserin
++ Neostigmine
++ Organophosphorus compounds
+- Botulinum toxin
+- Tubocurarine
+- Suxamethonium
+= Organophosphorus compounds are irreversible inhibitors.
+
+# What state is observed in poisoning with organophosphorus compounds?
++ ACh accumulates, and convulsions and paralysis develop
+- ACh release stops, and only flaccid paralysis develops
+- N-cholinergic receptors are competitively blocked, and relaxation develops
+- Myelin is destroyed and conduction velocity decreases
+- Muscle strength increases for a long time and fatigue disappears
+= AChE is irreversibly inhibited.
+
+# What is the main pathogenetic change in myasthenia gravis?
++ Autoantibodies to N-cholinergic receptors
+- Blocking of ACh release by botulinum toxin
+- Autoimmune destruction of the myelin sheath
+- Congenital deficiency of the enzyme AChE
+- Excessive activity of Ca²⁺ channels
+= The number of receptors decreases and the EPP becomes smaller.
+
+# Indicate the signs of myasthenia gravis.
++ Drooping of the eyelid (ptosis)
++ Double vision
++ Difficulty swallowing (dysphagia)
+- Persistent muscle convulsions
+- Loss of sensation
+- Faster saltatory conduction
+= The muscles fatigue quickly.
+
+# Which drugs are used to treat myasthenia gravis, and why?
++ AChE inhibitors — they increase the amount of ACh
+- Curare — it lets the receptors rest
+- Botulinum toxin — it reduces ACh release
+- Suxamethonium — it persistently depolarizes the membrane
+- Procaine (novocaine) — it blocks Na⁺ channels
+= For example, pyridostigmine.
+
+// ===== Laboratory work =====
+# What result is expected in the experiment on isolated conduction in a nerve?
++ Only the muscles of the stimulated fibers contract
+- All muscles contract, whichever part of the nerve is stimulated
+- The muscles do not contract, because the synapse fatigues
+- Excitation passes to neighboring fibers and is amplified
+- Only the nearest muscle contracts
+= Excitation does not pass to neighboring fibers.
+
+# Where are the stimulating electrodes placed in the parabiosis experiment?
++ Above the parabiotic region
+- Directly over the parabiotic region
+- Between the parabiotic region and the muscle
+- Directly on the muscle itself
+- On the spinal cord
+= The impulse must pass through the parabiotic region to reach the muscle.
+
+# After prolonged stimulation of the nerve, once the muscle has stopped contracting, what is observed if the muscle is stimulated directly?
++ The muscle contracts again
+- The muscle does not contract, because it is fatigued
+- The muscle contracts tetanically and does not relax
+- The nerve is excited again and conducts the impulse
+- Parabiosis develops in the muscle
+= The neuromuscular synapse was the first to fatigue.
+
+# According to the result of experiment 3, which part of the nerve-muscle preparation fatigues first?
++ The neuromuscular synapse
+- The nerve fiber, because it is the longest part
+- The muscle fiber, because it does the work
+- The nodes of Ranvier, because channels are dense there
+- The axon hillock, because it generates the AP
+= The lability of the synapse is the lowest.
+
+# Which structures must be labeled on a synapse diagram?
++ Presynaptic terminal and vesicles
++ Synaptic cleft and postsynaptic membrane
++ Ca²⁺ channels, receptors, AChE
+- Nodes of Ranvier and internodes
+- Neuron nucleus and Nissl substance
+- Myelin layers and Schwann cells
+= An example of a substance acting on each stage is given.

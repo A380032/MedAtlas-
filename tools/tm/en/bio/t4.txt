@@ -1,0 +1,631 @@
+// BIO topic 4: Monohybrid cross. Interaction of allelic genes, multiple allelism. Di- and polyhybrid crosses. Interaction of non-allelic genes
+
+// ===== Genetics and basic concepts =====
+# Who is the founder of genetics, and when did he announce the laws of inheritance?
++ G. Mendel, 1865
+- T. Morgan, 1910
+- W. Bateson, 1906
+- H. de Vries, 1900
+- C. Darwin, 1859 (based on experiments with peas)
+= Mendel's laws were rediscovered in 1900 by de Vries, Correns and Tschermak.
+
+# Indicate the scientists who rediscovered Mendel's laws in 1900.
++ H. de Vries
++ C. Correns
++ E. Tschermak
+- W. Bateson
+- T. Morgan
+- F. Crick
+= The term "genetics" was introduced by W. Bateson in 1906.
+
+# Which term–definition pairs are correct?
++ Locus — the position of a gene on a chromosome
++ Genotype — the sum of an organism's genes
++ Phenotype — the sum of traits formed under the influence of the genotype and the environment
+- Locus — a pair of allelic genes determining different states of one trait
+- Genotype — the set of external and internal traits of an organism
+- Phenotype — the constancy of chromosome number
+= Allelic genes are located at the same loci of homologous chromosomes.
+
+# What are allelic genes?
++ Genes located at the same loci of homologous chromosomes that determine different states of one trait
+- A set of genes located side by side on one chromosome that determine different traits and are inherited together
+- Genes located on non-homologous chromosomes that affect one trait
+- Genes located only on the X chromosome
+- Genes in mitochondrial DNA
+= For example, A and a.
+
+# Indicate the correct statements about homozygotes and heterozygotes.
++ A homozygote has identical alleles and produces identical gametes
++ A heterozygote (Aa) produces two types of gametes
+- A heterozygote produces only identical gametes because the alleles mix in the gamete
+- A recessive trait is expressed in the heterozygote
+= A recessive trait is expressed only in the homozygote (aa).
+
+# Which rules of genetic notation are correct?
++ P — parents, G — gametes
++ F₁, F₂ — first- and second-generation hybrids
++ The female organism is written first
+- The male organism is always written first
+- A dominant trait is denoted by a lowercase letter
+- The × sign is used only for crossing plants
+= In human genetics, marriage is also denoted by "×".
+
+# Indicate the conditions of the hybridological method used by Mendel.
++ Pure lines (homozygotes) were selected
++ Clearly differing alternative traits were observed
++ Each generation was analyzed separately and quantitatively (statistically)
+- Only one generation was observed
+- Only heterozygous plants were selected
+- Traits were assessed qualitatively, without counting
+= Mendel worked with peas.
+
+// ===== Monohybrid cross =====
+@ t04_monoduragay
+# In the figure, what is observed in F₁ when yellow (AA) and green (aa) peas are crossed?
++ All plants have yellow seeds (Aa)
+- All plants have green seeds (aa)
+- Yellow and green seeds in a 3:1 ratio
+- Yellow and green seeds in a 1:1 ratio
+- All plants are intermediate — with yellowish-green seeds
+= This is Mendel's first law — uniformity of first-generation hybrids.
+
+@ t04_monoduragay
+# In the figure, what are the phenotypic and genotypic ratios in F₂ when F₁ hybrids are crossed with each other?
++ Phenotype 3:1, genotype 1:2:1
+- Phenotype 1:2:1, genotype 3:1
+- Phenotype and genotype 1:1
+- Phenotype 9:3:3:1, genotype 1:2:1
+- Phenotype 3:1, genotype 3:1
+= This is Mendel's second law — the law of segregation.
+
+# Which pairs of pea trait and its dominant state in Mendel's experiments are correct?
++ Seed color — yellow
++ Seed shape — round (smooth)
++ Stem height — tall
+- Pod color — yellow
+- Flower color — white
+- Flower position — terminal (at the stem tip)
+= Dominant are green for pod color, red (purple) for flower color and axial position for flower position.
+
+# What is Mendel's first law called?
++ The law of uniformity of first-generation hybrids
+- The law of segregation
+- The law of independent inheritance of traits
+- The law of linked inheritance of genes (Morgan's law)
+- The law of homologous series
+= When two homozygous organisms are crossed, F₁ is uniform.
+
+# What is the essence and the cytological basis of the hypothesis of gamete purity?
++ Each gamete receives only one allele of a pair; the basis is the separation of homologs in anaphase I
+- Allelic genes blend in the hybrid and give an intermediate trait; the basis is crossing over in prophase I
+- Both alleles pass into the gamete together; the basis is mitosis
+- Gametes contain no genes; the basis is interkinesis
+- Only the dominant allele passes into the gamete; the basis is metaphase II
+= Allelic genes do not blend in a hybrid organism.
+
+# Why is a test cross performed and how is it carried out?
++ To determine the genotype of an organism with a dominant phenotype; it is crossed with a recessive homozygote (aa)
+- To determine the genotype of an organism with a recessive phenotype; it is crossed with a dominant homozygote (AA)
+- To observe segregation in F₂; F₁ hybrids are crossed with each other
+- To detect gene linkage; two heterozygotes are crossed
+- To detect a mutation; the organism is crossed with itself
+= If all offspring are dominant — AA; if segregation is 1:1 — Aa.
+
+# In a test cross, a 1:1 segregation was observed in the offspring. What is the genotype of the organism tested?
++ Heterozygote (Aa)
+- Dominant homozygote (AA)
+- Recessive homozygote (aa)
+- Diheterozygote (AaBb)
+- Homozygote — dominant or recessive
+= If it were AA, all offspring would have the dominant trait.
+
+# Which row gives the algorithm for solving genetics problems in the correct order?
++ Notation → parental genotypes → gametes → Punnett square → ratio or probability
+- Punnett square → notation → gametes → parental genotypes → ratio
+- Gametes → notation → ratio → parental genotypes → Punnett square
+- Parental genotypes → ratio → notation → gametes → Punnett square
+- Notation → gametes → ratio → Punnett square → parental genotypes
+= Each gamete carries one allele of each gene.
+
+# What is the probability that both of two children from an Aa × Aa marriage are aa?
++ 1/16
+- 1/4
+- 1/8
+- 1/2
+- 3/16
+= Multiplication rule: 1/4 × 1/4.
+
+# What is the probability of a child with the dominant phenotype from an Aa × Aa marriage?
++ 3/4
+- 1/4
+- 1/2
+- 2/3
+- 1/16
+= Addition rule: AA (1/4) + Aa (2/4).
+
+# In an Aa × Aa family, three children were born affected (aa). What is the probability that the fourth child will be affected?
++ 1/4
+- 1/64
+- 1/256
+- 0
+- 3/4
+= Each pregnancy is an independent event.
+
+# A healthy person has healthy parents (Aa × Aa) and a younger brother with a recessive disease. What is the probability that this person is a heterozygote?
++ 2/3
+- 1/2
+- 1/4
+- 3/4
+- 1/3
+= He cannot be aa; of the remaining 1 AA : 2 Aa.
+
+# An affected child was born to healthy parents. What can be concluded about the disease and the parents' genotypes?
++ The disease is recessive, both parents are heterozygous
+- The disease is dominant, both parents are heterozygous
+- The disease is dominant, the parents are homozygous
+- The disease is recessive, the parents are dominant homozygotes
+- The disease is due only to a new mutation
+= If a healthy child is born to affected parents, the disease is dominant.
+
+// ===== Interaction of allelic genes =====
+# Which pairs of the type of allelic gene interaction and the F₂ phenotypic ratio are correct?
++ Complete dominance — 3:1
++ Incomplete dominance — 1:2:1
++ Codominance — 1:2:1
+- Complete dominance — 1:2:1
+- Incomplete dominance — 3:1
+- Codominance — 9:3:3:1
+= In incomplete dominance, the heterozygote shows an intermediate trait.
+
+# Which pairs of the type of allelic gene interaction and a human example are correct?
++ Codominance — blood group IV (AB)
++ Incomplete dominance — cystinuria
++ Overdominance — malaria resistance of HbAS heterozygotes
+- Complete dominance — MN blood groups (the M antigen suppresses N)
+- Codominance — polydactyly
+- Overdominance — brown eye color
+= Polydactyly and brown eye color show complete dominance; MN shows codominance.
+
+# What is codominance?
++ Full expression of both alleles in the heterozygote
+- Complete suppression of the recessive allele by the dominant one
+- Appearance of an intermediate trait in the heterozygote
+- The heterozygote having a stronger trait than the homozygote
+- Suppression of the action of a non-allelic gene by another gene
+= For example, IᴬIᴮ — blood group AB (IV).
+
+# When black-brown foxes are crossed with each other, in what ratio do the offspring segregate, and why?
++ 2:1, because dominant homozygotes (AA) die as embryos
+- 3:1, because the color gene is completely dominant
+- 1:2:1, because there is incomplete dominance
+- 1:1, because this is a test cross
+- 2:1, because recessive homozygotes (aa) die as embryos and are not born
+= Such genes are called lethal genes.
+
+# Indicate examples of lethal genes.
++ The gray (shirazi) coat color gene in Karakul sheep (AA)
++ The yellow coat color gene in yellow mice (AA)
++ The brachydactyly gene in humans (in the homozygote)
+- The brown (dark) eye color gene in humans
+- The yellow color gene in peas
+- The Rh-positive gene in humans
+= In the homozygote, lethal genes kill the organism in the embryonic period or soon after birth.
+
+# Two yellow mice (Aa) were crossed and 12 live mice were obtained; AA dies as an embryo. How many are yellow?
++ 8
+- 9
+- 6
+- 4
+- 12
+= Among the live ones, yellow : gray = 2:1.
+
+# Why is the HbS gene common in areas where malaria is widespread?
++ Heterozygotes (HbAS) are resistant to malaria — balanced polymorphism
+- HbS homozygotes are fully resistant to malaria and live longer than heterozygotes
+- The HbS gene is produced by the malaria plasmodium
+- Malaria causes the HbS mutation
+- The HbS gene is X-linked
+= Homozygotes (HbS HbS) die early of severe anemia.
+
+# What is multiple allelism?
++ The presence of more than two alleles at one locus in a population, while each organism has only two
+- The presence of three or more alleles at one locus in every cell of one organism, while the population has two
+- The effect of one gene on several traits
+- The effect of several non-allelic genes on one trait
+- The location of many genes on one chromosome
+= Example — the ABO blood groups (I⁰, Iᴬ, Iᴮ).
+
+# Which blood group–genotype pairs are correct?
++ I (0) — I⁰I⁰
++ II (A) — IᴬIᴬ or IᴬI⁰
++ IV (AB) — IᴬIᴮ
+- III (B) — IᴬI⁰
+- I (0) — IᴬIᴮ
+- IV (AB) — IᴮI⁰
+= III (B) — IᴮIᴮ or IᴮI⁰.
+
+# Which pairs of blood group, erythrocyte antigen and plasma antibody are correct?
++ I (0) — no antigen; α and β antibodies
++ II (A) — A antigen; β antibody
++ III (B) — B antigen; α antibody
+- IV (AB) — A and B antigens; α and β antibodies
+- I (0) — A and B antigens; no antibodies
+- II (A) — B antigen; α antibody
+= In group IV (AB), the plasma contains no antibodies.
+
+# In the ABO system, how do the Iᴬ and Iᴮ alleles relate to I⁰ and to each other?
++ Dominant over I⁰, codominant with each other
+- Recessive to I⁰, dominant over each other
+- Codominant with I⁰, incompletely dominant with each other
+- All three alleles are completely dominant over each other
+- Overdominant over I⁰, epistatic to each other
+= For this reason, IᴬIᴮ has both antigens.
+
+# The mother has blood group I (0). Which blood group is impossible in the child?
++ IV (AB)
+- I (0)
+- II (A)
+- III (B)
+- II (A) or III (B)
+= The mother gives only the I⁰ allele.
+
+# The mother is II (A), the child is I (0). A man with which blood group cannot be the child's father?
++ IV (AB)
+- III (B)
+- II (A)
+- I (0)
+- II (A) or I (0)
+= An IᴬIᴮ man cannot give the I⁰ allele; blood groups can only exclude paternity.
+
+# Which statement about forensic medical examination based on blood groups is correct?
++ Blood groups can exclude paternity but cannot prove it
+- Blood groups prove paternity with certainty
+- Blood groups are not used in paternity cases at all
+- The blood group is transmitted only by the mother
+- The Rh factor fully determines paternity
+= DNA analysis is needed to prove paternity.
+
+# What is the Bombay phenomenon?
++ A person carrying the Iᴬ or Iᴮ gene appearing as blood group I (0) due to an epistatic recessive gene (hh)
+- Severe hemolytic disease of the newborn due to ABO blood group incompatibility between mother and fetus
+- Codominant expression of the Iᴬ and Iᴮ alleles
+- Formation of anti-D antibodies in an Rh-negative mother
+- Absence of antibodies in the plasma of a person with blood group IV (AB)
+= This is an example of recessive epistasis.
+
+# When can Rh incompatibility (Rh conflict) develop?
++ When an Rh-negative (dd) mother carries an Rh-positive fetus, in the second and subsequent pregnancies
+- When an Rh-positive mother carries an Rh-negative fetus, especially during the first pregnancy and delivery
+- When both mother and father are Rh-negative
+- Only when the mother and fetus have the same blood group
+- Only in the first pregnancy if the father is dd
+= If the father is dd, there is no conflict.
+
+# Indicate the correct statements about the mechanism and prevention of Rh incompatibility.
++ Fetal erythrocytes enter the mother's blood mainly during delivery
++ In the next pregnancy, IgG anti-D antibodies cross the placenta and destroy fetal erythrocytes
++ Anti-D immunoglobulin is given within 72 hours after delivery
+- Anti-D antibodies are formed in an Rh-positive mother
+- The conflict is most severe in the first pregnancy
+- For prevention, anti-D immunoglobulin is given to the fetus before delivery and the mother is not treated
+= Consequences — hemolytic anemia, jaundice, hydrops fetalis.
+
+# What is the probability of an Rh-positive fetus from an Rh-negative mother and a heterozygous Rh-positive (Dd) father?
++ 50%
+- 25%
+- 75%
+- 100%
+- 0%
+= dd × Dd → 1 Dd : 1 dd.
+
+# Which statement about the MN blood group system is correct?
++ The Lᴹ and Lᴺ alleles are codominant; LᴹLᴺ is group MN
+- The Lᴹ allele is completely dominant over Lᴺ
+- The LᴹLᴺ heterozygote has neither antigen
+- The MN system is determined by three alleles
+- The Lᴺ allele is lethal
+= LᴹLᴹ — group M, LᴺLᴺ — group N.
+
+// ===== Di- and polyhybrid crosses =====
+# What gametes does an organism with the genotype AaBb produce?
++ AB, Ab, aB, ab
+- Aa, Bb
+- AB, ab
+- AaBb, aabb
+- A, a, B, b
+= Each gamete carries one allele of each gene.
+
+@ t04_diduragay
+# In the figure, how many combinations, genotypes and phenotypes are there in F₂ of the AaBb × AaBb cross?
++ 16 combinations, 9 genotypes, 4 phenotypes
+- 9 combinations, 16 genotypes, 4 phenotypes
+- 16 combinations, 4 genotypes, 9 phenotypes
+- 4 combinations, 3 genotypes, 2 phenotypes
+- 64 combinations, 27 genotypes, 8 phenotypes
+= The phenotypic ratio is 9:3:3:1.
+
+@ t04_diduragay
+# In the dihybrid cross shown in the figure, in what ratio are yellow round, yellow wrinkled, green round and green wrinkled seeds found in F₂?
++ 9:3:3:1
+- 3:1
+- 1:1:1:1
+- 9:7
+- 1:2:1
+= Segregation for each pair of traits separately is 3:1.
+
+# When does Mendel's third law hold?
++ When the genes are located on different pairs of chromosomes
+- When the genes are located close to each other on one chromosome
+- When the genes are X-linked
+- Only in incomplete dominance
+- Only when lethal genes are present
+= Cytological basis — independent assortment of homologous pairs in metaphase I.
+
+# In the test cross AaBb × aabb, in what ratio are the phenotypes found in the offspring?
++ 1:1:1:1
+- 9:3:3:1
+- 3:1
+- 1:2:1
+- 9:7
+= This proves the independent assortment of genes.
+
+# Which pairs of a polyhybrid cross parameter and its general formula are correct?
++ Types of F₁ gametes — 2ⁿ
++ F₂ combinations — 4ⁿ
++ F₂ genotypes — 3ⁿ
+- F₂ phenotypes (in complete dominance) — 3ⁿ
+- Types of F₁ gametes — 4ⁿ
+- F₂ combinations — 2ⁿ
+= In complete dominance, the number of F₂ phenotypes is 2ⁿ.
+
+# In a trihybrid cross (AaBbCc × AaBbCc), how many types of F₁ gametes and F₂ genotypes are there?
++ 8 types of gametes, 27 genotypes
+- 6 types of gametes, 9 genotypes
+- 8 types of gametes, 64 genotypes
+- 16 types of gametes, 27 genotypes
+- 3 types of gametes, 8 genotypes
+= There are 64 F₂ combinations and 8 phenotypes.
+
+# What is the probability of a five-fingered blue-eyed child from a heterozygous polydactylous brown-eyed father (PpBb) and a five-fingered blue-eyed mother (ppbb)?
++ 25%
+- 6.25%
+- 50%
+- 75%
+- 12.5%
+= pp (1/2) × bb (1/2) = 1/4.
+
+# What is the probability that two AaBb individuals will have a child recessive for both traits (aabb)?
++ 1/16 (6.25%)
+- 1/4 (25%)
+- 1/8 (12.5%)
+- 9/16 (56.25%)
+- 3/16 (18.75%)
+= 1/4 × 1/4.
+
+// ===== Interaction of non-allelic genes =====
+# Which pairs of the type of non-allelic gene interaction and the F₂ ratio are correct?
++ Complementarity — 9:7
++ Dominant epistasis — 13:3
++ Recessive epistasis — 9:3:4
++ Polymery (cumulative) — 1:4:6:4:1
+- Complementarity — 13:3
+- Dominant epistasis — 1:4:6:4:1 (cumulative)
+- Polymery — 9:7
+- Recessive epistasis — 3:1
+= Complementarity also gives 9:6:1 and 9:3:4, and dominant epistasis also gives 12:3:1.
+
+# What is complementarity?
++ Two dominant non-allelic genes together producing a new trait
+- The dominant allele of one gene suppressing another gene
+- Cumulative action of several genes on one trait
+- Full and simultaneous expression of both alleles in the heterozygote
+- The effect of one gene on several traits
+= In humans, normal hearing occurs with the D_E_ genotype.
+
+# What children are born to deaf parents (DDee × ddEE)?
++ 100% of the children can hear
+- 100% of the children are deaf
+- Hearing and deaf children in a 9:7 ratio
+- Hearing and deaf children in a 1:1 ratio
+- Hearing and deaf children in a 3:1 ratio
+= D is needed for development of the cochlea and E for the auditory nerve; both dominant genes came together.
+
+# If two DdEe individuals marry, in what ratio will hearing and deaf children be found?
++ 9:7
+- 9:3:3:1
+- 3:1
+- 13:3
+- 15:1
+= Only those with the D_E_ genotype can hear.
+
+# Which pairs of epistasis type and example are correct?
++ Dominant epistasis — plumage color in chickens (gene I suppresses color)
++ Recessive epistasis — the Bombay phenomenon (hh)
+- Dominant epistasis — the Bombay phenomenon (hh)
+- Recessive epistasis — suppression of plumage color by the dominant gene I in chickens
+= Albinism is also an example of recessive epistasis.
+
+# Indicate human traits inherited by polymery.
++ Skin color
++ Height
++ Blood pressure
+- ABO blood group
+- Rh factor
+- Eye color (brown or blue)
+= The more dominant alleles there are, the stronger the trait.
+
+# How is skin color distributed among the children of two intermediate mulattoes (A₁a₁A₂a₂)?
++ 1:4:6:4:1
+- 9:3:3:1
+- 1:2:1
+- 9:7
+- 15:1
+= Black 1/16, dark mulatto 4/16, intermediate 6/16, light 4/16, white 1/16.
+
+# What is the probability that two intermediate mulattoes (A₁a₁A₂a₂) will have a white-skinned child?
++ 1/16
+- 4/16
+- 6/16
+- 0
+- 1/4
+= White-skinned — a₁a₁a₂a₂, no dominant alleles.
+
+# What is pleiotropy?
++ The effect of one gene on several traits
+- The effect of several genes on one trait
+- The presence of many alleles at one locus
+- Non-expression of a gene in some gene carriers
+- The degree of expression of a trait
+= For example, Marfan syndrome, phenylketonuria.
+
+# Indicate the pleiotropic features of the fibrillin gene mutation in Marfan syndrome.
++ Long "spider fingers"
++ Dislocation of the lens
++ Aortic aneurysm
+- Intellectual disability and a peculiar urine odor
+- Light skin color
+- An extra finger
+= Intellectual disability, light skin and urine odor are typical of phenylketonuria.
+
+# Which pairs of pleiotropy type and example are correct?
++ Primary — Hartnup disease (tryptophan absorption is impaired in the intestine and kidney)
++ Secondary — the chain of features in sickle cell anemia
+- Primary — the chain of features in sickle cell anemia
+- Secondary — simultaneous damage of intestinal and renal tissues in Hartnup disease
+= In secondary pleiotropy, the first feature causes a chain of subsequent ones.
+
+# Indicate the correct statements about the concepts of penetrance and expressivity.
++ Penetrance — the percentage of people carrying the gene in whom the trait appears
++ Expressivity — the degree of expression of a trait
++ The concepts were introduced in 1927 by N.V. Timofeev-Resovsky
+- Penetrance — the severe or mild course of a trait (degree of expression)
+- Expressivity — the allele frequency in a population
+- The penetrance of the retinoblastoma gene is 100%
+= The penetrance of the retinoblastoma gene is ≈ 90%.
+
+# What does a penetrance of ≈ 90% for the retinoblastoma gene mean?
++ In 10% of gene carriers the tumor does not develop, but they pass the gene to their children
+- In 90% of gene carriers the tumor does not develop and they do not pass the gene to their children
+- 90% of patients are cured
+- The disease develops in both eyes in 90% of cases
+- The gene is inherited from the mother in 90% of cases
+= A varying number of extra fingers in polydactyly is an example of expressivity.
+
+# Indicate traits and diseases inherited in a dominant manner in humans.
++ Achondroplasia
++ Marfan syndrome
++ Huntington's chorea
++ Polydactyly
+- Phenylketonuria
+- Cystic fibrosis
+- Albinism
+- Tay–Sachs disease
+= The wrong options are inherited in a recessive manner.
+
+# Indicate traits and diseases inherited in a recessive manner in humans.
++ Blue eye color
++ Galactosemia
++ Wilson's disease (Wilson–Konovalov disease)
+- Curly hair
+- Brachydactyly
+- Familial hypercholesterolemia
+= The wrong options are inherited in a dominant manner.
+
+# Which F₂ ratios indicate the interaction of two pairs of non-allelic genes (dihybrid)?
++ 9:7
++ 13:3
++ 15:1
+- 3:1
+- 1:2:1
+- 2:1
+= If the ratio adds up to 16, two genes are involved.
+
+// ===== Genetics problems =====
+# Cystinuria shows incomplete dominance: aa — healthy, Aa — excess cystine in urine, AA — kidney stones. What is the probability of a child with kidney stones in an Aa × Aa family?
++ 25%
+- 50%
+- 75%
+- 0%
+- 12.5%
+= 1 AA : 2 Aa : 1 aa; in incomplete dominance, the genotypic and phenotypic ratios are the same.
+
+# A blue-eyed left-handed child was born to brown-eyed (A) right-handed (B) parents. What are the parents' genotypes?
++ Both are heterozygous for both genes
+- One is a dominant and the other a recessive homozygote
+- Both are dominant homozygotes for both genes
+- One is homozygous for gene A, the other for gene B
+- Both are heterozygous only for gene A and homozygous for B
+= If a child has a recessive trait, each parent carries that allele.
+
+# How are the gametes arranged when building a Punnett square?
++ Horizontally — male (♂) gametes, vertically — female (♀) gametes
+- Horizontally — genotypes, vertically — phenotypes
+- Horizontally and vertically — only dominant alleles; recessive ones are written inside the squares
+- Horizontally — F₂, vertically — F₁ genotypes
+- The gametes are written inside the squares
+= Then the genotypes in the squares are sorted into phenotypes and counted.
+
+// ===== Additional problems =====
+# A healthy child was born to affected parents. What can be concluded about the disease and the parents' genotypes?
++ The disease is dominant, both parents are heterozygous
+- The disease is recessive, both parents are heterozygous
+- The disease is recessive, both parents are homozygous
+- The disease is dominant, both parents are dominant homozygotes
+- The child was born healthy as a result of a new mutation
+= The healthy child received a recessive allele from both parents.
+
+# In Mendel's experiment, 6022 yellow and 2001 green seeds were obtained in F₂. Which ratio does this correspond to?
++ 3:1
+- 1:1
+- 9:7
+- 2:1
+- 1:2:1
+= 6022 : 2001 ≈ 3.01 : 1.
+
+# If a heterozygote (Aa) is crossed with a recessive homozygote (aa), what ratio is found in the offspring?
++ 1:1
+- 3:1
+- 1:2:1
+- 2:1
+- No segregation occurs
+= This is a test cross.
+
+# The mother is I (0), the father is IV (AB). Which blood groups are possible in the children?
++ II (A)
++ III (B)
+- I (0)
+- IV (AB)
+= I⁰I⁰ × IᴬIᴮ → IᴬI⁰ and IᴮI⁰.
+
+# The mother's genotype is IᴬI⁰, the father's is IᴮI⁰. What is the probability of a child with blood group I (0)?
++ 25%
+- 0%
+- 50%
+- 75%
+- 12.5%
+= In such a family, all four blood groups are possible in a 1:1:1:1 ratio.
+
+# In the cross AaBbCc × AaBbCc, what is the probability of offspring recessive for all three traits?
++ 1/64
+- 1/16
+- 1/27
+- 1/8
+- 3/64
+= 1/4 × 1/4 × 1/4.
+
+# What is the probability that two intermediate mulattoes (A₁a₁A₂a₂) will have an intermediate mulatto child (with two dominant alleles)?
++ 6/16
+- 4/16
+- 1/16
+- 8/16
+- 2/16
+= The middle of the 1:4:6:4:1 series.
+
+# The father is Rh-negative and the mother is Rh-negative. Is there a risk of Rh incompatibility in their children?
++ No, because the fetus will also be Rh-negative (dd)
+- Yes, starting from the second pregnancy
+- Yes, only in the first pregnancy
+- Yes, with a 50% probability
+- Only in male children
+= The conflict develops when an Rh-negative mother carries an Rh-positive fetus.

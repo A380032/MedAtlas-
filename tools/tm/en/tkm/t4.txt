@@ -1,0 +1,754 @@
+// TKM topic 4: Acid–base equilibrium. Buffer systems
+
+// ===== Ionic product of water and pH =====
+# What is the ionic product of water at 25 °C?
++ 10⁻¹⁴
+- 10⁻⁷
+- 10⁻¹, a constant value at any temperature
+- 10¹⁴
+- 14
+= [H⁺]·[OH⁻] = 10⁻¹⁴.
+
+# What is [H⁺] in a neutral medium?
++ 10⁻⁷ mol/L
+- 10⁻¹⁴ mol/L
+- 1 mol/L
+- 10⁻¹ mol/L, i.e. 0.1 mol/L
+- 7 mol/L
+= [H⁺] = [OH⁻].
+
+# What is the relationship between pH and pOH?
++ Their sum equals 14
+- Their difference equals 14
+- Their product equals 14
+- They are always equal
+- Their quotient equals 7, regardless of temperature
+= At 25 °C.
+
+# What is the pH of a 0.01 M HCl solution?
++ 2
+- 1
+- 12
+- 0.01
+- 7, because HCl is completely neutralized
+= Strong acid: pH = −lg C.
+
+# What is the pH of a 0.01 M NaOH solution?
++ 12
+- 2
+- 14
+- 10
+- 7, because the alkali is completely neutralized in water
+= pOH = 2, pH = 14 − 2.
+
+# What is the approximate pH of a 0.1 M acetic acid solution (pKa = 4.76)?
++ 2.88
+- 1
+- 4.76
+- 7
+- 5.76
+= pH = ½(pKa − lg C).
+
+# Match the biological fluids with their pH: which pairs are correct?
++ Arterial blood — 7.35–7.45
++ Gastric juice — 1.5–2.0
++ Duodenal juice — 7.5–8.5
++ Urine — 4.5–8.0
+- Gastric juice — 7.5–8.5
+- Arterial blood — 6.4–7.4
+- Urine — 1.5–2.0
+- Cerebrospinal fluid — 4.5–5.0
+= Cerebrospinal fluid — 7.3–7.4.
+
+# What is the pH of intracellular fluid?
++ ≈ 6.9–7.2
+- 7.35–7.45, the same as blood
+- 1.5–2.0
+- 8.0–8.5
+- 4.5–5.0
+= Slightly more acidic than blood.
+
+// ===== Acid–base theories =====
+# According to the Brønsted–Lowry theory, what is an acid?
++ A proton donor
+- A proton acceptor
+- An electron-pair acceptor
+- A substance that forms OH⁻ in water
+- An electron-pair donor, e.g. NH₃
+= A base is a proton acceptor.
+
+# According to the Lewis theory, what is an acid?
++ An electron-pair acceptor
+- A proton donor
+- An electron-pair donor
+- A substance that forms H⁺ in water
+- Only oxygen-containing acids, e.g. H₂SO₄
+= For example, Fe³⁺, BF₃.
+
+# Indicate the limitations of the Arrhenius theory.
++ It cannot explain non-aqueous media
++ It cannot explain bases such as NH₃
+- It does not explain strong acids at all
+- It applies only to organic acids
+= An acid forms H⁺ in water, a base forms OH⁻.
+
+# Indicate the conjugate acid–base pairs.
++ CH₃COOH / CH₃COO⁻
++ NH₄⁺ / NH₃
++ H₂CO₃ / HCO₃⁻
+- HCl / NaOH
+- H₂O / O₂
+- NaCl / KCl
+= After an acid donates a proton, its conjugate base remains.
+
+# How are pKa and acid strength related?
++ The smaller the pKa, the stronger the acid
+- The larger the pKa, the stronger the acid
+- pKa does not depend on acid strength, only on temperature
+- pKa is always equal to 7
+- pKa is used only for bases
+= pKa = −lgKa.
+
+# What is the sum of pKa and pKb for a conjugate pair?
++ 14
+- 7
+- 1
+- 0
+- 10⁻¹⁴, i.e. the ionic product of water
+= Ka·Kb = Kw.
+
+# According to Ostwald's dilution law, how does the degree of dissociation of a weak electrolyte change when the solution is diluted?
++ It increases
+- It decreases
+- It does not change
+- It falls to zero
+- It first decreases, then becomes independent of concentration
+= α ≈ √(K / C).
+
+# Match the acids with their pKa values: which pairs are correct?
++ Acetic acid — 4.76
++ Lactic acid — 3.9
++ Carbonic acid (apparent) — 6.1
++ Ammonium ion — 9.25
+- Acetic acid — 9.25
+- Lactic acid — 6.8
+- Ammonium ion — 3.6
+- Carbonic acid — 12.4
+= Phosphoric acid — 2.1; 6.8; 12.4.
+
+# Which dissociation step is the phosphate buffer based on?
++ The second step (pKa 6.8)
+- The first step (pKa 2.1)
+- The third step (pKa 12.4)
+- None of the steps
+- The average value of the three steps
+= H₂PO₄⁻ / HPO₄²⁻.
+
+# Indicate the acids that belong to the ketone bodies.
++ Acetoacetic acid
++ β-Hydroxybutyric acid
+- Lactic acid
+- Acetic acid
+= They accumulate in ketoacidosis.
+
+# What is the main acidic group of the protein and hemoglobin buffers?
++ The imidazole group of histidine
+- The thiol group of cysteine
+- The hydroxyl group of serine
+- The ε-amino group of lysine
+- The carboxyl group of glutamate
+= pKa ≈ 6.0.
+
+# Solutions of which salts have an alkaline reaction?
++ NaHCO₃
++ CH₃COONa
+- NH₄Cl
+- NaCl
+= A salt of a weak acid and a strong base.
+
+# What is the approximate pH of a NaHCO₃ solution?
++ 8.3
+- 7.0
+- 2.0
+- 12.5
+- 5.5
+= Hydrolysis gives an alkaline medium.
+
+# For what purpose is ammonium chloride used in medicine?
++ To acidify the urine
+- To alkalinize the urine
+- To neutralize gastric acid
+- To alkalinize the blood
+- To treat metabolic acidosis
+= A salt of a strong acid and a weak base — acidic.
+
+# Which form of a drug crosses membranes better?
++ The un-ionized form
+- The ionized form
+- Both forms cross equally
+- Only the complexed form
+- Only the protein-bound form
+= The ratio is found from the Henderson–Hasselbalch equation.
+
+# In what state is acetylsalicylic acid (pKa ≈ 3.5) in the stomach?
++ Mostly un-ionized
+- Mostly ionized
+- Completely complexed
+- In the gaseous state
+- Completely decomposed
+= It is partly absorbed there.
+
+// ===== Buffer systems =====
+# What is a buffer system?
++ A solution that keeps its pH almost constant when small amounts of acid or alkali are added
+- An equal mixture of a strong acid and a strong base
+- A solution whose pH changes sharply only on dilution
+- A solution consisting of a single strong electrolyte only
+- A solution that changes the color of an indicator
+= The pH stays almost unchanged even on dilution.
+
+# Indicate the components of a buffer system.
++ A weak acid (proton donor)
++ Its salt — the conjugate base (proton acceptor)
+- A strong acid
+- A strong base
+= It consists of two components.
+
+# Match the buffer types with examples: which pairs are correct?
++ Acidic — CH₃COOH / CH₃COONa
++ Basic — NH₃·H₂O / NH₄Cl
++ Salt — NaH₂PO₄ / Na₂HPO₄
+- Acidic — NH₃·H₂O / NH₄Cl
+- Basic — NaH₂PO₄ / Na₂HPO₄
+- Salt — HCl / NaCl
+= Ampholyte — amino acids, proteins.
+
+# What belongs to the ampholyte buffer systems?
++ Amino acids
++ Proteins
+- Ammonia
+- Acetic acid
+= Amphoteric compounds.
+
+# What happens when an acid is added to an acetate buffer?
++ H⁺ is bound by CH₃COO⁻
+- H⁺ is bound by CH₃COOH
+- OH⁻ ions are formed
+- The salt precipitates
+- CH₃COOH dissociates completely and the pH drops sharply
+= A strong acid is replaced by a weak acid.
+
+# When an alkali is added to an acetate buffer, what neutralizes OH⁻?
++ CH₃COOH
+- CH₃COO⁻
+- Na⁺
+- Water
+- H₂CO₃, which is always present in the solution
+= CH₃COOH + OH⁻ → CH₃COO⁻ + H₂O.
+
+# Why does the pH of a buffer remain almost unchanged on dilution?
++ The ratio of the components does not change
+- The amount of the components increases
+- Water reacts with the acid
+- The buffer capacity becomes infinite
+- On dilution the salt precipitates and maintains the ratio
+= pH depends on the ratio.
+
+# What is the strength of the bicarbonate buffer?
++ It is an open system: the lungs regulate CO₂, the kidneys regulate HCO₃⁻
+- It is a closed system, and CO₂ does not leave the body
+- Its pKa is exactly 7.4
+- It works only inside cells
+- It has the lowest concentration in the blood
+= HCO₃⁻ + H⁺ → H₂CO₃ → CO₂↑ + H₂O.
+
+// ===== Buffer pH and capacity =====
+# What is the Henderson–Hasselbalch equation for an acidic buffer?
++ pH = pKa + lg([salt] / [acid])
+- pH = pKa − lg([salt] / [acid]) · 14
+- pH = pKw + lg([acid] / [salt])
+- pH = −lg[salt]
+- pH = 14 + pKa
+= When the components are equal, pH = pKa.
+
+# If the concentrations of the buffer components are equal, what does pH equal?
++ pKa
+- 7
+- 14
+- 0
+- Twice the pKa
+= lg1 = 0.
+
+# What is the pH of a mixture of 0.1 M CH₃COOH and 0.1 M CH₃COONa?
++ 4.76
+- 7.00
+- 2.88
+- 9.25
+- 3.76
+= pH = pKa + lg1.
+
+# If 0.01 mol HCl is added to 1 L of acetate buffer (0.1 M + 0.1 M), what will the pH be?
++ 4.67
+- 2.00
+- 4.76
+- 3.76
+- 7.00
+= The pH changes by only 0.09.
+
+# If 0.01 mol HCl is added to 1 L of water, how does the pH change?
++ It falls from 7 to 2
+- It falls from 7 to 6.9
+- It does not change
+- It rises from 7 to 12
+- It falls from 7 to 4.67
+= Water has no buffer properties.
+
+# What is buffer capacity?
++ The number of mole equivalents of strong acid or alkali needed to change the pH of 1 L of buffer by 1 unit
+- The total volume of the buffer solution
+- The ratio of the buffer components
+- The pKa value of the buffer
+- The amount of water that can be added to the buffer
+= B = Δn / (ΔpH · V).
+
+# When is buffer capacity large?
++ When the concentration of the components is high
++ When the component ratio is close to 1:1
+- When the concentration of the components is very low
+- When the ratio is 1:100
+= Buffer range is pKa ± 1.
+
+@ t04_bufer
+# According to the figure, what does pH equal at the half-neutralization point?
++ pKa = 4.76
+- 7.0
+- 8.7
+- 2.88
+- 12.3
+= When 10 mL NaOH has been added.
+
+@ t04_bufer
+# Which pH interval does the buffer region in the figure cover?
++ pKa ± 1
+- pKa ± 5
+- Only the point pH = 7
+- From pH 8.7 to 12
+- From pH 0 to 2
+= Approximately 3.8–5.8.
+
+@ t04_bufer
+# According to the figure, where is the equivalence point when a weak acid is titrated with a strong base?
++ In the alkaline region, pH ≈ 8.7
+- At the neutral point, pH = 7
+- In the acidic region, pH ≈ 4.76
+- At pH ≈ 2.88
+- At pH ≈ 12
+= The acetate formed undergoes hydrolysis.
+
+// ===== Body buffers =====
+# Match the blood buffer systems with their share of blood buffer capacity: which pairs are correct?
++ Bicarbonate — ≈ 53%
++ Hemoglobin — ≈ 35%
++ Plasma proteins — ≈ 7%
++ Phosphate — ≈ 5%
+- Bicarbonate — ≈ 5%
+- Phosphate — ≈ 53%
+- Hemoglobin — ≈ 7%
+- Plasma proteins — ≈ 35%
+= Bicarbonate has the largest share.
+
+# What is the main buffer of extracellular fluid?
++ Bicarbonate buffer
+- Phosphate buffer
+- Hemoglobin buffer
+- Ammonia buffer
+- Acetate buffer
+= Plasma HCO₃⁻ is 22–26 mmol/L.
+
+# What is the main buffer of intracellular fluid and urine?
++ Phosphate buffer
+- Bicarbonate buffer
+- Hemoglobin buffer
+- Acetate buffer
+- Ammonia buffer
+= pKa 6.8.
+
+# What is the normal ratio of [HCO₃⁻] to [H₂CO₃] in plasma?
++ 20:1
+- 1:20
+- 1:1
+- 4:1
+- 10:1
+= 24:1.2.
+
+# How is the H₂CO₃ concentration in plasma found?
++ 0.03·pCO₂
+- pCO₂ / 0.03
+- 24·pCO₂
+- pH − 6.1
+- 0.3·pO₂
+= 0.03·40 = 1.2 mmol/L.
+
+# What is the [HPO₄²⁻] : [H₂PO₄⁻] ratio in blood?
++ 4:1
+- 1:4
+- 20:1
+- 1:1
+- 10:1
+= pH = 6.8 + lg4 = 7.4.
+
+# How does the phosphate buffer participate in kidney function?
++ It excretes H⁺ into the urine as H₂PO₄⁻
+- It excretes HCO₃⁻ into the urine
+- It returns NH₃ to the blood
+- It reabsorbs glucose
+- It binds calcium
+= Titratable acidity.
+
+# How does the hemoglobin buffer work in the tissues?
++ After releasing O₂ it becomes a weaker acid and binds H⁺
+- It binds O₂ and releases H⁺
+- It releases CO₂ entirely as a gas
+- It retains HCO₃⁻ in the erythrocyte
+- It works only in the lungs
+= The Bohr effect.
+
+# Which is the stronger acid?
++ Oxyhemoglobin
+- Deoxyhemoglobin
+- They are equally strong
+- Carboxyhemoglobin
+- Methemoglobin
+= HHbO₂ pKa ≈ 6.95, HHb pKa ≈ 8.2.
+
+# What are the normal values of standard bicarbonate (SB) and base excess (BE)?
++ SB 22–26 mmol/L, BE 0 ± 2.3 mmol/L
+- SB 35–45 mmol/L, BE 7.35–7.45 mmol/L
+- SB 50–70 vol%, BE 22–26 mmol/L
+- SB 0 ± 2.3 mmol/L, BE 22–26 mmol/L
+- SB 2–4 mmol/L, BE 8–12 mmol/L
+= They are used instead of the alkaline reserve.
+
+# What is the normal alkaline reserve of the blood?
++ 50–70 vol%
+- 22–26 vol%
+- 5–7 vol%
+- 95–98 vol%
+- 100–120 vol%
+= The CO₂ that 100 mL of plasma can bind.
+
+# According to the Henderson–Hasselbalch equation for the bicarbonate buffer, the pH depends on the ratio of which quantities?
++ HCO₃⁻
++ pCO₂
+- pO₂
+- Blood glucose
+= HCO₃⁻ is regulated by the kidneys, pCO₂ by the lungs.
+
+# Normally, what does pH = 6.1 + lg20 equal?
++ 7.4
+- 7.0
+- 6.1
+- 8.1
+- 26.1
+= lg20 ≈ 1.3.
+
+# What is the chloride shift (Hamburger phenomenon)?
++ When HCO₃⁻ leaves for the plasma, Cl⁻ enters the erythrocyte in its place
+- Cl⁻ leaves the blood to form HCl in the stomach
+- K⁺ leaves the erythrocyte and Na⁺ enters
+- Cl⁻ is reabsorbed in the kidney instead of HCO₃⁻
+- Plasma Cl⁻ binds to hemoglobin
+= Electroneutrality is maintained.
+
+# Which enzyme in the erythrocyte converts CO₂ into H₂CO₃?
++ Carbonic anhydrase
+- Catalase
+- Rhodanese
+- Peroxidase
+- Glucose-6-phosphate dehydrogenase
+= A zinc-containing enzyme.
+
+# How is most CO₂ transported in the blood?
++ As HCO₃⁻
+- Physically dissolved
+- As carbaminohemoglobin
+- As carboxyhemoglobin
+- As CO
+= Owing to the chloride shift.
+
+# Match the blood gas parameters with their normal values: which pairs are correct?
++ pCO₂ — 35–45 mmHg
++ pO₂ — 80–100 mmHg
++ SaO₂ — 95–98%
++ Lactate — < 2 mmol/L
+- pCO₂ — 80–100 mmHg
+- pO₂ — 35–45 mmHg
+- SaO₂ — 50–70%
+- Lactate — 22–26 mmol/L
+= HCO₃⁻ — 22–26 mmol/L.
+
+// ===== Acidosis and alkalosis =====
+# Below what blood pH value is the condition called acidosis?
++ 7.35
+- 7.45
+- 7.0
+- 6.8
+- 7.8
+= Above 7.45 — alkalosis.
+
+# Which parameter changes primarily in respiratory disorders?
++ pCO₂
+- HCO₃⁻
+- pO₂
+- Na⁺
+- Lactate
+= In metabolic disorders — HCO₃⁻.
+
+# Through which system are metabolic disorders compensated?
++ The respiratory system
+- The kidneys
+- The liver
+- The stomach
+- The skin
+= Respiratory disorders are compensated by the kidneys.
+
+# Indicate the causes of respiratory acidosis.
++ COPD
++ An asthma attack
++ Depression of the respiratory center by opioids
+- Anxiety-induced hyperventilation
+- High altitude
+- Profuse vomiting
+= Hypoventilation; pCO₂ > 45.
+
+# Indicate the causes of metabolic acidosis.
++ Diabetic ketoacidosis
++ Lactic acidosis
++ Renal failure
++ Diarrhea
+- Profuse vomiting
+- Diuretics
+- Hyperventilation
+- Hypokalemia
+= HCO₃⁻ < 22 mmol/L.
+
+# What type of breathing is observed in metabolic acidosis?
++ Kussmaul breathing
+- Cheyne–Stokes breathing
+- Biot breathing
+- Apnea
+- Shallow and slow breathing
+= Compensatory hyperventilation.
+
+# Indicate the causes of respiratory alkalosis.
++ Anxiety
++ High altitude
++ Fever
+- Opioids
+- COPD
+- Diabetic ketoacidosis
+= Hyperventilation; pCO₂ < 35.
+
+# Indicate the causes of metabolic alkalosis.
++ Profuse vomiting
++ Diuretics
++ Hypokalemia
+- Diarrhea
+- Lactic acidosis
+- Renal failure
+= HCO₃⁻ > 26 mmol/L.
+
+# What disorder develops with profuse vomiting?
++ Metabolic alkalosis
+- Metabolic acidosis
+- Respiratory acidosis
+- Respiratory alkalosis
+- No disorder develops
+= HCl is lost.
+
+# What is the main approach to treating metabolic acidosis?
++ Eliminating the cause
+- Only rapid administration of a large dose of sodium bicarbonate
+- Administering ammonium chloride
+- Forcing the patient to hyperventilate
+- Giving diuretics
+= In ketoacidosis — insulin and fluids.
+
+# How is the anion gap calculated?
++ By subtracting the sum of Cl⁻ and HCO₃⁻ from Na⁺
+- By adding Cl⁻ to Na⁺ and subtracting HCO₃⁻
+- By subtracting Na⁺ from K⁺
+- By dividing Cl⁻ by HCO₃⁻
+- By multiplying Na⁺ by two and adding glucose
+= Normal value 8–12 mmol/L.
+
+# Indicate the causes of high anion gap metabolic acidosis.
++ Diabetic ketoacidosis
++ Lactic acidosis
++ Methanol poisoning
++ Salicylate poisoning
+- Diarrhea
+- Intestinal fistulas
+- Renal tubular acidosis
+- Profuse vomiting
+= Organic acid is added to the blood.
+
+# Indicate the causes of hyperchloremic (normal anion gap) metabolic acidosis.
++ Diarrhea
++ Renal tubular acidosis
+- Diabetic ketoacidosis
+- Ethylene glycol poisoning
+= HCO₃⁻ is lost and Cl⁻ takes its place.
+
+# What is Winter's formula used for?
++ To check whether respiratory compensation is adequate in metabolic acidosis
+- To calculate the anion gap
+- To calculate plasma osmolality
+- To calculate corrected calcium
+- To calculate buffer capacity
+= Expected pCO₂ = 1.5·[HCO₃⁻] + 8 ± 2.
+
+# In metabolic acidosis with HCO₃⁻ = 12 mmol/L, what is the expected pCO₂?
++ 26 ± 2 mmHg
+- 40 ± 2 mmHg
+- 18 ± 2 mmHg
+- 12 ± 2 mmHg
+- 34 ± 2 mmHg
+= 1.5·12 + 8 = 26.
+
+# If the measured pCO₂ is higher than expected by Winter's formula, what does this indicate?
++ A concomitant respiratory acidosis
+- A concomitant respiratory alkalosis
+- Complete compensation
+- Metabolic alkalosis
+- A laboratory error
+= For example, the patient is exhausted and breathing has weakened.
+
+# Indicate the correct statements about compensation.
++ Compensation never fully eliminates the disorder
++ It does not shift the pH to the opposite side
+- Compensation always shifts the pH to the opposite side
+- Compensation is complete within a few seconds
+= Normal pH with both parameters markedly changed — a mixed disorder.
+
+# Why do signs of tetany appear in alkalosis?
++ Albumin binds more Ca²⁺, so ionized calcium decreases
+- Total calcium leaves the bone and rises sharply in the blood
+- Potassium leaves the cells and hyperkalemia develops
+- Blood sodium falls sharply
+- Calcium is completely excreted by the kidneys
+= "Obstetrician's hand", numbness around the lips.
+
+// ===== Preparing a phosphate buffer =====
+# Which solutions are used to prepare a phosphate buffer?
++ 1/15 M KH₂PO₄
++ 1/15 M Na₂HPO₄
+- 0.1 M HCl
+- 0.1 M NaOH
+= They are mixed in different ratios.
+
+# If Na₂HPO₄ and KH₂PO₄ are mixed in an 8:2 ratio, what will the pH be?
++ 7.4
+- 6.2
+- 6.8
+- 8.0
+- 5.8
+= 6.8 + lg4.
+
+# If Na₂HPO₄ and KH₂PO₄ are mixed in a 2:8 ratio, what will the pH be?
++ 6.2
+- 7.4
+- 6.8
+- 5.0
+- 8.2
+= 6.8 + lg0.25.
+
+@ t04_phmetr
+# What is the instrument in the figure used for?
++ Measuring the pH of a solution
+- Measuring the osmotic pressure of a solution
+- Measuring the freezing point of a solution
+- Measuring the optical density of a solution
+- Measuring the viscosity of a solution
+= A pH meter.
+
+@ t04_phmetr
+# What kind of electrode is the part of the pH meter in the figure that is immersed in the solution?
++ A glass electrode
+- A platinum hydrogen electrode
+- A silver wire
+- A copper plate
+- A graphite rod
+= Sensitive to H⁺ activity.
+
+# What is the expected result when the same amount of HCl is added to a buffer and to water?
++ In water the pH falls to ≈ 2; in the buffer it changes by a few tenths
+- In both the pH falls to ≈ 2
+- In the buffer the pH falls sharply, in water it does not change
+- In neither does the pH change
+- In the buffer the pH rises
+= The buffer effect.
+
+// ===== Urine pH and the kidneys =====
+# Approximately how much H⁺ do the kidneys excrete per day?
++ 50–100 mmol
+- 1–2 mmol
+- 500–1000 mmol
+- 5–10 mol
+- 0.1 mmol
+= As phosphate buffer and as ammonium.
+
+# What stones form in acidic urine?
++ Urate stones
+- Phosphate stones
+- Struvite stones
+- Only calcium carbonate stones
+- No stones form
+= Uric acid dissociates poorly and crystallizes.
+
+# Indicate the factors that lead to alkaline urine.
++ A plant-based diet
++ Proteus infection
+- A meat diet
+- Gout
+= Risk of phosphate and struvite stones.
+
+# In ammoniagenesis, from which substance is NH₃ formed?
++ Glutamine
+- Urea
+- Creatinine
+- Uric acid
+- Glucose
+= In the cells of the renal tubules.
+
+# In ammoniagenesis, what returns to the blood when one H⁺ is excreted?
++ One new HCO₃⁻
+- One Cl⁻
+- One NH₄⁺
+- One K⁺
+- Nothing returns
+= It is enhanced in chronic acidosis.
+
+# In blood gas interpretation, if pCO₂ changes in the opposite direction to pH, what disorder is it?
++ A respiratory disorder
+- A metabolic disorder
+- Always a mixed disorder
+- A laboratory error
+- No disorder
+= HCO₃⁻ in the same direction as pH — metabolic.
+
+# pH 7.25, pCO₂ 60 mmHg, HCO₃⁻ 26 mmol/L. What is the disorder?
++ Respiratory acidosis
+- Metabolic acidosis
+- Respiratory alkalosis
+- Metabolic alkalosis
+- Normal
+= pCO₂ is raised, HCO₃⁻ has not changed yet.
+
+# pH 7.52, pCO₂ 46 mmHg, HCO₃⁻ 36 mmol/L. What is the disorder?
++ Metabolic alkalosis
+- Respiratory alkalosis
+- Metabolic acidosis
+- Respiratory acidosis
+- Normal
+= HCO₃⁻ is raised, pCO₂ is raised as compensation.

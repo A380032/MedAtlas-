@@ -1,0 +1,798 @@
+// FZL topic 11: The hemodynamic function of the heart. Physiological properties of cardiac muscle. Methods of studying cardiac activity
+
+// ===== Hemodynamic function =====
+# What is the main hemodynamic function of the heart?
++ Creating a pressure gradient in the vessels
+- Saturating the blood with oxygen and removing CO₂
+- Producing and destroying blood cells
+- Producing hormones to regulate vascular tone
+- Filtering the blood and forming urine
+= It ensures the continuous movement of blood through the systemic and pulmonary circulations.
+
+# Indicate the correct pairs for the left and right heart.
++ Left heart — systemic circulation, high pressure
++ Right heart — pulmonary circulation, low pressure
+- Left heart — pulmonary circulation, low pressure
+- Right heart — systemic circulation, high pressure
+= Both ventricles contract at the same time and eject the same volume.
+
+# What is the volume of blood ejected by the two ventricles in one contraction?
++ The same
+- The left ventricle ejects twice as much as the right
+- The right ventricle ejects twice as much as the left
+- The left ventricle ejects 5 times as much
+- The right ventricle does not eject blood
+= Otherwise blood would accumulate in one of the circulations.
+
+# Indicate the correct pairs of valve and location.
++ Mitral — between the left atrium and ventricle
++ Tricuspid — between the right atrium and ventricle
++ Semilunar — between the ventricles and the arteries
+- Mitral — between the right atrium and ventricle
+- Tricuspid — between the left ventricle and the aorta
+- Semilunar — between the atria and the ventricles
+= The mitral valve is bicuspid.
+
+# How do the heart valves open and close?
++ Passively, under the action of a pressure difference
+- Actively, by contraction of special muscles
+- Under the action of nerve impulses
+- Under the action of hormones
+- Only under the action of parasympathetic nerves
+= This ensures one-way movement of blood.
+
+// ===== Automaticity =====
+# What cells make up cardiac muscle?
++ Working cardiomyocytes
++ Atypical cells of the conduction system
+- Skeletal muscle fibers
+- Smooth muscle cells
+= Working cells contract; atypical cells generate and conduct impulses.
+
+# What is automaticity?
++ Rhythmic excitation by impulses generated within the tissue itself
+- The ability to contract rhythmically only under nerve impulses
+- The ability to spread excitation in response to a stimulus
+- An increase in the force of contraction when stretched
+- The ability to relax after contraction
+= The source of automaticity is the conduction system.
+
+# What is the nature of cardiac automaticity, and what proves it?
++ Myogenic; an isolated heart works for hours in a solution
+- Neurogenic; the heart stops at once if the nerves are cut
+- Humoral; it works only under the action of epinephrine (adrenaline)
+- Myogenic; it works only inside the body
+- Neurogenic; it is controlled only through the spinal cord
+= The Langendorff method.
+
+# What is the gradient of automaticity?
++ A decrease in automaticity from top to bottom in the conduction system
+- A decrease in automaticity from the ventricles to the atria
+- The highest automaticity at the apex of the heart
+- The same automaticity in all parts
+- An increase in automaticity with age
+= W. Gaskell.
+
+# Which node normally sets the heart rhythm?
++ The sinoatrial node
+- The atrioventricular node
+- The bundle of His
+- Purkinje fibers
+- The apex of the heart
+= Sinus rhythm; the others are latent pacemakers.
+
+@ p125_40
+# According to the figure, indicate the correct pairs of conduction system part and its rate of automaticity.
++ Sinoatrial node — 60–80 /min
++ AV node — 40–50 /min
++ Bundle of His — 30–40 /min
+- Purkinje fibers — 60–80 /min
+- Sinoatrial node — 20 /min
+- AV node — 100–120 /min
+= Purkinje fibers — 20 /min or less.
+
+@ p125_40
+# In the figure, what other name is given to the atrioventricular node?
++ The Aschoff–Tawara node
+- The Keith–Flack node (sinus node)
+- The bundle of His
+- Purkinje fibers
+- The Botkin–Erb point
+= The sinus node is the Keith–Flack node.
+
+# Indicate the features of the pacemaker cell action potential.
++ The resting potential is unstable
++ Slow diastolic depolarization
++ Depolarization through L-type Ca²⁺ channels
+- Rapid depolarization due to fast Na⁺ channels
+- A long plateau phase
+- A resting potential of −90 mV
+= The maximum diastolic potential is −60 mV.
+
+# Indicate the ionic mechanisms of slow diastolic depolarization.
++ The "funny" If current — Na⁺ entry
++ T-type Ca²⁺ channels
++ Decreased K⁺ efflux
+- Opening of fast Na⁺ channels
+- Entry of Cl⁻ ions
+- Arrest of the Na⁺/K⁺ pump
+= Phase 4; threshold −40 mV.
+
+# What is the threshold potential in a pacemaker cell?
++ −40 mV
+- −90 mV
+- −70 mV
+- 0 mV
+- +30 mV
+= After this, L-type Ca²⁺ channels open.
+
+@ p126_41
+# In part A of the figure, which ions are responsible for phase 0 (depolarization) of the pacemaker cell?
++ Ca²⁺ (L-type channels)
+- Fast Na⁺ channels
+- K⁺ efflux
+- Cl⁻ entry
+- The If current (Na⁺)
+= This is why the pacemaker AP rises slowly.
+
+# Indicate the correct pairs of working cardiomyocyte AP phase and ionic mechanism.
++ 0 — fast Na⁺ channels
++ 2 — plateau, via L-type Ca²⁺ channels
++ 3 — K⁺ efflux
+- 0 — L-type Ca²⁺ channels
+- 2 — rapid Na⁺ entry
+- 3 — Ca²⁺ entry
+= 1 — early rapid repolarization (K⁺, Cl⁻); 4 — rest (−90 mV).
+
+# What is the duration of the AP of a working cardiomyocyte?
++ 250–300 ms
+- 1–2 ms
+- 0.5–1 ms
+- 1–2 s
+- 500–600 ms
+= It is long because of the plateau phase.
+
+@ p126_41
+# In part B of the figure, what is the plateau phase of the ventricular cardiomyocyte AP due to?
++ A balance between Ca²⁺ entry and K⁺ efflux
+- Only rapid entry of Na⁺
+- Only rapid efflux of K⁺
+- Entry of Cl⁻
+- Arrest of the Na⁺/K⁺ pump
+= Phase 2.
+
+// ===== Refractoriness, extrasystole =====
+# What is the absolute refractory period of cardiomyocytes?
++ ≈ 0.27 s
+- ≈ 0.001 s
+- ≈ 2 s
+- ≈ 0.01 s
+- ≈ 0.8 s
+= It covers almost the whole of systole.
+
+# Indicate the significance of the long refractory period for the heart.
++ No tetanic contraction
++ Relaxation and filling are ensured
++ Re-entry does not occur
+- Automaticity increases
+- The AV delay disappears
+- Sinus rhythm speeds up
+= It is due to the plateau phase.
+
+@ p126_42
+# The figure compares the contraction curve of cardiac muscle with the excitability graph. Which conclusion is correct?
++ Absolute refractoriness covers almost the whole contraction
+- The refractory period begins only after the contraction has fully ended
+- Excitability is above normal during contraction
+- The refractory period occurs only in the relaxation phase
+- Excitability does not change
+= This is why tetanus does not occur.
+
+# What is an extrasystole?
++ A premature contraction
+- Complete arrest of the heart
+- Tetanic contraction of the ventricles
+- Acceleration of sinus rhythm
+- Slowing of AV conduction
+= It occurs when an extra stimulus arrives in diastole.
+
+# When must an extra stimulus be applied to evoke an extrasystole?
++ In diastole
+- At the beginning of systole
+- In the absolute refractory period
+- In the plateau phase
+- During rapid depolarization
+= After relative refractoriness has ended.
+
+# Why does a compensatory pause occur after a ventricular extrasystole?
++ The next sinus impulse falls into the ventricular refractory period
+- The sinus node stops generating impulses for a while
+- The AV node doubles the speed of the impulse
+- The ventricle contracts tetanically and becomes fatigued
+- The atria stop contracting completely
+= The ventricle waits for the next impulse.
+
+// ===== Conductivity =====
+# How does excitation spread from cell to cell in the heart?
++ Through gap junctions (nexuses)
+- Through chemical synapses, with a transmitter
+- Only through nerve fibers
+- Through hormones in the blood
+- Saltatory, through myelinated fibers
+= Intercalated discs; the heart is a functional syncytium.
+
+# Indicate the correct pairs of heart region and conduction velocity.
++ AV node — 0.02–0.05 m/s
++ Bundle of His and Purkinje fibers — 2–4 m/s
++ Atria — ≈ 1 m/s
+- AV node — 2–4 m/s
+- Purkinje fibers — 0.02–0.05 m/s
+- Atria — 70–120 m/s
+= In the ventricular myocardium 0.3–1 m/s.
+
+# Where is conduction slowest in the heart?
++ In the AV node
+- In the Purkinje fibers
+- In the bundle of His
+- In the atria
+- In the ventricular myocardium
+= 0.02–0.05 m/s.
+
+# What is the significance of the AV delay?
++ The ventricles fill with blood
+- The ventricles contract before the atria
+- The sinus node rests
+- The plateau phase shortens
+- The valves close actively
+= ≈ 0.1 s; the atria finish contracting.
+
+// ===== Contractility =====
+# What is the role of Ca²⁺ in cardiac muscle contraction?
++ Ca²⁺ entering from outside triggers Ca²⁺ release from the SR
+- Ca²⁺ is released only from the SR, without external Ca²⁺
+- Ca²⁺ only enters from outside the cell; the SR does not take part
+- Ca²⁺ phosphorylates myosin via calmodulin
+- Ca²⁺ does not take part in contraction
+= Calcium-induced calcium release.
+
+# What is the essence of the Frank–Starling law?
++ The more the myocardium is stretched, the stronger the contraction
+- As heart rate rises, the force of contraction decreases
+- As pressure rises, the heartbeat slows
+- The valves open only with a pressure difference
+- Automaticity decreases from top to bottom
+= Covered in detail in topic 12.
+
+# Indicate the physiological properties of cardiac muscle.
++ Automaticity
++ Excitability
++ Conductivity
++ Contractility
+- Tetanic contraction
+- Voluntary control
+- Plasticity (as high as in smooth muscle)
+- Obeying the law of strength
+= 4 properties.
+
+# Indicate how cardiac muscle differs from skeletal muscle.
++ Automaticity
++ Functional syncytium
++ Long refractory period
+- It can contract tetanically
+- It is controlled voluntarily
+- Ca²⁺ comes only from the SR
+= Extracellular Ca²⁺ is needed for contraction.
+
+// ===== Cardiac cycle =====
+# At an HR of 75 /min, how long does the cardiac cycle last?
++ 0.8 s
+- 0.33 s
+- 1.2 s
+- 0.47 s
+- 75 s
+= 60 / 75 = 0.8 s.
+
+# At an HR of 75 /min, indicate the correct pairs for the composition of the cycle.
++ Atrial systole — 0.1 s
++ Ventricular systole — 0.33 s
++ Ventricular diastole — 0.47 s
+- Atrial systole — 0.7 s
+- Ventricular systole — 0.47 s
+- General pause — 0.1 s
+= General pause ≈ 0.4 s.
+
+# What is the general pause?
++ The period when the atria and ventricles are relaxed at the same time
+- The period when only the atria are contracted
+- The period when only the ventricles are contracted
+- The period when all the valves are open
+- The ejection period
+= ≈ 0.4 s.
+
+# Indicate the periods of ventricular systole in the correct order.
++ Asynchronous → isovolumetric contraction → rapid ejection → slow ejection
+- Rapid ejection → slow ejection → asynchronous → isovolumetric contraction
+- Isovolumetric contraction → asynchronous → slow ejection → rapid ejection
+- Asynchronous → rapid ejection → isovolumetric contraction → slow ejection
+- Slow ejection → rapid ejection → isovolumetric contraction → asynchronous
+= The tension and ejection periods.
+
+# What is characteristic of the isovolumetric contraction phase?
++ All valves are closed and pressure rises rapidly
+- The semilunar valves are open and blood is ejected
+- The cuspid valves are open and blood flows into the ventricle
+- Pressure hardly changes
+- Ventricular volume decreases rapidly
+= Up to 80 mm Hg in the left ventricle.
+
+# What is the pressure in the left and right ventricles in the rapid ejection phase?
++ 120 in the left, 25 mm Hg in the right
+- 25 in the left, 120 mm Hg in the right
+- 120 mm Hg in both
+- 25 mm Hg in both
+- 80 in the left, 80 mm Hg in the right
+= The semilunar valves open.
+
+# Indicate the phases of ventricular diastole in the correct order.
++ Protodiastolic → isovolumetric relaxation → rapid filling → slow filling → presystole
+- Rapid filling → protodiastolic → presystole → isovolumetric relaxation → slow filling
+- Isovolumetric relaxation → protodiastolic → slow filling → rapid filling → presystole
+- Presystole → rapid filling → slow filling → protodiastolic → isovolumetric relaxation
+- Protodiastolic → rapid filling → isovolumetric relaxation → presystole → slow filling
+= Diastole lasts 0.47 s.
+
+# Which valves close in the protodiastolic period?
++ The semilunar valves
+- The cuspid valves
+- All the valves open
+- Only the mitral valve
+- Only the tricuspid valve
+= Relaxation begins.
+
+# How much does atrial systole contribute to ventricular filling?
++ 10–30%
+- 70–80%
+- 100%
+- 1–2%
+- 50–60%
+= Presystole.
+
+# How does the cardiac cycle change when the heart rate increases?
++ Mainly diastole shortens
+- Mainly systole shortens; diastole does not change
+- Systole and diastole shorten equally
+- Diastole lengthens
+- The cycle does not change
+= Above 180 /min the ventricles do not fill adequately.
+
+# Why does cardiac efficiency fall at a very high HR (above 180 /min)?
++ The ventricles do not fill adequately
++ The coronary vessels receive less blood
+- Systole becomes too long
+- The refractory period disappears
+= The coronary vessels receive blood mainly in diastole.
+
+@ p128_43
+# According to the figure, what does the PR segment of the ECG correspond to?
++ The delay in the AV node
+- Atrial depolarization
+- Ventricular depolarization
+- Ventricular repolarization
+- Ventricular filling with blood
+= The central delay of excitation.
+
+// ===== Parameters =====
+# Indicate the correct pairs of parameter and normal value.
++ Stroke volume — 60–80 ml
++ End-diastolic volume — 120–140 ml
++ Ejection fraction — 55–70%
+- Stroke volume — 120–140 ml
+- Residual volume — 4.5–5 l
+- Ejection fraction — 20–30%
+= Residual volume is 50–60 ml.
+
+# How is the minute volume calculated, and what is its normal value?
++ Stroke volume × HR; 4.5–5 l/min
+- Stroke volume / HR; 60–80 ml
+- End-diastolic volume × HR; 10 l/min
+- Ejection fraction × HR; 55–70%
+- Stroke volume + residual volume; 120 ml
+= Up to 25–30 l/min during physical work.
+
+# How is the ejection fraction calculated?
++ Stroke volume / end-diastolic volume × 100%
+- Residual volume / stroke volume × 100%
+- End-diastolic volume / stroke volume × 100%
+- Minute volume / body surface area
+- Stroke volume × HR
+= Normal is 55–70%.
+
+# End-diastolic volume is 130 ml, end-systolic volume is 60 ml, HR is 70. What is the minute volume?
++ 4.9 l/min
+- 9.1 l/min
+- 4.2 l/min
+- 13 l/min
+- 70 ml/min
+= SV = 130 − 60 = 70 ml; 70 × 70 = 4900 ml.
+
+# End-diastolic volume is 120 ml, stroke volume is 72 ml. What is the ejection fraction?
++ 60%
+- 40%
+- 72%
+- 167%
+- 48%
+= 72 / 120 × 100 = 60%.
+
+# What is the cardiac index?
++ The ratio of minute volume to body surface area
+- The ratio of stroke volume to HR
+- The ejection fraction expressed as a percentage
+- The ratio of end-diastolic volume to residual volume
+- The ratio of HR to arterial pressure
+= 2.5–4 l/min/m².
+
+# By what method is the ejection fraction measured, and when is it considered reduced?
++ By echocardiography; when below 40%
+- By ECG; when above 70%
+- By auscultation; when below 55%
+- By phonocardiography; when below 90%
+- By Holter monitoring; when above 20%
+= Heart failure with reduced ejection fraction.
+
+// ===== ECG =====
+# Who first recorded the ECG?
++ W. Einthoven
+- W. Gaskell
+- O. Frank
+- E.H. Starling
+- H. Stannius
+= In 1903.
+
+# Indicate the correct pairs of standard lead and electrodes.
++ I — right arm (−), left arm (+)
++ II — right arm (−), left leg (+)
++ III — left arm (−), left leg (+)
+- I — left arm (−), left leg (+)
+- II — left arm (−), right arm (+)
+- III — right arm (−), left leg (+)
+= Einthoven's triangle.
+
+# Indicate the augmented unipolar leads.
++ aVR
++ aVL
++ aVF
+- V₁
+- II
+- V₆
+= The active electrode is on the right arm, left arm or left leg.
+
+# Where is the V₁ electrode placed?
++ 4th intercostal space, at the right sternal border
+- 4th intercostal space, at the left sternal border
+- 5th intercostal space, on the midclavicular line
+- On the anterior axillary line
+- On the midaxillary line
+= V₂ is at the left sternal border.
+
+# Indicate the correct pairs of chest electrode and position.
++ V₄ — 5th intercostal space, midclavicular line
++ V₅ — anterior axillary line
++ V₆ — midaxillary line
+- V₄ — 4th intercostal space, right sternal border
+- V₆ — left sternal border
+- V₅ — midclavicular line
+= V₃ is midway between V₂ and V₄.
+
+@ p129_44
+# Which leads are formed by Einthoven's triangle shown in the figure?
++ Standard leads I, II, III
+- Chest leads V₁–V₆
+- Only aVR, aVL, aVF
+- Only V₁ and V₂
+- Holter leads
+= The corners of the triangle are the right arm, left arm and left leg.
+
+# Indicate the correct pairs of ECG element and what it reflects.
++ P — atrial depolarization
++ QRS — ventricular depolarization
++ T — ventricular repolarization
+- P — ventricular repolarization
+- T — atrial depolarization
+- QRS — atrial repolarization
+= PQ reflects AV conduction.
+
+# What does the PQ (PR) interval reflect, and what is its normal value?
++ AV conduction; 0.12–0.20 s
+- Ventricular depolarization; 0.06–0.10 s
+- Ventricular electrical systole; 0.36–0.44 s
+- Atrial repolarization; 0.5 s
+- The cardiac cycle; 0.8 s
+= Passage of excitation from the atria to the ventricles.
+
+# What is the normal duration of the QRS complex?
++ 0.06–0.10 s
+- 0.12–0.20 s
+- 0.36–0.44 s
+- 0.16–0.24 s
+- 0.75–1.0 s
+= Ventricular depolarization.
+
+# What does the QT interval reflect?
++ Ventricular electrical systole
+- Atrial depolarization
+- AV conduction
+- The full duration of the cardiac cycle
+- Atrial repolarization
+= 0.36–0.44 s; it depends on HR.
+
+# Why is atrial repolarization not seen on the ECG?
++ It coincides with the QRS complex
+- The atria do not repolarize at all
+- It is identical to the T wave
+- It lasts very long
+- It is seen only in the chest leads
+= Its amplitude is also small.
+
+# What does the ST segment reflect?
++ The state in which the ventricles are fully excited
+- Atrial depolarization
+- The delay in the AV node
+- The ventricular filling period
+- Excitation of the sinus node
+= It lies on the isoelectric line.
+
+@ p130_45
+# In the figure, what does the R–R interval show?
++ The duration of the cardiac cycle
+- Ventricular depolarization
+- AV conduction
+- Ventricular repolarization
+- Atrial contraction
+= HR = 60 / RR.
+
+# If RR = 0.75 s, what is the HR?
++ 80 /min
+- 75 /min
+- 60 /min
+- 45 /min
+- 120 /min
+= 60 / 0.75 = 80.
+
+# At a paper speed of 25 mm/s, how many seconds does 1 mm equal?
++ 0.04 s
+- 0.02 s
+- 0.1 s
+- 0.25 s
+- 1 s
+= At 50 mm/s it is 0.02 s.
+
+# Paper speed is 50 mm/s and the distance between two R waves is 40 mm. What is the HR?
++ 75 /min
+- 60 /min
+- 150 /min
+- 40 /min
+- 50 /min
+= RR = 40 × 0.02 = 0.8 s; 60 / 0.8 = 75.
+
+# Indicate the criteria of sinus rhythm.
++ P is positive in lead II
++ Each QRS is preceded by a P wave
++ The RR intervals are equal
+- QRS width is more than 0.2 s
+- There is no P wave
+- PQ varies
+= PQ is constant.
+
+# Indicate the correct pairs of limb electrode color and position for ECG recording.
++ Red — right arm
++ Yellow — left arm
++ Green — left leg
+- Black — left arm
+- Red — left leg
+- Green — right arm
+= Black — right leg (ground).
+
+# What is the ECG calibration signal?
++ 1 mV = 10 mm
+- 1 mV = 1 mm
+- 10 mV = 1 mm
+- 1 mV = 50 mm
+- 0.1 mV = 25 mm
+= The paper speed is 50 or 25 mm/s.
+
+// ===== Heart sounds =====
+# What is the origin of the first heart sound?
++ Closure of the cuspid valves and ventricular tension
+- Closure of the semilunar valves
+- Rapid ventricular filling
+- Atrial systole
+- Distension of the aorta
+= The systolic sound.
+
+# What is the origin of the second heart sound?
++ Closure of the semilunar valves
+- Closure of the cuspid valves
+- Tension of the ventricular myocardium
+- Atrial systole
+- Rapid ventricular filling
+= The diastolic sound.
+
+# Indicate the correct pairs for the features of the first and second heart sounds.
++ S1 — low-pitched, longer (0.1–0.17 s)
++ S2 — high-pitched, short (0.06–0.08 s)
+- S1 — high-pitched, short
+- S2 — low-pitched, long
+= S1 coincides with the apex beat and the carotid pulse.
+
+# The first heart sound is heard at the same time as which event?
++ The carotid pulse
+- The beginning of diastole
+- Presystole
+- The T wave
+- The general pause
+= A way of identifying S1 on auscultation.
+
+# What is the third heart sound associated with, and in whom is it normally heard?
++ Rapid ventricular filling; in children and athletes
+- Atrial systole; in the elderly
+- Closure of the semilunar valves; in all healthy people
+- Closure of the cuspid valves; only in patients
+- Opening of the aortic valve; in pregnant women
+= A faint sound, at the apex.
+
+# What is the fourth heart sound associated with?
++ Atrial systole
+- Rapid ventricular filling
+- Closure of the semilunar valves
+- Closure of the cuspid valves
+- Ventricular tension
+= It is usually not heard.
+
+# Indicate the correct order of auscultation.
++ Apex → 2nd intercostal space on the right → 2nd intercostal space on the left → xiphoid process → Botkin–Erb
+- Botkin–Erb → apex → xiphoid process → 2nd on the right → 2nd on the left
+- 2nd on the left → 2nd on the right → apex → Botkin–Erb → xiphoid process
+- Xiphoid process → apex → Botkin–Erb → 2nd on the left → 2nd on the right
+- Apex → xiphoid process → 2nd on the left → Botkin–Erb → 2nd on the right
+= Mitral, aortic, pulmonary, tricuspid, aortic.
+
+# Indicate the correct pairs of auscultation point and valve.
++ Apex of the heart — mitral
++ 2nd intercostal space on the right — aortic
++ Base of the xiphoid process — tricuspid
+- 2nd intercostal space on the left — mitral
+- Apex of the heart — pulmonary
+- Base of the xiphoid process — aortic
+= 2nd intercostal space on the left — pulmonary.
+
+# Where is the Botkin–Erb point located, and which valve is it used to hear?
++ 3rd–4th intercostal space, left sternal border; aortic
+- 2nd intercostal space, right sternal border; pulmonary
+- 5th intercostal space, midclavicular line; mitral
+- Base of the xiphoid process; tricuspid
+- 1st intercostal space, midaxillary line; mitral
+= The fifth auscultation point.
+
+@ p131_46
+# In the figure, where are the areas for hearing the second heart sound shown?
++ At the base of the heart, in the 2nd intercostal space
+- At the apex of the heart
+- In the region of the xiphoid process
+- In the axilla
+- Above the clavicle
+= The aortic and pulmonary valves.
+
+# Where is the apex beat normally palpated?
++ 5th intercostal space, 1–1.5 cm medial to the left midclavicular line
+- 2nd intercostal space, at the right sternal border
+- 4th intercostal space, on the anterior axillary line
+- 7th intercostal space, on the midaxillary line
+- Below the xiphoid process
+= The projection of the apex of the heart.
+
+# Indicate the correct pairs of cardiac examination method and what it assesses.
++ Echocardiography — chambers, valves, ejection fraction
++ Doppler ultrasound — velocity and direction of blood flow
++ Holter monitoring — 24-hour ECG
+- Echocardiography — 24-hour ECG
+- Holter — valve structure
+- Doppler ultrasound — recording heart sounds
+= Phonocardiography is the graphic recording of heart sounds.
+
+// ===== Laboratory =====
+# Where is the first Stannius ligature tied, and what is observed?
++ At the border of the sinus venosus and right atrium; the atrium and ventricle stop temporarily
+- At the border of the atrium and ventricle; the ventricle contracts faster
+- At the lower end of the ventricle; the apex contracts faster
+- On the aorta; the whole heart stops
+- On the sinus venosus; the sinus venosus stops
+= Then they begin to contract at a slower rhythm.
+
+# Why does the apex of the heart not contract after the third Stannius ligature?
++ It has no center of automaticity
+- Its refractory period is very long
+- It has no Ca²⁺ channels
+- It receives no blood
+- It contracts only in response to nerve impulses
+= The experiment proves the gradient of automaticity.
+
+# What does the Stannius experiment prove?
++ The gradient of automaticity
+- The Frank–Starling law
+- That the heart can produce tetanus
+- The inhibitory effect of the vagus nerve
+- The compensatory pause
+= The main center is the sinus venosus (in humans, the sinus node).
+
+# Why does a stimulus applied to the frog heart in systole evoke no response?
++ Absolute refractoriness
+- Relative refractoriness has ended
+- The supernormal period (exaltation)
+- The AV delay
+- The compensatory pause
+= A stimulus in diastole evokes an extrasystole.
+
+// ===== Additional =====
+# What are latent pacemakers?
++ Lower centers subordinate to the rhythm of the sinus node
+- Only the active cells in the sinus node
+- Working cardiomyocytes of the ventricles
+- Nerve centers that regulate the heart
+- Electrical cardiac pacemakers
+= If the sinus node fails, they take over the rhythm.
+
+# If the sinus node stops working, which center sets the rhythm and at what rate?
++ The AV node, 40–50 /min
+- Purkinje fibers, 60–80 /min
+- The bundle of His, 100 /min
+- The atrial myocardium, 120 /min
+- The apex of the heart, 70 /min
+= A second-order pacemaker.
+
+@ p125_40
+# According to the figure, in what direction does excitation spread in the ventricular myocardium?
++ From endocardium to epicardium
+- From epicardium to endocardium
+- From apex to base
+- Only from the right ventricle to the left
+- From the atria directly to the ventricles, bypassing the AV node
+= After the Purkinje fibers.
+
+# How does the bundle of His divide?
++ Into right and left bundle branches
+- Into the sinus and AV nodes
+- Into atrial and ventricular fibers
+- Into sympathetic and parasympathetic fibers
+- Into endocardial and epicardial layers
+= It then passes into the Purkinje fibers.
+
+# What do sphygmography and polycardiography record?
++ The vascular pulse and the phase structure of the cycle
+- Heart sounds
+- The electrical potentials of the heart
+- Images of the heart chambers
+- A 24-hour ECG
+= Methods of studying cardiac activity.
+
+# Where are the first and second heart sounds heard loudest?
++ S1 at the apex, S2 at the base of the heart
+- S1 at the base of the heart, S2 at the apex
+- Both only at the apex
+- Both only at the Botkin–Erb point
+- S1 in the axilla, S2 above the clavicle
+= They are compared on auscultation.
+
+# In the extrasystole experiment, how is the frog heart connected to the kymograph?
++ The apex of the heart is attached to the lever with a serrefine
+- Electrodes are placed on the chest wall
+- A thread is tied around the heart as a ligature
+- A stethoscope is placed on the heart
+- The heart is isolated by the Langendorff method
+= The ventricle is stimulated in different phases of systole and diastole.
+
+# What is measured when recording the ECG in standard lead II?
++ The amplitude of the waves
++ The duration of the intervals
+- Valve structure and motion
+- Ejection fraction
+= Rhythm and HR are also determined.

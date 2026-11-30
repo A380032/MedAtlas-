@@ -14,6 +14,8 @@ Bir mavzuda ko'pi bilan 100 ta savol.
 python3 tools/tm/build.py            → barcha fanlar: data/tests/<fan>-sessiya.json + data/tests/index.json
 python3 tools/tm/build.py bkp        → faqat bitta fan (index baribir to'liq qayta yoziladi)
 python3 tools/tm/build.py bkp --stat → mavzular bo'yicha batafsil statistika
+python3 tools/tm/build.py --en       → inglizcha bazalar: tools/tm/en/<fan>/tN.txt → data/tests/<fan>-sessiya-en.json
+                                        (savollar o'zbekcha tN.txt bilan bir xil tartibda; tekshiruv: tools/tm/en/check.py)
 """
 import json, os, re, sys, glob, hashlib, random
 from collections import Counter, defaultdict
@@ -64,6 +66,9 @@ def parse(path):
     return qs, errs
 
 
+EN = "--en" in sys.argv
+
+
 def check(sid, n, qs, seen):
     errs = []
     if len(qs) > MAXQ: errs.append(f"t{n}: {len(qs)} savol > {MAXQ}")
@@ -77,10 +82,10 @@ def check(sid, n, qs, seen):
         if q["img"] and not os.path.exists(os.path.join(REPO, f"data/img/{sid}/{q['img']}.webp")):
             errs.append(f"{tag}: rasm yo'q {q['img']}")
         for s in [q["q"], q["e"]] + q["o"]:
-            if re.search(r"[A-Za-z]'[a-z]", s) or "`" in s: errs.append(f"{tag}: oddiy apostrof (‘ yoki ’ kerak): «{s[:50]}»")
+            if not EN and re.search(r"[A-Za-z]'[a-z]", s) or "`" in s: errs.append(f"{tag}: oddiy apostrof (‘ yoki ’ kerak): «{s[:50]}»")
             if "  " in s: errs.append(f"{tag}: ikki bo'sh joy")
         if any(len(o) > 220 for o in q["o"]): errs.append(f"{tag}: variant juda uzun")
-        if re.search(r"\b(barchasi|hammasi|hech biri)\b", " ".join(q["o"]).lower()):
+        if re.search(r"\b(barchasi|hammasi|hech biri)\b" if not EN else r"\b(all|none|both) of (the above|these|them)\b|\ball the above\b", " ".join(q["o"]).lower()):
             errs.append(f"{tag}: «barchasi/hammasi/hech biri» varianti ishlatilmasin")
         key = str(q["img"]) + norm(q["q"]) + "|" + "|".join(sorted(norm(o) for o in q["o"]))
         if key in seen: errs.append(f"{tag}: savol takrorlangan ({seen[key]})")
@@ -103,9 +108,9 @@ def bias(qs):
 
 
 def build(sid, stat=False):
-    subj = json.load(open(os.path.join(REPO, f"data/subjects/{sid}.json")))
+    subj = json.load(open(os.path.join(REPO, f"data/{'en/' if EN else ''}subjects/{sid}.json")))
     topics = subj["topics"]
-    files = sorted(glob.glob(os.path.join(ROOT, sid, "t*.txt")), key=lambda p: int(re.findall(r"\d+", os.path.basename(p))[0]))
+    files = sorted(glob.glob(os.path.join(ROOT, "en" if EN else "", sid, "t*.txt")), key=lambda p: int(re.findall(r"\d+", os.path.basename(p))[0]))
     allq, errs, seen, rows = [], [], {}, []
     tot_bias = defaultdict(lambda: [0, 0])
     for p in files:
@@ -132,10 +137,11 @@ def build(sid, stat=False):
     for i, q in enumerate(allq, 1):
         q["n"] = i
     used = {q["t"] for q in allq}
-    bank = {"id": f"{sid}-sessiya", "title": f"{subj.get('title') or subj.get('name') or sid.upper()} — sessiya testlari",
+    sfx = "-en" if EN else ""
+    bank = {"id": f"{sid}-sessiya{sfx}", "title": f"{subj.get('title') or subj.get('name') or sid.upper()} — {'session tests' if EN else 'sessiya testlari'}",
             "sid": SID_APP.get(sid, sid), "topics": [{"id": t["id"], "no": t["no"], "title": t["title"]} for t in topics if t["id"] in used],
             "questions": [{k: q[k] for k in ("n", "q", "o", "c", "t", "e", "img") if k in q} for q in allq]}
-    json.dump(bank, open(os.path.join(REPO, f"data/tests/{sid}-sessiya.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    json.dump(bank, open(os.path.join(REPO, f"data/tests/{sid}-sessiya{sfx}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     tb = " ".join(f"{k}/{NOPT[k]}: {v[0]}/{v[1]} ({100*v[0]//max(v[1],1)}%, tasodif {100*k//NOPT[k]}%)" for k, v in sorted(tot_bias.items()))
     for k, v in sorted(tot_bias.items()):
         if v[1] >= 10 and abs(v[0] / v[1] - k / NOPT[k]) > 0.15:
@@ -147,10 +153,10 @@ def build(sid, stat=False):
 
 def write_index():
     idx = []
-    for p in sorted(glob.glob(os.path.join(REPO, "data/tests/*-sessiya.json"))):
+    for p in sorted(glob.glob(os.path.join(REPO, "data/tests/*-sessiya.json")) + glob.glob(os.path.join(REPO, "data/tests/*-sessiya-en.json"))):
         b = json.load(open(p))
         idx.append({"id": b["id"], "title": b["title"], "sid": b["sid"], "count": len(b["questions"]),
-                    "course": COURSE.get(b["id"].rsplit("-sessiya", 1)[0], ""), "lang": "uz"})
+                    "course": COURSE.get(b["id"].split("-sessiya", 1)[0], ""), "lang": "en" if b["id"].endswith("-en") else "uz"})
     idx.sort(key=lambda e: (-int(e["course"] or 0), e["id"]))
     json.dump(idx, open(os.path.join(REPO, "data/tests/index.json"), "w"), ensure_ascii=False, indent=1)
     print("index:", ", ".join(f"{e['id']}={e['count']}" for e in idx))
@@ -158,7 +164,8 @@ def write_index():
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    sids = args or sorted(d for d in os.listdir(ROOT) if os.path.isdir(os.path.join(ROOT, d)) and glob.glob(os.path.join(ROOT, d, "t*.txt")))
+    base = os.path.join(ROOT, "en") if EN else ROOT
+    sids = args or sorted(d for d in os.listdir(base) if os.path.isdir(os.path.join(base, d)) and glob.glob(os.path.join(base, d, "t*.txt")))
     for s in sids:
         build(s, "--stat" in sys.argv)
     write_index()
