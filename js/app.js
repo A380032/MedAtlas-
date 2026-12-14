@@ -2,7 +2,7 @@
    Kontent data/ papkasidagi JSON fayllarda turadi, bu kod faqat ularni ko'rsatadi. */
 (() => {
   "use strict";
-  const VERSION = "1.3.0";
+  const VERSION = "1.3.1";
   window.APP_VERSION = VERSION;
 
   /* ---------- Saqlash (telefon xotirasida) ---------- */
@@ -222,6 +222,10 @@
   const FAMILY = { home: "home", fanlar: "home", lib: "home" };   // kitob va qo'llanmalar "Bosh" bo'limiga tegishli
   const scrollMem = {};
   let curTab = "", restoreScroll = false;
+  // Telefonda sahifa sarlavhasi yuqori panel bilan bir xil bo'lsa, ikkinchisi yashiriladi (.hello h2.dup)
+  const normT = (x) => String(x || "").replace(/\s+/g, " ").trim().toLowerCase();
+  const markDup = () => view.querySelectorAll(".hello h2").forEach((h) => h.classList.toggle("dup", normT(h.textContent) === normT(titleEl.textContent)));
+  new MutationObserver(() => markDup()).observe(view, { childList: true, subtree: false });
   function setChrome(title, back, tab, opt = {}) {
     curTab = tab;
     if (TAB_KEEP.includes(tab)) tabLast[tab] = location.hash;
@@ -240,7 +244,7 @@
       else if (tab === "fanlar" && a.dataset.tab === "home") a.dataset.soft = "1";
     });
     const mb = $("#moreBtn");
-    if (mb) { if (["lib", "saved", "sozlamalar", "yutuq", "reja", "search"].includes(tab)) mb.setAttribute("aria-current", "page"); else mb.removeAttribute("aria-current"); }
+    if (mb) { if (["lib", "saved", "sozlamalar", "yutuq", "reja", "search", "battle"].includes(tab)) mb.setAttribute("aria-current", "page"); else mb.removeAttribute("aria-current"); }
   }
 
   async function courseStats(course) {
@@ -1543,7 +1547,7 @@
     if (parts[0] === "fan" && parts.length === 3) location.hash = `#/fan/${parts[1]}`;
     else if (parts[0] === "fan" || parts[0] === "pdf") location.hash = "#/fanlar";
     else if (parts[0] === "sim") location.hash = "#/simulyatorlar";
-    else if (parts[0] === "battle") location.hash = parts.length > 1 ? "#/battle" : "#/testmarkazi";
+    else if (parts[0] === "battle") location.hash = parts.length > 1 ? "#/battle" : "#/";
     else location.hash = "#/";
   });
   let pendingScroll = 0;

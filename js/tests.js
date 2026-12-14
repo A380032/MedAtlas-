@@ -208,7 +208,7 @@
       star: '<path d="M12 4l2.5 5.2 5.5.8-4 3.9.9 5.6L12 17l-4.9 2.5.9-5.6-4-3.9 5.5-.8z"/>'
     };
     if (!bs.length && !ctx.idxOk) {
-      A.view.innerHTML = `<div class="hello"><h2>Test markazi</h2></div>${window.BT?.banner?.(A.chev) || ""}${A.emptyState(A.ICX.warn, "Testlar yuklanmadi", "Internetga ulanib, sahifani pastga tortib yangilang.")}`;
+      A.view.innerHTML = `<div class="hello"><h2>Test markazi</h2></div>${A.emptyState(A.ICX.warn, "Testlar yuklanmadi", "Internetga ulanib, sahifani pastga tortib yangilang.")}`;
       return;
     }
     const off = bs.filter((x) => !x.user), c = selCourse();
@@ -217,7 +217,7 @@
     if (!bCur || !(bCur.user || inCourse(bCur, c))) {
       const msg = !off.length ? ((window.I18N?.lang || "uz") !== "uz" ? "Inglizcha guruhlar uchun testlar tez orada qo‘shiladi." : "Testlar tez orada qo‘shiladi.") : "Bu kurs uchun testlar tez orada qo‘shiladi.";
       const mine = bs.filter((x) => x.user);
-      A.view.innerHTML = `<div class="hello"><h2>Test markazi</h2><p class="muted">Sessiya testlarini mavzu bo‘yicha va aralash ishlang, xatolaringizni takrorlang.</p></div>${window.BT?.banner?.(A.chev) || ""}
+      A.view.innerHTML = `<div class="hello"><h2>Test markazi</h2><p class="muted">Sessiya testlarini mavzu bo‘yicha va aralash ishlang, xatolaringizni takrorlang.</p></div>
         ${courseTabs}
         <div class="soon-card"><span class="soon-ico">${A.svg(ico.stat, 40, 1.6)}</span><h3>Tez orada</h3><p class="muted">${esc(msg)}</p></div>
         ${mine.length ? `<h3 class="group-label">Mening testlarim</h3><div class="chips tm-banks">${mine.map((x) => `<button class="tm-chip" data-bank="${esc(x.id)}" aria-pressed="false">${esc(x.title)}</button>`).join("")}</div>` : ""}
@@ -268,7 +268,6 @@
           <a class="v2-card" href="${BASE}/kartochka"><span class="v2-ico">${A.svg(ico.card, 18)}</span><span><b>Kartochkalar</b><small>${due ? `Takrorlash vaqti: ${due} ta` : "Bilaman / bilmayman"}</small></span></a>
           <a class="v2-card" href="${BASE}/statistika"><span class="v2-ico">${A.svg(ico.stat, 18)}</span><span><b>Statistika</b><small>Grafik va natijalar</small></span></a>
           <a class="v2-card" href="${BASE}/qoshish"><span class="v2-ico">${A.svg(ico.plus, 18)}</span><span><b>O‘z testim</b><small>Matn yoki fayldan</small></span></a>
-          <a class="v2-card" href="#/battle"><span class="v2-ico">${A.svg('<path d="M14.5 17.5L3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5L18 3h3v3l-3.5 3.5M5 14l4 4M7 17l-3 3M3 19l2 2"/>', 18)}</span><span><b>Test battle</b><small>Duel va reyting</small></span></a>
         </div></section>
     </div>`;
     A.view.querySelectorAll("[data-bank]").forEach((x) => x.addEventListener("click", () => { store.set("bank", x.dataset.bank); pageHome(); }));

@@ -1555,6 +1555,7 @@ a.v2-card:active, button.v2-card:active { transform: scale(.99); }
 .v2-more b { font-weight: 600; font-size: .92rem; }
 .v2-more small { display: block; color: var(--ink-2); font-size: .78rem; }
 .v2-more .v2-ico { width: 34px; height: 34px; border-radius: 8px; }
+@media (max-width: 899px) { .v2-more > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
 
 @media (max-width: 899px) {
   .v2-pagehead .v2-h1 { display: none; }
@@ -1579,7 +1580,7 @@ a.v2-card:active, button.v2-card:active { transform: scale(.99); }
   .v2-banks { grid-template-columns: repeat(3, 1fr); }
   .v2-modes { grid-template-columns: repeat(3, 1fr); }
   .v2-quick { grid-template-columns: repeat(4, 1fr); }
-  .v2-more { grid-template-columns: repeat(4, 1fr); }
+  .v2-more { grid-template-columns: repeat(3, 1fr); }
 
   .tabbar { gap: 1px; padding: 16px 12px; overflow-y: auto; }
   .tabbar .desk { display: flex; }
@@ -1623,7 +1624,7 @@ a.v2-card:active, button.v2-card:active { transform: scale(.99); }
 /* Sahifa sarlavhasi: telefonda yuqori panel bilan takrorlanmasin */
 .hello h2 { font-size: 1.6rem; font-weight: 700; letter-spacing: -.02em; }
 .hello p.muted { font-size: .94rem; }
-@media (max-width: 899px) { .hello h2 { display: none; } .hello { margin-top: 0; } }
+@media (max-width: 899px) { .hello h2.dup { display: none; } }
 @media (min-width: 900px) { .hello h2 { font-size: 2rem; } }
 .group-label { font-size: 1.02rem; font-weight: 700; }
 

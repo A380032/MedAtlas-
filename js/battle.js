@@ -223,7 +223,7 @@
   };
 
   async function pageHome(my) {
-    A.setChrome("Test battle", true, "assyst");
+    A.setChrome("Test battle", false, "battle");
     if (!navigator.onLine) return needNet(() => pageHome(seq));
     let h;
     try { h = await rpc("bt_home", { p_lang: lang() }); } catch (e) { if (my === seq) failBox(e, () => pageHome(seq)); return; }
@@ -534,7 +534,7 @@
 
   /* ---------- Tasodifiy raqib qidirish ---------- */
   async function pageQueue(my) {
-    A.setChrome("Raqib qidirish", true, "assyst");
+    A.setChrome("Raqib qidirish", true, "battle");
     const p = store.get("bt:q", null);
     if (!p) { location.replace(BASE); return; }
     if (!navigator.onLine) return needNet(() => pageQueue(seq));
@@ -576,7 +576,7 @@
   /* ---------- O'yin sahifasi: lobbi → hisob → savollar → kutish → natija ---------- */
   let G = null;   // joriy o'yin holati
   async function pageMatch(id, my) {
-    A.setChrome("Test battle", true, "assyst");
+    A.setChrome("Test battle", true, "battle");
     if (!navigator.onLine) return needNet(() => pageMatch(id, seq));
     G = { id, my, st: null, q: null, sel: [], res: null, phase: "", lastPos: -1, chan: null, answering: false, revealT: null };
     let st;
@@ -646,7 +646,7 @@
     if (G.lobbyT) { clearInterval(G.lobbyT); G.lobbyT = null; }
     const waitingInvite = st.kind === "duel" && st.invitee && parts.length < 2;
     const leftS = waitingInvite ? Math.max(0, 90 - Math.round((new Date(st.now) - new Date(st.created_at)) / 1000)) : 0;
-    A.setChrome(st.kind === "duel" ? "Duel" : "Xona", true, "assyst");
+    A.setChrome(st.kind === "duel" ? "Duel" : "Xona", true, "battle");
     A.view.innerHTML = `<div class="bt-lobby">
       <div class="bt-mhead"><b>${esc(st.title || (st.kind === "duel" ? T("Duel") : T("Battle xonasi")))}</b>
         <small>${modeTag(st.mode || modeOf(st.n_q))} ${esc(scopeText(st))} · ${esc(T("{n} ta savol", { n: st.n_q }))}${st.kind === "room" ? " · " + esc(T(st.vis === "open" ? "ochiq xona" : "yopiq xona")) : ""}${st.reveal === "end" ? " · " + esc(T("javoblar oxirida")) : ""}</small></div>
@@ -855,7 +855,7 @@
   async function drawResults() {
     stopTick(); stopRevealTimer();
     const st = G.st, parts = st.parts || [], me = parts.find((p) => p.me) || {};
-    A.setChrome("Natija", true, "assyst");
+    A.setChrome("Natija", true, "battle");
     const duel = st.kind === "duel", n = parts.length;
     const tie = duel && parts.filter((p) => p.place === 1).length > 1;
     const title = !me.id ? "O‘yin yakunlandi" : duel ? (tie ? "Durang" : me.place === 1 ? "G‘alaba!" : "Mag‘lubiyat") : (me.place === 1 ? "1-o‘rin!" : T("{p}-o‘rin", { p: me.place }));
@@ -930,7 +930,7 @@
 
   /* ---------- Xatolarni ko'rish ---------- */
   async function pageReview(id, my) {
-    A.setChrome("Xatolarni ko‘rish", true, "assyst");
+    A.setChrome("Xatolarni ko‘rish", true, "battle");
     let list; try { list = await rpc("bt_review", { p_id: id }); } catch (e) { if (my === seq) failBox(e, () => pageReview(id, seq)); return; }
     if (my !== seq) return;
     const bad = list.filter((x) => Number(x.score) < 1);
@@ -963,7 +963,7 @@
 
   /* ---------- Reyting ---------- */
   async function pageTop(query, my) {
-    A.setChrome("Reyting", true, "assyst");
+    A.setChrome("Reyting", true, "battle");
     const qs = new URLSearchParams(query || "");
     const tab = ["all", "uni", "unis"].includes(qs.get("t")) ? qs.get("t") : "all";
     const per = ["week", "month", "all"].includes(qs.get("p")) ? qs.get("p") : "all";
@@ -1017,7 +1017,7 @@
 
   /* ---------- Administrator: savollar banki ---------- */
   async function pageAdmin(my) {
-    A.setChrome("Battle savollari", true, "assyst");
+    A.setChrome("Battle savollari", true, "battle");
     if (!window.ACC?.isAdmin?.()) { location.replace(BASE); return; }
     let ov; try { ov = await rpc("bt_admin_overview"); } catch (e) { if (my === seq) failBox(e, () => pageAdmin(seq)); return; }
     if (my !== seq) return;
@@ -1066,7 +1066,7 @@
 
   /* ---------- Kod/havola orqali kirish ---------- */
   async function pageCode(code, my) {
-    A.setChrome("Test battle", true, "assyst");
+    A.setChrome("Test battle", true, "battle");
     A.view.innerHTML = head("Kirilmoqda…");
     try { const r = await rpc("bt_join", { p_id: null, p_code: code }); if (my === seq) location.replace(BASE + "/m/" + r.id); }
     catch (e) { if (my !== seq) return; if (e.code === "busy" && e.arg) { location.replace(BASE + "/m/" + e.arg); return; } failBox(e, () => pageCode(code, seq)); }
@@ -1098,6 +1098,7 @@
     let modal = null;
     async function beat() {
       if (busy || document.hidden || !navigator.onLine || !window.ACC?.signed?.()) return;
+      if (/^#\/testmarkazi\/(.*\/)?(run|kartochka)/.test(location.hash || "")) return;   // test ishlanayotganda halaqit bermaymiz
       busy = true;
       try {
         const r = await rpc("bt_ping", { p_lang: lang() });
@@ -1136,7 +1137,7 @@
     };
   })();
 
-  /* Test markazi bosh sahifasidagi banner */
+  /* Battle banneri (Test markazidan olib tashlangan, faqat moslik uchun qoldi) */
   const banner = (chev = "") => `<a class="bt-banner" href="${BASE}"><span class="bt-banner-i">${ico(I.sword, 26)}</span><span><b>Test battle</b><small>Duel, xonalar va onlayn reyting — do‘stlaringiz bilan bellashing</small></span>${chev}</a>`;
   // Battle bo'limidan chiqilganda barcha taymer va kanallar to'xtatiladi
   window.addEventListener("hashchange", () => { if (!onBattle()) { stopAll(); stopTick(); } });
