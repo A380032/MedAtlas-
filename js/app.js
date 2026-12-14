@@ -2,7 +2,7 @@
    Kontent data/ papkasidagi JSON fayllarda turadi, bu kod faqat ularni ko'rsatadi. */
 (() => {
   "use strict";
-  const VERSION = "1.2.6";
+  const VERSION = "1.3.0";
   window.APP_VERSION = VERSION;
 
   /* ---------- Saqlash (telefon xotirasida) ---------- */
@@ -174,7 +174,7 @@
   const svg = (d, w = 24, sw = 1.8) => `<svg viewBox="0 0 24 24" width="${w}" height="${w}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const IC = {
     sim: '<path d="M6 3v6a5 5 0 0 0 10 0V3M11 14v2a4 4 0 0 0 8 0v-2"/><circle cx="19" cy="12" r="2"/>',
-    assyst: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>',
+    assyst: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 11l2 2 4-4M9 17h6"/>',
     plan: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/>',
     redo: '<path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v5h-5"/>',
     book: '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/>',
@@ -257,12 +257,14 @@
       return { s, total, read };
     }));
   }
-  const subjCard = ({ s, total, read }) => s.status !== "ready"
-    ? `<div class="fan-card soon" style="--c:${esc(s.color)}"><span class="fan-ico">${subjIco(s.id)}</span>
-        <span class="fan-txt"><b>${esc(s.abbr)}</b><span class="fan-name">${esc(s.name)}</span><span class="fan-meta">Tayyorlanmoqda</span></span></div>`
-    : `<a class="fan-card" href="#/fan/${esc(s.id)}" style="--c:${esc(s.color)}"><span class="fan-ico">${subjIco(s.id)}</span>
-        <span class="fan-txt"><b>${esc(s.abbr)}</b><span class="fan-name">${esc(s.name)}</span><span class="fan-meta">${read} / ${total} mavzu</span>
-        <span class="progress"><i style="width:${total ? Math.round(read / total * 100) : 0}%"></i></span></span></a>`;
+  const coverOf = (s) => s && s.pdf ? `<img class="cv" src="${esc(s.pdf.replace("data/books/", "data/covers/").replace(/\.pdf$/, ".webp"))}" alt="" loading="lazy">`
+    : `<span class="cv cv-none">${esc(s ? s.abbr : "")}</span>`;
+  const subjCard = ({ s, total, read }) => {
+    const p = total ? Math.round(read / total * 100) : 0;
+    const inner = `${coverOf(s)}<span class="v2-st"><span><span class="v2-abbr">${esc(s.abbr)}</span></span><strong>${esc(s.name)}</strong>
+      <span class="v2-meta">${s.status === "ready" ? `<span>${read} / ${total} mavzu</span><span class="v2-bar"><i style="width:${p}%"></i></span>` : "<span>Tayyorlanmoqda</span>"}</span></span>`;
+    return s.status === "ready" ? `<a class="v2-card v2-subj" href="#/fan/${esc(s.id)}">${inner}</a>` : `<div class="v2-card v2-subj soon">${inner}</div>`;
+  };
 
   async function pageHome() {
     setChrome("Bosh sahifa", false, "home", { home: true });
@@ -274,39 +276,66 @@
     const total = stats.reduce((n, x) => n + x.total, 0), read = stats.reduce((n, x) => n + x.read, 0);
     const pct = total ? Math.round(read / total * 100) : 0;
     const wn = Object.keys(store.get("wrong", {})).length;
+    const allSubj = cat.courses.flatMap((c) => c.subjects);
+    const cover = (s) => s && s.pdf ? `<img class="cv" src="${esc(s.pdf.replace("data/books/", "data/covers/").replace(/\.pdf$/, ".webp"))}" alt="" loading="lazy">`
+      : `<span class="cv cv-none">${esc(s ? s.abbr : "")}</span>`;
+
+    const WD = ["yakshanba", "dushanba", "seshanba", "chorshanba", "payshanba", "juma", "shanba"];
+    const MO = ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust", "sentabr", "oktabr", "noyabr", "dekabr"];
+    const now = new Date();
+    const nm = (window.ACC?.me?.()?.name || "").trim().split(/\s+/)[0];
 
     let resume = "";
     if (last) {
-      resume = `<a class="resume" href="#/fan/${esc(last.sid)}/${esc(last.tid)}"><span class="play">${svg(IC.play, 22, 0)}</span>
-        <span class="resume-txt"><small>Davom ettirish · ${esc(last.subject)}</small><strong>${esc(last.title)}</strong></span></a>`;
+      const ls = allSubj.find((s) => s.id === last.sid);
+      resume = `<a class="v2-card v2-resume" href="#/fan/${esc(last.sid)}/${esc(last.tid)}">${cover(ls)}
+        <span class="v2-rt"><span class="v2-k">Davom ettirish</span><strong>${esc(last.title)}</strong><small>${esc(ls ? ls.name : last.subject)}</small></span>${chev}</a>`;
+    } else {
+      resume = `<a class="v2-card v2-resume" href="#/fanlar"><span class="v2-ico">${svg(IC.book, 20)}</span>
+        <span class="v2-rt"><span class="v2-k">Boshlash</span><strong>Birinchi mavzuni oching</strong><small>O‘qigan joyingiz shu yerda saqlanadi</small></span>${chev}</a>`;
     }
-    const lb = store.get("lastBook", null);
-    const ba = lb && store.get("bookat:" + lb.sid, null);   // qo'llanmada qayerda to'xtagan (mavzu va ichidagi joy)
-    if (ba && (ba.i > 0 || ba.off > 300)) {
-      resume += `<a class="resume alt" href="#/fan/${esc(lb.sid)}/kitob"><span class="play">${svg(IC.book, 22)}</span>
-        <span class="resume-txt"><small>Qo‘llanmani davom ettirish</small><strong>${esc((stats.find((x) => x.s.id === lb.sid)?.s.name) || lb.name)}</strong></span></a>`;
-    }
-    const quick = [
-      ["#/reja", IC.plan, "Reja", ""],
-      ["#/yutuqlar", ICX.trophy, "Yutuqlar", ""],
-      ["#/testmarkazi", IC.assyst, "Test markazi", ""],
-      ["#/xatolar", IC.redo, "Xatolar", wn ? String(wn) : ""]
-    ].map(([h, ic, t, n]) => `<a class="quick" href="${h}"><span class="quick-ico">${svg(ic, 24)}${n ? `<i class="badge">${n}</i>` : ""}</span><span>${t}</span></a>`).join("");
 
-    view.innerHTML = `
-      <section class="hero">
-        <div><h2>Xush kelibsiz 👋</h2><p class="muted">Bugun nimani o'qiymiz?</p></div>
-      </section>
-      <a class="goal" href="#/fanlar">${ring(pct, 62)}
-        <span class="goal-txt"><b>Kurs bo'yicha jarayon</b><small>${esc(course.name)} · ${read} / ${total} mavzu o'qildi</small></span>${chev}</a>
-      ${todayPlanHTML()}
-      <div class="course-switch" role="group" aria-label="Kurs">
-        ${cat.courses.map((c) => `<button data-course="${esc(c.id)}" aria-pressed="${c.id === course.id}">${esc(c.name)}</button>`).join("")}
+    const tday = ymd(now);
+    const pl = getPlan();
+    const plist = [...pl.filter((p) => isLate(p) && p.date < tday), ...pl.filter((p) => p.date === tday)]
+      .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    const planRows = plist.length
+      ? `<div id="todayPlan" class="v2-plan">${plist.slice(0, 3).map((p) => planItemHTML(p, true)).join("")}</div>`
+      : `<a class="v2-today-row" href="#/reja"><span class="v2-dot"></span><span class="v2-rt"><strong>Reja tuzilmagan</strong><small>Haftaga mavzularni taqsimlang</small></span>${chev}</a>`;
+    const errRow = `<a class="v2-today-row" href="#/xatolar"><span class="v2-dot${wn ? " warn" : ""}"></span><span class="v2-rt"><strong>${wn ? `${wn} ta xato javob` : "Xato javoblar yo‘q"}</strong><small>${wn ? "Qayta ishlab chiqing" : "Testlardagi xatolar shu yerda yig‘iladi"}</small></span>${chev}</a>`;
+
+    const I = {
+      fanlar: IC.book, reja: IC.plan, yutuq: ICX.trophy, battle: '<path d="M14.5 17.5L3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5L18 3h3v3l-3.5 3.5M5 14l4 4M7 17l-3 3M3 19l2 2"/>',
+      lib: '<path d="M4 4h4v16H4zM9 4h4v16H9zM14.5 5.5l3.8-1 3.2 14.8-3.8 1z"/>', saved: IC.bookmark
+    };
+    const tiles = [["#/fanlar", I.fanlar, "Fanlar"], ["#/reja", I.reja, "Reja"], ["#/yutuqlar", I.yutuq, "Yutuqlar"],
+      ["#/battle", I.battle, "Test battle"], ["#/kutubxona", I.lib, "Kutubxona"], ["#/saqlangan", I.saved, "Saqlangan"]]
+      .map(([h, ic, t]) => `<a class="v2-card v2-tile" href="${h}">${svg(ic, 22)}<span>${t}</span></a>`).join("");
+
+    const subj = ({ s, total, read }) => {
+      const p = total ? Math.round(read / total * 100) : 0;
+      const inner = `${cover(s)}<span class="v2-st"><span><span class="v2-abbr">${esc(s.abbr)}</span></span><strong>${esc(s.name)}</strong>
+        <span class="v2-meta">${s.status === "ready" ? `<span>${read} / ${total} mavzu</span><span class="v2-bar"><i style="width:${p}%"></i></span>` : "<span>Tayyorlanmoqda</span>"}</span></span>`;
+      return s.status === "ready" ? `<a class="v2-card v2-subj" href="#/fan/${esc(s.id)}">${inner}</a>` : `<div class="v2-card v2-subj soon">${inner}</div>`;
+    };
+
+    view.innerHTML = `<div class="v2">
+      <div class="v2-head v2-head-row">
+        <div><p class="v2-date" data-notr>${enLang() ? now.toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric" }) : `${now.getDate()}-${MO[now.getMonth()]}, ${WD[now.getDay()]}`}</p>
+        <h1 class="v2-h1">${nm ? `Salom, ${esc(nm)}` : "Bosh sahifa"}</h1></div>
+        <div class="v2-seg" role="group" aria-label="Kurs">${cat.courses.map((c) => `<button data-course="${esc(c.id)}" aria-pressed="${c.id === course.id}">${esc(c.name)}</button>`).join("")}</div>
       </div>
-      ${resume}
-      <div class="quick-row">${quick}</div>
-      <div class="sec-head"><h3>Asosiy fanlar</h3><a href="#/fanlar">Barcha fanlar ›</a></div>
-      <div class="fan-grid">${stats.map(subjCard).join("")}</div>`;
+      <div class="v2-top">
+        <div class="v2-card v2-prog"><div class="v2-prog-row"><small>${esc(course.name)} bo‘yicha o‘qilgan</small><em>${pct}%</em></div>
+          <div class="v2-prog-row" style="margin-bottom:12px"><b>${read} <span>/ ${total} mavzu</span></b></div>
+          <span class="v2-bar"><i style="width:${pct}%"></i></span></div>
+        ${resume}
+        <div class="v2-card v2-today">${planRows}${errRow}</div>
+      </div>
+      <section class="v2-sec v2-tiles-sec"><div class="v2-sec-h"><h2>Bo‘limlar</h2></div><div class="v2-tiles">${tiles}</div></section>
+      <section class="v2-sec"><div class="v2-sec-h"><h2>${esc(course.name)} fanlari</h2><a href="#/fanlar">Hammasi</a></div>
+        <div class="v2-subjs">${stats.map(subj).join("")}</div></section>
+    </div>`;
 
     view.querySelectorAll("[data-course]").forEach((b) => b.addEventListener("click", () => {
       store.set("course", b.dataset.course);
@@ -326,9 +355,9 @@
       const stats = await courseStats(course);
       $("#fanGrid").innerHTML = stats.map(subjCard).join("");
     };
-    view.innerHTML = `<div class="hello"><h2>Fanlar</h2><p class="muted">Asosiy tibbiy fanlar bo'yicha mavzular, darsliklar va testlar.</p></div>
+    view.innerHTML = `<div class="hello"><h2>Fanlar</h2><p class="muted">Har bir fan: qo‘llanma, mavzular va testlar.</p></div>
       <div class="seg flat" role="tablist">${cat.courses.map((c) => `<button role="tab" data-c="${esc(c.id)}" aria-selected="${c.id === cur}">${esc(c.name)}</button>`).join("")}</div>
-      <div class="fan-grid" id="fanGrid"></div>`;
+      <div class="v2-subjs" id="fanGrid"></div>`;
     view.querySelectorAll("[data-c]").forEach((b) => b.addEventListener("click", () => {
       cur = b.dataset.c; store.set("course", cur);
       view.querySelectorAll("[data-c]").forEach((x) => x.setAttribute("aria-selected", x === b));
@@ -397,11 +426,11 @@
       nQ ? `<a class="tile" href="#/fan/${esc(sid)}/imtihon"><span class="tile-ico">${svg(IC.test, 22)}</span><span><b>Test</b><small>${nQ} ta savol</small></span></a>` : ""
     ].join("");
     view.innerHTML = `
-      <div class="subj-head" style="--c:${esc(s.meta.color)}">
-        <span class="fan-ico lg">${subjIco(sid, 30)}</span>
-        <div class="subj-txt"><h2><span class="abbr">${esc(s.meta.abbr)}</span> ${esc(s.data.name)}</h2>
-          <p class="muted small">${esc(s.course.name)} · ${s.data.topics.length} mavzu${s.data.description ? " · " + esc(s.data.description) : ""}</p></div>
-        ${ring(pct, 54)}
+      <div class="v2-card subj-head2">
+        ${s.meta.pdf ? `<img class="cv" src="${esc(s.meta.pdf.replace("data/books/", "data/covers/").replace(/\.pdf$/, ".webp"))}" alt="">` : `<span class="cv cv-none">${esc(s.meta.abbr)}</span>`}
+        <div class="v2-st"><span><span class="v2-abbr">${esc(s.meta.abbr)}</span></span><h2>${esc(s.data.name)}</h2>
+          <p class="muted small" style="margin:0">${esc(s.course.name)} · ${s.data.topics.length} mavzu${s.data.description ? " · " + esc(s.data.description) : ""}</p>
+          <span class="v2-meta"><span>${read} / ${s.data.topics.length} o‘qilgan</span><span class="v2-bar"><i style="width:${pct}%"></i></span><span>${pct}%</span></span></div>
       </div>
       ${tiles ? `<div class="tiles">${tiles}</div>` : ""}
       <h3 class="group-label">Mavzular</h3>
@@ -1279,20 +1308,26 @@
 
   /* ---------- Simulyatorlar ---------- */
   const SIMCAT = [["all", "Barchasi"], ["klinik", "Klinik"], ["laboratoriya", "Laboratoriya"], ["diagnostik", "Diagnostik"]];
+  const SIMICO = {
+    "bkp-sim": '<circle cx="12" cy="5.5" r="2.5"/><path d="M12 8v7M7.5 11h9M9.5 21l2.5-6 2.5 6"/>',
+    "opka-ikp": '<path d="M12 4v8M9 8C5 9 4 14 4 18c0 1.5 1.5 2 3 1l2-2V8M15 8c4 1 5 6 5 10 0 1.5-1.5 2-3 1l-2-2V8"/>',
+    "nafas-atlas": '<path d="M3 5.5C5.5 4.5 8.5 4.5 12 6c3.5-1.5 6.5-1.5 9-.5v13c-2.5-1-5.5-1-9 .5-3.5-1.5-6.5-1.5-9-.5zM12 6v13"/>',
+    "alkogol": '<path d="M10 3h4M10.5 3v4L8 10.5V20a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-9.5L13.5 7V3M8 14h8"/>'
+  };
   async function pageSims() {
     setChrome("Simulyatorlar", false, "sim");
     const cat = await catalog();
     let f = store.get("simCat", "all");
     const ready = cat.simulators.filter((x) => x.status === "ready").length;
     view.innerHTML = `<div class="hello"><h2>Simulyatorlar</h2>
-      <p class="muted">Virtual bemorlar, klinik va laboratoriya tekshiruvlari, atlaslar: ${ready} ta.</p></div>
+      <p class="muted">Virtual bemorlar, laboratoriya ishlari va atlaslar: ${ready} ta</p></div>
       <div class="seg flat" role="tablist">${SIMCAT.map(([k, n]) => `<button role="tab" data-f="${k}" aria-selected="${k === f}">${n}</button>`).join("")}</div>
       <div class="fan-grid sim-grid" id="simList"></div>`;
     const draw = () => {
       $("#simList").innerHTML = cat.simulators.filter((x) => f === "all" || x.cat === f).map((s) => s.status === "ready"
-        ? `<a class="sim-card" href="#/sim/${esc(s.id)}" style="--c:${esc(s.color)}"><span class="fan-ico">${subjIco(s.subject)}</span>
+        ? `<a class="sim-card" href="#/sim/${esc(s.id)}" style="--c:${esc(s.color)}"><span class="fan-ico">${SIMICO[s.id] ? svg(SIMICO[s.id], 26) : subjIco(s.subject)}</span>
           <span class="fan-txt"><span class="fan-name strong">${esc(s.name)}</span><span class="fan-meta">${esc(s.note)}</span></span>${chev}</a>`
-        : `<div class="sim-card soon" style="--c:${esc(s.color)}"><span class="fan-ico">${subjIco(s.subject)}</span>
+        : `<div class="sim-card soon" style="--c:${esc(s.color)}"><span class="fan-ico">${SIMICO[s.id] ? svg(SIMICO[s.id], 26) : subjIco(s.subject)}</span>
           <span class="fan-txt"><span class="fan-name strong">${esc(s.name)}</span><span class="fan-meta">${esc(s.note)}</span></span></div>`).join("") || emptyState(IC.sim, "Hozircha simulyator yo‘q", "Bu toifaga simulyatorlar keyinroq qo‘shiladi.");
     };
     view.querySelectorAll("[data-f]").forEach((b) => b.addEventListener("click", () => {
@@ -1448,7 +1483,7 @@
     const wn = Object.keys(store.get("wrong", {})).length;
     const hn = store.get("hl", []).length;
     const wrongLink = `<div class="tiles" style="margin-bottom:14px"><a class="tile" href="#/xatolar"><span class="tile-ico">${svg(IC.redo, 22)}</span><span><b>Xatolar</b><small>${wn ? wn + " ta savol" : "Takrorlash"}</small></span></a>
-      <a class="tile" href="#/belgilar"><span class="tile-ico" style="color:#b8860b;background:#ffe06640">${svg(ICX.marker, 22)}</span><span><b>Belgilanganlar</b><small>${hn ? hn + " ta joy" : "Marker"}</small></span></a></div>`;
+      <a class="tile" href="#/belgilar"><span class="tile-ico">${svg(ICX.marker, 22)}</span><span><b>Belgilanganlar</b><small>${hn ? hn + " ta joy" : "Marker"}</small></span></a></div>`;
     if (!saved.length) {
       view.innerHTML = wrongLink + `<div class="empty-art"><svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="var(--accent)" opacity=".1"/><path d="M42 30h36v62L60 78 42 92z" fill="none" stroke="var(--accent)" stroke-width="7" stroke-linejoin="round"/></svg><p>Hali hech narsa saqlanmagan.<br>Mavzu ichidagi “Saqlash” tugmasini bosing, u shu yerda paydo bo'ladi.</p></div>`;
       return;
@@ -1652,7 +1687,7 @@
   function scoreSheet(sid, tid, title, onDone) {
     const k = sid + "/" + tid;
     const r = getRes()[k] || {};
-    const sh = sheet(`<h3>${isDone(sid, tid) ? "Mavzu o'qildi 🎉" : "Ball"}</h3><p class="muted small" style="margin:0">${esc(title)}</p>
+    const sh = sheet(`<h3>${isDone(sid, tid) ? "Mavzu o'qildi" : "Ball"}</h3><p class="muted small" style="margin:0">${esc(title)}</p>
       <label class="field">Universitetda shu mavzudan olgan balingiz (0–100)
         <input id="scIn" type="number" inputmode="numeric" min="0" max="100" step="1" placeholder="masalan, 86" value="${r.score ?? ""}"></label>
       <p class="small muted" style="margin:0">Ixtiyoriy. Keyin “Yutuqlar” bo‘limida o‘zgartirsa bo‘ladi.</p>
@@ -1744,7 +1779,7 @@
   }
   function checkWeekWin(dateStr) {
     const ws = weekStart(parseYmd(dateStr));
-    if (weekWon(ws)) setTimeout(() => toast(`🏆 Haftalik yutuq: ${weekLabel(ws)} rejasi to‘liq bajarildi!`), 600);
+    if (weekWon(ws)) setTimeout(() => toast(`Haftalik yutuq: ${weekLabel(ws)} rejasi to‘liq bajarildi!`), 600);
   }
 
   async function planSheet(pre, onSave) {
@@ -1808,7 +1843,7 @@
         <div class="week-nav"><button class="icon-btn" id="wPrev" aria-label="Oldingi hafta">${svg(ICX.left, 22, 2.2)}</button>
           <span class="wk">${weekLabel(ws)}${isCur ? "" : `<br><button class="btn" id="wToday" style="padding:4px 10px;font-size:.78rem;margin-top:4px">Shu haftaga qaytish</button>`}</span>
           <button class="icon-btn" id="wNext" aria-label="Keyingi hafta">${svg(ICX.right, 22, 2.2)}</button></div>
-        <div class="week-sum${won ? " won" : ""}"><b>${won ? "🏆 Haftalik yutuq qo‘lga kiritildi!" : "Haftalik reja"}</b>
+        <div class="week-sum${won ? " won" : ""}"><b>${won ? "Haftalik yutuq qo‘lga kiritildi!" : "Haftalik reja"}</b>
           <div class="small muted">${items.length ? `${nDone} / ${items.length} mavzu bajarildi` : "Bu haftaga hali mavzu qo‘shilmagan"}</div>
           ${items.length ? `<div class="progress"><i style="width:${Math.round(nDone / items.length * 100)}%"></i></div>` : ""}
           <div class="week-acts"><button class="btn primary" id="wAdd">${svg(ICX.plus, 18, 2.2)} Mavzu qo‘shish</button>
@@ -1864,13 +1899,13 @@
     const tmAll = store.get("tm:hist", []), tmTests = tmAll.filter((h) => !h.r);
     const tmOk = tmAll.reduce((a, h) => a + h.ok, 0), tmN = tmAll.reduce((a, h) => a + h.ok + h.bad, 0);
     const B = [
-      ["🌱", "Birinchi qadam", "1 ta mavzu", n >= 1], ["📗", "Izchil", "5 ta mavzu", n >= 5], ["📘", "Bilimdon", "10 ta mavzu", n >= 10],
-      ["📚", "Kitobxon", "25 ta mavzu", n >= 25], ["🎓", "Ustoz", "50 ta mavzu", n >= 50], ["🏛️", "Akademik", "100 ta mavzu", n >= 100],
-      ["⭐", "A’lochi", "5 ta mavzuda 86+ ball", hi >= 5], ["💯", "Mukammal", "100 ball olingan mavzu", scores.includes(100)], ["📈", "Barqaror", "O‘rtacha ball 80+ (5+ mavzu)", scores.length >= 5 && avg >= 80],
-      ["🗓️", "Rejali hafta", "1 hafta reja to‘liq", wins.length >= 1], ["🔥", "To‘rt hafta", "4 hafta reja to‘liq", wins.length >= 4], ["🏆", "Semestr", "12 hafta reja to‘liq", wins.length >= 12],
-      ["🧪", "Birinchi test", "Test markazida 1 ta test", tmTests.length >= 1], ["📝", "Sinovchi", "10 ta test ishlandi", tmTests.length >= 10],
-      ["🎯", "Xatosiz", "10+ savolli testda 100%", tmTests.some((h) => h.n >= 10 && h.ok === h.n)], ["💪", "Yuz savol", "100 ta to‘g‘ri javob", tmOk >= 100],
-      ["🧠", "Besh yuz", "500 ta to‘g‘ri javob", tmOk >= 500], ["🏅", "Imtihonchi", "Imtihonda 56%+ (20+ savol)", tmTests.some((h) => h.m === "imtihon" && h.n >= 20 && h.ok / h.n >= 0.56)]
+      ["1", "Birinchi qadam", "1 ta mavzu", n >= 1], ["5", "Izchil", "5 ta mavzu", n >= 5], ["10", "Bilimdon", "10 ta mavzu", n >= 10],
+      ["25", "Kitobxon", "25 ta mavzu", n >= 25], ["50", "Ustoz", "50 ta mavzu", n >= 50], ["100", "Akademik", "100 ta mavzu", n >= 100],
+      ["86+", "A’lochi", "5 ta mavzuda 86+ ball", hi >= 5], ["100", "Mukammal", "100 ball olingan mavzu", scores.includes(100)], ["80+", "Barqaror", "O‘rtacha ball 80+ (5+ mavzu)", scores.length >= 5 && avg >= 80],
+      ["1", "Rejali hafta", "1 hafta reja to‘liq", wins.length >= 1], ["4", "To‘rt hafta", "4 hafta reja to‘liq", wins.length >= 4], ["12", "Semestr", "12 hafta reja to‘liq", wins.length >= 12],
+      ["1", "Birinchi test", "Test markazida 1 ta test", tmTests.length >= 1], ["10", "Sinovchi", "10 ta test ishlandi", tmTests.length >= 10],
+      ["100%", "Xatosiz", "10+ savolli testda 100%", tmTests.some((h) => h.n >= 10 && h.ok === h.n)], ["100", "Yuz savol", "100 ta to‘g‘ri javob", tmOk >= 100],
+      ["500", "Besh yuz", "500 ta to‘g‘ri javob", tmOk >= 500], ["56%", "Imtihonchi", "Imtihonda 56%+ (20+ savol)", tmTests.some((h) => h.m === "imtihon" && h.n >= 20 && h.ok / h.n >= 0.56)]
     ];
     // o'qilgan mavzular nomlari
     const rows = [];
@@ -1891,7 +1926,7 @@
       <h3 class="group-label">Nishonlar</h3>
       <div class="badges">${B.map(([i, t, d, ok]) => `<div class="badge-card ${ok ? "got" : "locked"}"><span class="bi">${i}</span><b>${t}</b><small>${d}</small></div>`).join("")}</div>
       <h3 class="group-label">Haftalik yutuqlar</h3>
-      ${wins.length ? wins.map((w) => `<div class="week-win"><span class="bi">🏆</span><span><b>${weekLabel(w.ws)}</b><br><span class="small muted">Haftalik reja to‘liq bajarildi · ${w.n} ta mavzu</span></span></div>`).join("")
+      ${wins.length ? wins.map((w) => `<div class="week-win"><span class="bi">${svg(ICX.trophy, 20)}</span><span><b>${weekLabel(w.ws)}</b><br><span class="small muted">Haftalik reja to‘liq bajarildi · ${w.n} ta mavzu</span></span></div>`).join("")
         : `<p class="small muted">“Reja” bo‘limida haftaga mavzular qo‘shing va hammasini bajaring — shu yerda haftalik yutuq paydo bo‘ladi. <a href="#/reja">Reja tuzish ›</a></p>`}
       <h3 class="group-label">O‘qilgan mavzular</h3>
       <div id="readList">${rows.length ? rows.map((r) => `<div class="read-row"><a href="#/fan/${esc(r.sid)}/${esc(r.tid)}"><b class="small" style="color:var(--accent)">${esc(r.abbr)}</b> <span>${esc(r.title)}</span><br>
@@ -2081,7 +2116,8 @@
       return;
     }
     document.body.classList.remove("gated");
-    const skT = setTimeout(() => { view.classList.remove("wide"); view.innerHTML = SKEL; }, 140);
+    const before = view.innerHTML;   // sahifa o'zi chizib bo'lgan bo'lsa, skelet uni ustidan yozmasin
+    const skT = setTimeout(() => { if (view.innerHTML !== before) return; view.classList.remove("wide"); view.innerHTML = SKEL; }, 140);
     try {
       if (!p.length) await pageHome();
       else if (p[0] === "fan" && p.length === 2) await pageSubject(p[1]);
@@ -2132,7 +2168,7 @@
   function whatsNew() {
     if (store.get(NEWS_KEY, "") === NEWS_ID) return;
     const T = (x) => (window.t ? window.t(x) : x);
-    const html = `<h3>${esc(T("Yangilik: Test battle"))} ⚔️</h3>
+    const html = `<h3>${esc(T("Yangilik: Test battle"))}</h3>
       <p class="muted small" style="margin:0">${esc(T("Bilimingizni boshqa talabalar bilan jonli bellashuvda sinang: duel (1 ga 1), 2–50 kishilik xonalar, reyting va ligalar."))}</p>
       <div class="wn-list">
         <div><b>${esc(T("Nega universitet so‘raladi?"))}</b><small>${esc(T("Universitetingiz nomi o‘yinda ismingiz yonida va reytinglarda ko‘rinadi hamda universitetlar reytingi hisoblanadi: har universitetning eng yaxshi 10 o‘yinchisi o‘rtachasi. Boshqa maqsadda ishlatilmaydi. Profilda tanlamagan bo‘lsangiz, Sozlamalardan tanlang."))}</small></div>

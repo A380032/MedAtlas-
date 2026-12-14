@@ -818,7 +818,7 @@
   }
   function drawWaiting() {
     stopTick();
-    A.view.innerHTML = `<div class="bt-play"><div class="bt-wait"><b>Siz tugatdingiz! 🎉</b><p class="muted">Boshqa qatnashchilar tugatishi kutilmoqda…</p></div>
+    A.view.innerHTML = `<div class="bt-play"><div class="bt-wait"><b>Siz tugatdingiz</b><p class="muted">Boshqa qatnashchilar tugatishi kutilmoqda…</p></div>
       <div class="bt-board" id="btBoard"></div>${stickerBar()}</div>`;
     drawBoard(); bindStickers();
   }
@@ -858,7 +858,7 @@
     A.setChrome("Natija", true, "assyst");
     const duel = st.kind === "duel", n = parts.length;
     const tie = duel && parts.filter((p) => p.place === 1).length > 1;
-    const title = !me.id ? "O‘yin yakunlandi" : duel ? (tie ? "Durang 🤝" : me.place === 1 ? "G‘alaba! 🏆" : "Mag‘lubiyat") : (me.place === 1 ? "1-o‘rin! 🏆" : T("{p}-o‘rin", { p: me.place }));
+    const title = !me.id ? "O‘yin yakunlandi" : duel ? (tie ? "Durang" : me.place === 1 ? "G‘alaba!" : "Mag‘lubiyat") : (me.place === 1 ? "1-o‘rin!" : T("{p}-o‘rin", { p: me.place }));
     const before = me.r_after != null ? (me.r_before ?? me.r_after - (me.delta || 0)) : null;
     const gmn = MD(st.mode || modeOf(st.n_q)).n;
     const lgUp = before != null && leagueOf(me.r_after) > leagueOf(before), lgDown = before != null && leagueOf(me.r_after) < leagueOf(before);
@@ -873,7 +873,7 @@
         <span><b>${me.okn ?? "—"}/${st.n_q}</b><small>to‘liq to‘g‘ri</small></span>
         <span><b>${fmtS(me.ms)}</b><small>vaqt</small></span>
         <span><b class="${(me.delta || 0) >= 0 ? "g" : "r"}">${me.delta != null ? ((me.delta >= 0 ? "+" : "") + me.delta) : "—"}</b><small>${esc(me.r_after != null ? T("{m} reytingi: {r}", { m: gmn, r: me.r_after }) : T("reytingsiz"))}</small></span></div>` : ""}
-      ${lgUp ? `<div class="bt-lgup">🎉 ${esc(T("Yangi liga ({m}): {l}!", { m: gmn, l: T(LEAGUES[leagueOf(me.r_after)].n) }))}</div>` : lgDown ? `<div class="bt-lgup down">${esc(T("Liga pasaydi ({m}): {l}", { m: gmn, l: T(LEAGUES[leagueOf(me.r_after)].n) }))}</div>` : ""}
+      ${lgUp ? `<div class="bt-lgup">${esc(T("Yangi liga ({m}): {l}!", { m: gmn, l: T(LEAGUES[leagueOf(me.r_after)].n) }))}</div>` : lgDown ? `<div class="bt-lgup down">${esc(T("Liga pasaydi ({m}): {l}", { m: gmn, l: T(LEAGUES[leagueOf(me.r_after)].n) }))}</div>` : ""}
       ${me.id && me.delta == null ? `<p class="small muted bt-note">${esc(T(st.rated ? "Bu o‘yin siz uchun reytingga qo‘shilmadi: bu raqiblar bilan 7 kunlik 2 ta reytingli o‘yin limiti tugagan." : "Reytingsiz o‘yin: bu raqib bilan 7 kunda 2 ta reytingli o‘yin limiti tugagan. O‘ynash davom etaveradi."))}</p>` : ""}
       <div class="bt-table">${parts.map((p) => `<div class="bt-brow${p.me ? " me" : ""}" data-u="${esc(p.id)}"><span class="bt-bpos">${p.place ?? "—"}</span>${avatar(p, 32)}
         <span class="bt-bname">${esc(short(p.name, 20))}${p.left ? ` <small>(${esc(T("chiqib ketdi"))})</small>` : ""}<small class="bt-bsub">${esc(short(p.uname || "", 34))}</small></span>
@@ -944,7 +944,7 @@
           <p class="tm-qn">${x.pos + 1}. ${esc(short(x.topic || x.sub || "", 70))} · <b class="${x.ok ? "g" : Number(x.score) > 0 ? "p" : "r"}">+${esc(num(x.score))}</b></p>
           <p class="quiz-q">${A.inline(x.q)}</p>${qImg(x.img)}
           <div class="tm-opts">${x.opts.map((o, j) => { const right = x.ans.includes(j), mine = (x.picked || []).includes(j); return `<div class="tm-orow"><div class="tm-opt ${right ? "right" : mine ? "wrong" : ""}"><span class="tm-l">${LET[j]}</span><span class="tm-ot">${A.inline(o)}${mine ? ` <small class="bt-mine-tag">${esc(T("siz tanladingiz"))}</small>` : ""}</span></div></div>`; }).join("")}</div>
-          ${x.expl ? `<div class="explain small">${A.inline(x.expl)}</div>` : ""}</div>`).join("") : `<p class="muted">Xato yo‘q — barakalla! 🎉</p>`;
+          ${x.expl ? `<div class="explain small">${A.inline(x.expl)}</div>` : ""}</div>`).join("") : `<p class="muted">Xato yo‘q</p>`;
     };
     draw("bad");
     A.view.querySelectorAll("#rvF [data-f]").forEach((b) => b.addEventListener("click", () => { A.view.querySelectorAll("#rvF [data-f]").forEach((x) => x.setAttribute("aria-selected", String(x === b))); draw(b.dataset.f); }));
@@ -1111,7 +1111,7 @@
       const back = document.createElement("div");
       back.className = "sheet-back";
       back.innerHTML = `<div class="sheet bt-invite" role="dialog" aria-modal="true">
-        <p class="small muted" style="margin:0">⚔️ Duelga taklif</p>
+        <p class="small muted" style="margin:0">Duelga taklif</p>
         <div class="bt-who big">${avatar(inv.from, 56)}<span><b>${esc(inv.from.name)}</b><small>${esc(inv.from.uname || "")}</small>${lgBadge(inv.from.rating, true)}</span></div>
         <p style="margin:8px 0 0">${modeTag(inv.mode || modeOf(inv.n_q))} ${esc(scopeText(inv))} · ${esc(T("{n} ta savol", { n: inv.n_q }))}</p>
         <p class="small muted" style="margin:4px 0 0">${esc(T("Taklif {s} soniyadan keyin bekor bo‘ladi", { s: inv.left_s }))}</p>

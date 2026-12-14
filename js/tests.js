@@ -20,6 +20,7 @@
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
   const esc = (s) => A.esc(s);
   const store = { get: (k, d) => A.store.get("tm:" + k, d), set: (k, v) => A.store.set("tm:" + k, v) };
+  const shortT = (t) => String(t).replace(/\s*[—-]\s*(sessiya testlari|session tests)\s*$/i, "");
   const noun = (n, w) => `${n} ta ${w}`;
   const plural = (n) => n;
 
@@ -229,35 +230,47 @@
     const s = bankStats(b);
     const fvN = Object.keys(favs()).filter((x) => ctx.by[x.split(":")[0]]).length;
     const due = dueCards(bs);
+    const short = (x) => String(x.title).replace(/\s*[—-]\s*(sessiya testlari|session tests)\s*$/i, "");
+    const COV = ["ant", "tkm", "bio", "fzl", "bkm", "mkb", "bkp", "ikp", "frm", "pan", "pfz"];
+    const cov = (x) => x.sid && COV.includes(x.sid) ? `<img class="cv" src="data/covers/${esc(x.sid)}.webp" alt="" loading="lazy">` : `<span class="cv cv-none">${x.user ? "★" : esc((x.sid || "").toUpperCase())}</span>`;
+    const list = bs.filter((x) => x.user || inCourse(x, c));
+    const bankCard = (x) => {
+      const st = bankStats(x), p = pct(st.ans, st.total);
+      return `<button class="v2-card v2-bank" data-bank="${esc(x.id)}" aria-pressed="${x.id === b.id}">${cov(x)}
+        <span class="v2-st"><strong>${esc(short(x))}</strong><span class="v2-meta"><span>${st.total} savol</span><span class="v2-bar"><i style="width:${p}%"></i></span><span>${p}%</span></span></span>
+        <span class="v2-check" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></button>`;
+    };
     const modes = [
-      ["mavzu", "Mavzu bo‘yicha", "Mavzuni tanlang — javob darhol ko‘rinadi"],
-      ["aralash", "Aralash", "Barcha mavzulardan aralash savollar, javob darhol"],
-      ["imtihon", "Imtihon", "Natija oxirida, vaqt bilan — sessiyaga o‘xshash"]
+      ["mavzu", "Mavzu bo‘yicha", "Bitta mavzuni tanlaysiz. Har savoldan keyin to‘g‘ri javob va izoh chiqadi.", "Javob darhol"],
+      ["aralash", "Aralash", "Fanning barcha mavzularidan savollar aralashib keladi. Javob darhol ko‘rinadi.", "Barcha mavzular"],
+      ["imtihon", "Imtihon", "Sessiyadagidek: vaqt chegarasi bor, natija test oxirida chiqadi.", "Vaqt bilan"]
     ];
-    A.view.innerHTML = `<div class="hello"><h2>Test markazi</h2><p class="muted">Sessiya testlarini mavzu bo‘yicha va aralash ishlang, xatolaringizni takrorlang.</p></div>${window.BT?.banner?.(A.chev) || ""}
-      ${sv ? `<a class="resume tm-resume" href="${BASE}/run"><span class="play">${A.svg(A.IC.play, 22, 0)}</span><span class="resume-txt"><small>Tugallanmagan test</small><strong>${sv.items.filter((x) => x.chk || x.sel.length).length} / ${sv.items.length} ta savol · davom ettirish</strong></span></a>` : ""}
-      ${courseTabs}
-      <div class="tm-bank">
-        ${A.ring(pct(s.ok, s.total), 62)}
-        <div class="tm-bank-t"><b>${esc(b.title)}</b>
-          <small>${s.total} ta savol · ishlangan ${s.ans} · to‘g‘ri ${s.ok}${s.ans ? ` (${pct(s.ok, s.ans)}%)` : ""}</small></div>
-        ${b.user ? `<button class="btn danger" id="delBank" style="margin-left:auto">O‘chirish</button>` : ""}
-      </div>
-      ${bs.filter((x) => x.user || inCourse(x, c)).length > 1 ? `<div class="chips tm-banks">${bs.filter((x) => x.user || inCourse(x, c)).map((x) => `<button class="tm-chip" data-bank="${esc(x.id)}" aria-pressed="${x.id === b.id}">${esc(x.title)}</button>`).join("")}</div>` : ""}
-      <div class="tm-modes">${modes.map(([id, t, d]) => `<a class="tm-mode" href="${BASE}/${id}"><span class="tm-ico">${A.svg(ico[id], 26)}</span><span><b>${t}</b><small>${d}</small></span>${A.chev || ""}</a>`).join("")}</div>
-      <h3 class="group-label">Tezkor</h3>
-      <div class="tm-quick">
-        <a class="tm-q" href="${BASE}/aralash?src=bad"><b>Xatolarim</b><small>Faqat xato topilganlar</small></a>
-        <a class="tm-q" href="${BASE}/aralash?src=new"><b>Yangilari</b><small>Hali ishlanmagan</small></a>
-        <a class="tm-q" href="${BASE}/aralash?src=ok"><b>To‘g‘rilari</b><small>Takrorlash uchun</small></a>
-        <a class="tm-q" href="${BASE}/aralash?src=fav"><b>Sevimlilar</b><small>${fvN} ta savol</small></a>
-      </div>
-      <h3 class="group-label">Qo‘shimcha</h3>
-      <div class="tm-modes tm-small">
-        <a class="tm-mode" href="${BASE}/kartochka"><span class="tm-ico">${A.svg(ico.card, 24)}</span><span><b>Kartochkalar</b><small>${due ? `Takrorlash vaqti: ${due} ta` : "Bilaman / bilmayman"}</small></span></a>
-        <a class="tm-mode" href="${BASE}/statistika"><span class="tm-ico">${A.svg(ico.stat, 24)}</span><span><b>Statistika</b><small>Grafiklar va natijalar</small></span></a>
-        <a class="tm-mode" href="${BASE}/qoshish"><span class="tm-ico">${A.svg(ico.plus, 24)}</span><span><b>O‘z testim</b><small>Matn yoki fayldan qo‘shish</small></span></a>
-      </div>`;
+    const bad = Math.max(0, s.ans - s.ok), fresh = Math.max(0, s.total - s.ans);
+    const answered = sv ? sv.items.filter((x) => x.chk || x.sel.length).length : 0;
+    A.view.innerHTML = `<div class="v2">
+      <div class="v2-head v2-pagehead v2-head-row"><div><h1 class="v2-h1">Test markazi</h1>
+        <p class="v2-lead">Sessiya testlari: mavzu bo‘yicha, aralash va imtihon rejimida</p></div>${courseTabs.replace('class="seg flat tm-courses"', 'class="v2-seg"')}</div>
+      ${sv ? `<a class="v2-card v2-resume-tm" href="${BASE}/run"><span class="v2-ico">${A.svg(A.IC.play, 18, 0)}</span><span class="v2-rt"><span class="v2-k">Tugallanmagan test</span><strong>${answered} / ${sv.items.length} savolga javob berilgan</strong></span><span class="v2-btn primary">Davom ettirish</span></a>` : ""}
+      <section class="v2-sec"><div class="v2-sec-h"><h2>Fanni tanlang</h2><small>${list.length} ta fan</small></div>
+        <div class="v2-banks">${list.map(bankCard).join("")}</div></section>
+      <section class="v2-sec"><div class="v2-sec-h"><h2>${esc(short(b))}: test turi</h2><small>${s.total} savol · ishlangan ${s.ans} · to‘g‘ri ${s.ok}${s.ans ? ` (${pct(s.ok, s.ans)}%)` : ""}</small></div>
+        <div class="v2-modes">${modes.map(([id, t, d, f]) => `<a class="v2-card v2-mode" href="${BASE}/${id}"><span class="v2-mode-h"><span class="v2-ico">${A.svg(ico[id], 22)}</span><b>${t}</b></span><p>${d}</p><span class="v2-mode-f"><span>${f}</span><span>Boshlash</span></span></a>`).join("")}</div>
+        ${b.user ? `<p style="margin:12px 0 0"><button class="v2-btn" id="delBank">Bu testni o‘chirish</button></p>` : ""}</section>
+      <section class="v2-sec"><div class="v2-sec-h"><h2>Takrorlash</h2></div>
+        <div class="v2-quick">
+          <a class="v2-card v2-q bad" href="${BASE}/aralash?src=bad"><span><b>Xatolarim</b><small>Xato topilganlar</small></span><em>${bad}</em></a>
+          <a class="v2-card v2-q" href="${BASE}/aralash?src=new"><span><b>Yangilari</b><small>Hali ishlanmagan</small></span><em>${fresh}</em></a>
+          <a class="v2-card v2-q" href="${BASE}/aralash?src=ok"><span><b>To‘g‘rilari</b><small>Mustahkamlash</small></span><em>${s.ok}</em></a>
+          <a class="v2-card v2-q" href="${BASE}/aralash?src=fav"><span><b>Sevimlilar</b><small>Yulduzcha qo‘yilganlar</small></span><em>${fvN}</em></a>
+        </div></section>
+      <section class="v2-sec"><div class="v2-sec-h"><h2>Boshqa</h2></div>
+        <div class="v2-more">
+          <a class="v2-card" href="${BASE}/kartochka"><span class="v2-ico">${A.svg(ico.card, 18)}</span><span><b>Kartochkalar</b><small>${due ? `Takrorlash vaqti: ${due} ta` : "Bilaman / bilmayman"}</small></span></a>
+          <a class="v2-card" href="${BASE}/statistika"><span class="v2-ico">${A.svg(ico.stat, 18)}</span><span><b>Statistika</b><small>Grafik va natijalar</small></span></a>
+          <a class="v2-card" href="${BASE}/qoshish"><span class="v2-ico">${A.svg(ico.plus, 18)}</span><span><b>O‘z testim</b><small>Matn yoki fayldan</small></span></a>
+          <a class="v2-card" href="#/battle"><span class="v2-ico">${A.svg('<path d="M14.5 17.5L3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5L18 3h3v3l-3.5 3.5M5 14l4 4M7 17l-3 3M3 19l2 2"/>', 18)}</span><span><b>Test battle</b><small>Duel va reyting</small></span></a>
+        </div></section>
+    </div>`;
     A.view.querySelectorAll("[data-bank]").forEach((x) => x.addEventListener("click", () => { store.set("bank", x.dataset.bank); pageHome(); }));
     A.view.querySelectorAll("[data-course]").forEach((x) => x.addEventListener("click", () => { store.set("tm:course", x.dataset.course); store.set("bank", ""); pageHome(); }));
     A.$("#delBank")?.addEventListener("click", () => {
@@ -282,8 +295,8 @@
         <span class="progress"><i style="width:${pct(ans, qs.length)}%"></i></span></span></a>`;
     }).join("");
     const users = ctx.banks.filter((x) => x.user);
-    A.view.innerHTML = `<div class="hello"><h2>Mavzu bo‘yicha</h2><p class="muted">${esc(b.title)} · amaliy mashg‘ulotlar mavzulari</p></div>
-      ${ctx.banks.filter((x) => !x.user && inCourse(x, selCourse())).length > 1 ? `<div class="chips">${ctx.banks.filter((x) => !x.user && inCourse(x, selCourse())).map((x) => `<button class="tm-chip" data-bank="${esc(x.id)}" aria-pressed="${x.id === b.id}">${esc(x.title)}</button>`).join("")}</div>` : ""}
+    A.view.innerHTML = `<div class="hello"><h2>Mavzu bo‘yicha</h2><p class="muted">${esc(shortT(b.title))} · amaliy mashg‘ulotlar mavzulari</p></div>
+      ${ctx.banks.filter((x) => !x.user && inCourse(x, selCourse())).length > 1 ? `<div class="chips">${ctx.banks.filter((x) => !x.user && inCourse(x, selCourse())).map((x) => `<button class="tm-chip" data-bank="${esc(x.id)}" aria-pressed="${x.id === b.id}">${esc(shortT(x.title))}</button>`).join("")}</div>` : ""}
       <div class="tm-topics">${rows || A.emptyState(A.ICX.warn, "Mavzular yo‘q", "Bu testda mavzularga ajratilgan savollar yo‘q. “Aralash” bo‘limidan foydalaning.")}</div>
       ${users.length ? `<h3 class="group-label">Mening testlarim</h3><div class="tm-topics">${users.map((u) => `<a class="tm-topic" href="${BASE}/mavzu/b-${esc(u.id)}"><span class="tm-tn">★</span><span class="tm-tt"><b>${esc(u.title)}</b><small>${u.questions.length} ta savol</small></span></a>`).join("")}</div>` : ""}`;
     A.view.querySelectorAll("[data-bank]").forEach((x) => x.addEventListener("click", () => { store.set("bank", x.dataset.bank); pageTopics(); }));
@@ -335,7 +348,7 @@
       const chipRow = (arr, cur, key, lab) => arr.map((v) => `<button class="tm-chip" data-k="${key}" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${lab(v)}</button>`).join("");
       A.view.innerHTML = `<div class="hello"><h2>${mode === "mavzu" ? esc(title) : mode === "aralash" ? "Aralash test" : "Imtihon"}</h2>
         <p class="muted">${mode === "imtihon" ? "Natija test oxirida ko‘rsatiladi. Savollar orasida erkin yurish mumkin." : "Har javobdan keyin to‘g‘ri yoki xato darhol ko‘rinadi."}</p></div>
-        ${bs.length > 1 && mode !== "mavzu" ? `<div class="tm-lbl">Testlar</div><div class="chips">${bs.map((x) => `<button class="tm-chip" data-bk="${esc(x.id)}" aria-pressed="${banksSel.includes(x.id)}">${esc(x.title)}</button>`).join("")}</div>` : ""}
+        ${bs.length > 1 && mode !== "mavzu" ? `<div class="tm-lbl">Testlar</div><div class="chips">${bs.map((x) => `<button class="tm-chip" data-bk="${esc(x.id)}" aria-pressed="${banksSel.includes(x.id)}">${esc(shortT(x.title))}</button>`).join("")}</div>` : ""}
         ${mode === "imtihon" && topicList !== false && topicsOf().length ? `<div class="tm-lbl">Mavzular</div><div class="chips"><button class="tm-chip" data-tp="all" aria-pressed="${!pickTopics.length}">Hammasi aralash</button><button class="tm-chip" data-tp="pick" aria-pressed="${!!pickTopics.length}">Mavzu tanlash${pickTopics.length ? ` (${pickTopics.length})` : ""}</button></div>` : ""}
         <div class="tm-lbl">Savollar</div><div class="chips">${chipRow(SRC.map((x) => x[0]), cfg.src, "src", (v) => SRC.find((x) => x[0] === v)[1])}</div>
         ${banksSel.length === 1 ? `<div class="tm-lbl">Savollar oralig‘i <small>(jami ${N} ta)</small></div>
@@ -580,7 +593,7 @@
     const isRev = s.mode === "xato";
     const parent = s.parent || s.setup;
     const passed = p >= PASS;
-    const msg = r.bad === 0 && r.sk === 0 ? (isRev ? "Hammasi to‘g‘ri! Xatolar tugadi 🎉" : "Ajoyib! Xatosiz topshirdingiz 🎉") : passed ? "Yaxshi natija" : "Yana ozgina mashq kerak";
+    const msg = r.bad === 0 && r.sk === 0 ? (isRev ? "Hammasi to‘g‘ri! Xatolar tugadi" : "Ajoyib! Xatosiz topshirdingiz") : passed ? "Yaxshi natija" : "Yana ozgina mashq kerak";
     A.view.innerHTML = `<div class="tm-res">
       <p class="muted" style="margin:0">${isRev ? `Xatolarni qayta ishlash · ${(s.round || 1)}-urinish` : esc(modeTitleOf(s.mode))}${r.timeUp ? " · vaqt tugadi" : ""}</p>
       <div class="tm-ring">${A.ring(p, 120)}</div>
@@ -639,7 +652,7 @@
         (cfg.f === "all" || (cfg.f === "unk" && kn[q._k]?.[0] !== 1) || (cfg.f === "new" && !kn[q._k]) || (cfg.f === "due" && kn[q._k]?.[0] === 1 && Date.now() - kn[q._k][1] > 3 * DAY)));
       const knownN = b.questions.filter((q) => kn[q._k]?.[0] === 1).length;
       A.view.innerHTML = `<div class="hello"><h2>Kartochkalar</h2><p class="muted">Savol — old tomonda, to‘g‘ri javob — orqa tomonda. Bilganingizni belgilang.</p></div>
-        <div class="tm-bank">${A.ring(pct(knownN, b.questions.length), 56)}<div class="tm-bank-t"><b>${esc(b.title)}</b><small>Bilaman: ${knownN} / ${b.questions.length}</small></div></div>
+        <div class="tm-bank">${A.ring(pct(knownN, b.questions.length), 56)}<div class="tm-bank-t"><b>${esc(shortT(b.title))}</b><small>Bilaman: ${knownN} / ${b.questions.length}</small></div></div>
         <div class="tm-lbl">Mavzu</div>
         <select id="cTopic" class="tm-sel"><option value="">Barcha mavzular</option>${b.topics.filter((t) => b.questions.some((q) => q.t === t.id)).map((t) => `<option value="${esc(t.id)}" ${cfg.topic === t.id ? "selected" : ""}>${t.no ? t.no + ". " : ""}${esc(t.title.slice(0, 70))}</option>`).join("")}</select>
         <div class="tm-lbl">Qaysi kartochkalar</div>
@@ -719,7 +732,7 @@
       <div class="stats3"><div class="stat"><b>${tests}</b><small>test ishlandi</small></div><div class="stat"><b>${sumN ? pct(sumOk, sumN) + "%" : "—"}</b><small>to‘g‘ri javoblar</small></div><div class="stat"><b>${passed}</b><small>o‘tgan testlar</small></div></div>
       <h3 class="group-label">Oxirgi 14 kun (javob berilgan savollar)</h3>
       <div class="tm-chart">${perDay.map((n, i) => `<div class="tm-col"><i style="height:${Math.max(n ? 6 : 2, pct(n, mx))}%" title="${n}"></i><small>${days[i].getDate()}</small></div>`).join("")}</div>
-      ${b ? `<h3 class="group-label">${esc(b.title)} — mavzular bo‘yicha</h3><div class="tm-legend"><span><i class="a"></i> ishlangan</span><span><i class="o"></i> to‘g‘ri</span></div>${topicRows}` : ""}
+      ${b ? `<h3 class="group-label">${esc(shortT(b.title))}: mavzular bo‘yicha</h3><div class="tm-legend"><span><i class="a"></i> ishlangan</span><span><i class="o"></i> to‘g‘ri</span></div>${topicRows}` : ""}
       <h3 class="group-label">Oxirgi testlar</h3>
       ${hist.length ? hist.slice(-15).reverse().map((h) => { const d = new Date(h.at); return `<div class="read-row"><span><b class="small">${esc(modeTitleOf(h.m))}</b><br><span class="small muted">${d.getDate()}.${String(d.getMonth() + 1).padStart(2, "0")} · ${h.n} ta savol · ${fmtT(h.s)}</span></span><span class="score-pill ${pct(h.ok, h.n) >= 86 ? "hi" : pct(h.ok, h.n) < PASS ? "lo" : ""}">${pct(h.ok, h.n)}%</span></div>`; }).join("")
         : A.emptyState(A.ICX.trophy, "Hali test ishlanmagan", "Birinchi testni ishlang — natijalar shu yerda ko‘rinadi.", `<a class="btn primary" href="${BASE}">Test markazi</a>`)}`;
